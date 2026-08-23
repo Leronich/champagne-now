@@ -1,0 +1,243 @@
+{
+ "canon": {
+  "Bereche et Fils": {
+   "FR": 260,
+   "UK": 70,
+   "US": 210
+  },
+  "Cedric Bouchard": {
+   "FR": 110,
+   "UK": 50,
+   "US": 170
+  },
+  "Chartogne-Taillet": {
+   "FR": 720,
+   "UK": 110,
+   "US": 390
+  },
+  "Emmanuel Brochet": {
+   "FR": 210,
+   "UK": 30,
+   "US": 90
+  },
+  "Frederic Savart": {
+   "FR": 170,
+   "UK": 30,
+   "US": 110
+  },
+  "Jacques Selosse": {
+   "FR": 1000,
+   "UK": 320,
+   "US": 880
+  },
+  "Jerome Prevost": {
+   "FR": 210,
+   "UK": 50,
+   "US": 90
+  },
+  "Marguet": {
+   "FR": 480,
+   "UK": 10,
+   "US": 50
+  },
+  "Suenen": {
+   "FR": 70,
+   "UK": 10,
+   "US": 70
+  },
+  "Ulysse Collin": {
+   "FR": 590,
+   "UK": 90,
+   "US": 260
+  },
+  "Vilmart": {
+   "FR": 50,
+   "UK": 20,
+   "US": 70
+  },
+  "Vouette et Sorbee": {
+   "FR": 210,
+   "UK": 30,
+   "US": 90
+  }
+ },
+ "nommes": {
+  "AR Lenoble": {
+   "FR": 110,
+   "UK": 10,
+   "US": 40
+  },
+  "Agrapart": {
+   "FR": 390,
+   "UK": 70,
+   "US": 170
+  },
+  "Alexandre Bonnet": {
+   "FR": 720,
+   "UK": 20,
+   "US": 40
+  },
+  "Benoit Lahaye": {
+   "FR": 170,
+   "UK": 20,
+   "US": 70
+  },
+  "David Leclapart": {
+   "FR": 170,
+   "UK": 40,
+   "US": 70
+  },
+  "Drappier": {
+   "FR": 6600,
+   "UK": 880,
+   "US": 1600
+  },
+  "Egly-Ouriet": {
+   "FR": 880,
+   "UK": 210,
+   "US": 590
+  },
+  "Fleury champagne": {
+   "FR": 1000,
+   "UK": 170,
+   "US": 140
+  },
+  "Francoise Bedel": {
+   "FR": 140,
+   "UK": 10,
+   "US": 20
+  },
+  "Gatinois": {
+   "FR": 70,
+   "UK": 10,
+   "US": 30
+  },
+  "Henri Giraud": {
+   "FR": 4400,
+   "UK": 590,
+   "US": 1000
+  },
+  "Jerome Dehours": {
+   "FR": 30,
+   "UK": 10,
+   "US": 10
+  },
+  "Larmandier-Bernier": {
+   "FR": 390,
+   "UK": 90,
+   "US": 260
+  },
+  "Launois": {
+   "FR": 1000,
+   "UK": 40,
+   "US": 170
+  },
+  "Marc Hebrart": {
+   "FR": 210,
+   "UK": 70,
+   "US": 480
+  },
+  "Pierre Gimonnet": {
+   "FR": 170,
+   "UK": 40,
+   "US": 170
+  },
+  "Pierre Peters": {
+   "FR": 720,
+   "UK": 210,
+   "US": 1000
+  },
+  "Rene Geoffroy": {
+   "FR": 20,
+   "UK": 10,
+   "US": 30
+  }
+ },
+ "villages": {
+  "Ambonnay": {
+   "FR": 4400,
+   "UK": 50,
+   "US": 90
+  },
+  "Avize": {
+   "FR": 6600,
+   "UK": 260,
+   "US": 8100
+  },
+  "Ay champagne": {
+   "FR": 2400,
+   "UK": 210,
+   "US": 210
+  },
+  "Beaumont-sur-Vesle": {
+   "FR": 2400,
+   "UK": 10,
+   "US": 10
+  },
+  "Bouzy": {
+   "FR": 5400,
+   "UK": 110,
+   "US": 2900
+  },
+  "Chouilly": {
+   "FR": 3600,
+   "UK": 90,
+   "US": 140
+  },
+  "Cramant": {
+   "FR": 2900,
+   "UK": 70,
+   "US": 90
+  },
+  "Le Mesnil-sur-Oger": {
+   "FR": 2900,
+   "UK": 70,
+   "US": 170
+  },
+  "Louvois champagne": {
+   "FR": 50,
+   "UK": 10,
+   "US": 10
+  },
+  "Mailly champagne": {
+   "FR": 3600,
+   "UK": 70,
+   "US": 590
+  },
+  "Oger": {
+   "FR": 2400,
+   "UK": 1900,
+   "US": 18100
+  },
+  "Oiry": {
+   "FR": 3600,
+   "UK": 20,
+   "US": 40
+  },
+  "Puisieulx": {
+   "FR": 1000,
+   "UK": 10,
+   "US": 10
+  },
+  "Sillery": {
+   "FR": 5400,
+   "UK": 70,
+   "US": 170
+  },
+  "Tours-sur-Marne": {
+   "FR": 4400,
+   "UK": 50,
+   "US": 70
+  },
+  "Verzenay": {
+   "FR": 6600,
+   "UK": 110,
+   "US": 1300
+  },
+  "Verzy": {
+   "FR": 6600,
+   "UK": 70,
+   "US": 50
+  }
+ }
+}
