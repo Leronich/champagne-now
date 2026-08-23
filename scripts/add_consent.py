@@ -84,7 +84,7 @@ RE_VIEUX_APPEL = re.compile(
 def pages() -> list:
     """Все HTML сайта, кроме служебных каталогов."""
     return sorted(p for p in RACINE.rglob("*.html")
-                  if ".wrangler" not in p.parts and "node_modules" not in p.parts)
+                  if ".wrangler" not in p.parts and "tests" not in p.parts and "node_modules" not in p.parts)
 
 
 # Доля страницы, которую инжектор вправе удалить. Он вынимает блок gtag,

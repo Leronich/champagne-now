@@ -84,7 +84,7 @@ def url(p: Path) -> str:
 
 
 def existe() -> set:
-    return {url(p) for p in RACINE.rglob("index.html") if ".wrangler" not in p.parts}
+    return {url(p) for p in RACINE.rglob("index.html") if ".wrangler" not in p.parts and "tests" not in p.parts}
 
 
 def construire_paires() -> tuple:

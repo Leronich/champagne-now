@@ -64,7 +64,7 @@ def transformer(html: str) -> tuple:
 
 def pages():
     for p in sorted(RACINE.rglob("*.html")):
-        if ".wrangler" not in p.parts:
+        if ".wrangler" not in p.parts and "tests" not in p.parts:
             yield p
 
 

@@ -100,7 +100,7 @@ def transformer(html: str, langue: str) -> tuple:
 
 def pages():
     for p in sorted(RACINE.rglob("*.html")):
-        if ".wrangler" in p.parts:
+        if ".wrangler" in p.parts or "tests" in p.parts:
             continue
         rel = str(p.relative_to(RACINE)).replace("\\", "/")
         yield p, ("fr" if rel.startswith("fr/") else "en")

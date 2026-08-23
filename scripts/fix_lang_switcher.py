@@ -126,7 +126,7 @@ def pages():
     """Страницы обоих языков плюс корневые (главная, 404) — на них
     переключатель тоже есть, и именно там он и не работал."""
     for p in sorted(RACINE.rglob("*.html")):
-        if ".wrangler" in p.parts:
+        if ".wrangler" in p.parts or "tests" in p.parts:
             continue
         rel = str(p.relative_to(RACINE)).replace("\\", "/")
         if rel.startswith("fr/"):

@@ -888,3 +888,42 @@
    должно гасить подпись так же — иначе половина ссылки не отзывается. */
 .aff-links a:hover .aff-link { opacity: .7; }
 .aff-links a:hover .aff-product-img { border-color: var(--gold); }
+
+/* ── ИСТОЧНИКИ ФАКТА ──────────────────────────────────────────────────────── */
+/* Для статей категории «конкретный исторический факт»: вся ценность страницы
+   в одном проверяемом утверждении, поэтому она обязана показать, откуда оно.
+   Обычные статьи — синтез, им блок не нужен и не ставится.
+
+   Оформлен тише основного текста и без рамки: это аппарат, а не содержание.
+   Ссылка наружу помечается rel="noopener" — архивы и издания цитируются как
+   источник, а не рекомендуются, поэтому sponsored/nofollow тут не при чём. */
+.fact-sources {
+  margin: 48px 0 8px;
+  padding-top: 22px;
+  border-top: 1px solid var(--hairline);
+}
+.fact-sources .label { display: block; margin-bottom: 16px; }
+.fs-list {
+  display: flex; flex-direction: column; gap: 12px;
+  list-style: none; margin: 0; padding: 0;
+}
+.fs-item {
+  font-family: 'EB Garamond', serif;
+  font-size: 15px; line-height: 1.7;
+  color: var(--cream-dim);
+  padding-left: 18px; position: relative;
+}
+.fs-item::before {
+  content: "—"; position: absolute; left: 0;
+  color: var(--gold); opacity: .6;
+}
+.fs-work { font-style: italic; color: var(--cream); }
+.fs-year { color: var(--gold); letter-spacing: .06em; }
+.fs-note { display: block; font-size: 14px; opacity: .8; margin-top: 2px; }
+.fs-item a { color: var(--cream-dim); border-bottom: 1px solid var(--hairline); }
+.fs-item a:hover { color: var(--gold); border-color: var(--gold); }
+
+@media (max-width: 640px) {
+  .fact-sources { margin: 36px 0 4px; }
+  .fs-item { font-size: 14px; padding-left: 15px; }
+}

@@ -85,7 +85,7 @@ def main() -> int:
 
     total_faits, total_sautes, pages = 0, [], 0
     for p in sorted(RACINE.rglob("*.html")):
-        if ".wrangler" in p.parts:
+        if ".wrangler" in p.parts or "tests" in p.parts:
             continue
         avant = p.read_text(encoding="utf-8", errors="replace")
         if "8wines.com/wines/" not in avant:

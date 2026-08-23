@@ -86,7 +86,7 @@ def empreinte(html: str) -> str:
 
 def pages() -> list:
     return sorted(p for p in RACINE.rglob("index.html")
-                  if ".wrangler" not in p.parts)
+                  if ".wrangler" not in p.parts and "tests" not in p.parts)
 
 
 def url_de(path: Path, html: str) -> str:
