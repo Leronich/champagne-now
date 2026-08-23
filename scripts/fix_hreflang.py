@@ -47,6 +47,9 @@ MANUELLES = {
         "champagne-cheese":        "champagne-fromage-fr",
         "champagne-fried-chicken": "champagne-poulet-frit-fr",
     },
+    "houses": {
+        "drappier":                "drappier-fr",
+    },
     "history": {
         "champagne-wwii":          "champagne-guerre-fr",
         "dom-perignon-history":    "dom-perignon-histoire-fr",

@@ -151,7 +151,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/houses/</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/"/>
@@ -180,6 +180,14 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/dom-perignon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/dom-perignon-fr/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/en/houses/drappier/</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/drappier/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/drappier-fr/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/jacquesson/</loc>
@@ -279,7 +287,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/journal/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/journal/"/>
@@ -685,7 +693,7 @@
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/"/>
@@ -714,6 +722,14 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/dom-perignon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/dom-perignon-fr/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/fr/houses/drappier-fr/</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/drappier/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/drappier-fr/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/jacquesson-fr/</loc>
@@ -813,7 +829,7 @@
   </url>
   <url>
     <loc>https://champagne.now/fr/journal/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/journal/"/>
