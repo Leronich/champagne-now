@@ -76,8 +76,8 @@
     "lastmod": "2026-08-17"
   },
   "https://champagne.now/en/houses/": {
-    "hash": "75c28c752fada6ff",
-    "lastmod": "2026-08-23"
+    "hash": "8a3e117e72fdbbe3",
+    "lastmod": "2026-08-26"
   },
   "https://champagne.now/en/houses/billecart-salmon/": {
     "hash": "d4e14ba30989a612",
@@ -94,6 +94,10 @@
   "https://champagne.now/en/houses/drappier/": {
     "hash": "db0f4cff21a00cb9",
     "lastmod": "2026-08-23"
+  },
+  "https://champagne.now/en/houses/fleury/": {
+    "hash": "83814d01575e5c39",
+    "lastmod": "2026-08-26"
   },
   "https://champagne.now/en/houses/jacquesson/": {
     "hash": "ee3e0af4fc55df43",
@@ -144,8 +148,8 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/en/journal/": {
-    "hash": "b3ca632776cea91e",
-    "lastmod": "2026-08-23"
+    "hash": "efc524474c72427b",
+    "lastmod": "2026-08-26"
   },
   "https://champagne.now/en/legal/affiliate/": {
     "hash": "68c19398edb34742",
@@ -348,8 +352,8 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/fr/houses/": {
-    "hash": "899eb01dbeb0a3b7",
-    "lastmod": "2026-08-23"
+    "hash": "379d8004220c02b2",
+    "lastmod": "2026-08-26"
   },
   "https://champagne.now/fr/houses/billecart-salmon-fr/": {
     "hash": "5322f2d742353750",
@@ -366,6 +370,10 @@
   "https://champagne.now/fr/houses/drappier-fr/": {
     "hash": "02c7d53ccab2e5a8",
     "lastmod": "2026-08-23"
+  },
+  "https://champagne.now/fr/houses/fleury-fr/": {
+    "hash": "0b5a90ede4bbfb06",
+    "lastmod": "2026-08-26"
   },
   "https://champagne.now/fr/houses/jacquesson-fr/": {
     "hash": "60b85e14938097e8",
@@ -416,8 +424,8 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/fr/journal/": {
-    "hash": "0aef467da8d526dc",
-    "lastmod": "2026-08-23"
+    "hash": "ecf89b8fa465d5c7",
+    "lastmod": "2026-08-26"
   },
   "https://champagne.now/fr/legal/affiliation/": {
     "hash": "e21af097bd0dbf5d",
