@@ -76,7 +76,7 @@
     "lastmod": "2026-08-17"
   },
   "https://champagne.now/en/houses/": {
-    "hash": "67bd747f11760eff",
+    "hash": "c26bc4cc581adaef",
     "lastmod": "2026-08-28"
   },
   "https://champagne.now/en/houses/alexandre-bonnet/": {
@@ -119,6 +119,10 @@
     "hash": "43750e20ac90b75e",
     "lastmod": "2026-08-04"
   },
+  "https://champagne.now/en/houses/pierre-peters/": {
+    "hash": "8853ce8f825ef740",
+    "lastmod": "2026-08-28"
+  },
   "https://champagne.now/en/houses/pol-roger/": {
     "hash": "ff7b2f23c24f85f4",
     "lastmod": "2026-08-04"
@@ -156,7 +160,7 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/en/journal/": {
-    "hash": "6278663285200d59",
+    "hash": "a70d34c5cb33c096",
     "lastmod": "2026-08-28"
   },
   "https://champagne.now/en/legal/affiliate/": {
@@ -360,7 +364,7 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/fr/houses/": {
-    "hash": "8118718e6db7a1a3",
+    "hash": "5267dbb85823b56e",
     "lastmod": "2026-08-28"
   },
   "https://champagne.now/fr/houses/alexandre-bonnet-fr/": {
@@ -403,6 +407,10 @@
     "hash": "69e1f03075c371f8",
     "lastmod": "2026-08-04"
   },
+  "https://champagne.now/fr/houses/pierre-peters-fr/": {
+    "hash": "1757aa46336a487d",
+    "lastmod": "2026-08-28"
+  },
   "https://champagne.now/fr/houses/pol-roger-fr/": {
     "hash": "e898e5d72e006657",
     "lastmod": "2026-08-04"
@@ -440,7 +448,7 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/fr/journal/": {
-    "hash": "7aff0260bee2c765",
+    "hash": "b4b655271110d6cd",
     "lastmod": "2026-08-28"
   },
   "https://champagne.now/fr/legal/affiliation/": {

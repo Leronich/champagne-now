@@ -238,6 +238,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/moet-chandon-fr/"/>
   </url>
   <url>
+    <loc>https://champagne.now/en/houses/pierre-peters/</loc>
+    <lastmod>2026-08-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/pierre-peters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/pierre-peters-fr/"/>
+  </url>
+  <url>
     <loc>https://champagne.now/en/houses/pol-roger/</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -802,6 +810,14 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/moet-chandon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/moet-chandon-fr/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/fr/houses/pierre-peters-fr/</loc>
+    <lastmod>2026-08-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/pierre-peters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/pierre-peters-fr/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/pol-roger-fr/</loc>

@@ -51,6 +51,7 @@ MANUELLES = {
         "alexandre-bonnet":        "alexandre-bonnet-fr",
         "drappier":                "drappier-fr",
         "fleury":                  "fleury-fr",
+        "pierre-peters":           "pierre-peters-fr",
         "larmandier-bernier":      "larmandier-bernier-fr",
     },
     "history": {
