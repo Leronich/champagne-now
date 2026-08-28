@@ -50,6 +50,7 @@ MANUELLES = {
     "houses": {
         "drappier":                "drappier-fr",
         "fleury":                  "fleury-fr",
+        "larmandier-bernier":      "larmandier-bernier-fr",
     },
     "history": {
         "champagne-wwii":          "champagne-guerre-fr",

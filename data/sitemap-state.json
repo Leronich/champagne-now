@@ -76,8 +76,8 @@
     "lastmod": "2026-08-17"
   },
   "https://champagne.now/en/houses/": {
-    "hash": "8a3e117e72fdbbe3",
-    "lastmod": "2026-08-26"
+    "hash": "949d1754e9fb6591",
+    "lastmod": "2026-08-28"
   },
   "https://champagne.now/en/houses/billecart-salmon/": {
     "hash": "d4e14ba30989a612",
@@ -106,6 +106,10 @@
   "https://champagne.now/en/houses/krug/": {
     "hash": "e50c3779674f5503",
     "lastmod": "2026-08-17"
+  },
+  "https://champagne.now/en/houses/larmandier-bernier/": {
+    "hash": "c37112174fa949ac",
+    "lastmod": "2026-08-28"
   },
   "https://champagne.now/en/houses/moet-chandon/": {
     "hash": "43750e20ac90b75e",
@@ -148,8 +152,8 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/en/journal/": {
-    "hash": "efc524474c72427b",
-    "lastmod": "2026-08-26"
+    "hash": "ccdc6bb13d4dd95d",
+    "lastmod": "2026-08-28"
   },
   "https://champagne.now/en/legal/affiliate/": {
     "hash": "68c19398edb34742",
@@ -352,8 +356,8 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/fr/houses/": {
-    "hash": "379d8004220c02b2",
-    "lastmod": "2026-08-26"
+    "hash": "c71b5ea9bfdf6347",
+    "lastmod": "2026-08-28"
   },
   "https://champagne.now/fr/houses/billecart-salmon-fr/": {
     "hash": "5322f2d742353750",
@@ -382,6 +386,10 @@
   "https://champagne.now/fr/houses/krug-fr/": {
     "hash": "b00d4aedc675c1bf",
     "lastmod": "2026-08-04"
+  },
+  "https://champagne.now/fr/houses/larmandier-bernier-fr/": {
+    "hash": "ce189e1a742ddfa8",
+    "lastmod": "2026-08-28"
   },
   "https://champagne.now/fr/houses/moet-chandon-fr/": {
     "hash": "69e1f03075c371f8",
@@ -424,8 +432,8 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/fr/journal/": {
-    "hash": "ecf89b8fa465d5c7",
-    "lastmod": "2026-08-26"
+    "hash": "016ef67d5eb6893d",
+    "lastmod": "2026-08-28"
   },
   "https://champagne.now/fr/legal/affiliation/": {
     "hash": "e21af097bd0dbf5d",
