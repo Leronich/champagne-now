@@ -48,6 +48,7 @@ MANUELLES = {
         "champagne-fried-chicken": "champagne-poulet-frit-fr",
     },
     "houses": {
+        "alexandre-bonnet":        "alexandre-bonnet-fr",
         "drappier":                "drappier-fr",
         "fleury":                  "fleury-fr",
         "larmandier-bernier":      "larmandier-bernier-fr",

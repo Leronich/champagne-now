@@ -158,6 +158,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/"/>
   </url>
   <url>
+    <loc>https://champagne.now/en/houses/alexandre-bonnet/</loc>
+    <lastmod>2026-08-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/alexandre-bonnet/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/alexandre-bonnet-fr/"/>
+  </url>
+  <url>
     <loc>https://champagne.now/en/houses/billecart-salmon/</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -714,6 +722,14 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/fr/houses/alexandre-bonnet-fr/</loc>
+    <lastmod>2026-08-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/alexandre-bonnet/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/alexandre-bonnet-fr/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/billecart-salmon-fr/</loc>

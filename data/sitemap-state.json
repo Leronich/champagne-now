@@ -76,7 +76,11 @@
     "lastmod": "2026-08-17"
   },
   "https://champagne.now/en/houses/": {
-    "hash": "949d1754e9fb6591",
+    "hash": "67bd747f11760eff",
+    "lastmod": "2026-08-28"
+  },
+  "https://champagne.now/en/houses/alexandre-bonnet/": {
+    "hash": "0535af3290cc9446",
     "lastmod": "2026-08-28"
   },
   "https://champagne.now/en/houses/billecart-salmon/": {
@@ -152,7 +156,7 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/en/journal/": {
-    "hash": "ccdc6bb13d4dd95d",
+    "hash": "6278663285200d59",
     "lastmod": "2026-08-28"
   },
   "https://champagne.now/en/legal/affiliate/": {
@@ -356,7 +360,11 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/fr/houses/": {
-    "hash": "c71b5ea9bfdf6347",
+    "hash": "8118718e6db7a1a3",
+    "lastmod": "2026-08-28"
+  },
+  "https://champagne.now/fr/houses/alexandre-bonnet-fr/": {
+    "hash": "05e1bf9b165fa2e0",
     "lastmod": "2026-08-28"
   },
   "https://champagne.now/fr/houses/billecart-salmon-fr/": {
@@ -432,7 +440,7 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/fr/journal/": {
-    "hash": "016ef67d5eb6893d",
+    "hash": "7aff0260bee2c765",
     "lastmod": "2026-08-28"
   },
   "https://champagne.now/fr/legal/affiliation/": {
