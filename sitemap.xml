@@ -151,7 +151,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/houses/</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-08-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/"/>
@@ -228,6 +228,14 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/larmandier-bernier/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/larmandier-bernier-fr/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/en/houses/launois/</loc>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/launois/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/launois-fr/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/moet-chandon/</loc>
@@ -319,7 +327,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/journal/</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-08-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/journal/"/>
@@ -725,7 +733,7 @@
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-08-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/"/>
@@ -802,6 +810,14 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/larmandier-bernier/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/larmandier-bernier-fr/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/fr/houses/launois-fr/</loc>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/launois/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/launois-fr/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/moet-chandon-fr/</loc>
@@ -893,7 +909,7 @@
   </url>
   <url>
     <loc>https://champagne.now/fr/journal/</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-08-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/journal/"/>
