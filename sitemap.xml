@@ -3,9 +3,11 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://champagne.now/</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/contact/</loc>
@@ -594,6 +596,14 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/vintage-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/vintage-champagne-fr/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/fr/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/contact/</loc>

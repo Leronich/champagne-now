@@ -1,7 +1,7 @@
 {
   "https://champagne.now/": {
-    "hash": "1c4abe8a26cf2e06",
-    "lastmod": "2026-08-15"
+    "hash": "d720bb74de490b97",
+    "lastmod": "2026-12-04"
   },
   "https://champagne.now/en/contact/": {
     "hash": "ea4a75cd9f3fc78b",
@@ -298,6 +298,10 @@
   "https://champagne.now/en/wine-styles/vintage-champagne/": {
     "hash": "526ee077f67286d4",
     "lastmod": "2026-08-15"
+  },
+  "https://champagne.now/fr/": {
+    "hash": "2eb15d269cc59450",
+    "lastmod": "2026-12-04"
   },
   "https://champagne.now/fr/contact/": {
     "hash": "5d22a2a29902de18",
