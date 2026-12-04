@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/static/favicon.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<!-- cn-consent-default-v2: отказ по умолчанию, до любого трекера -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied',
+'ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+try{var c=JSON.parse(localStorage.getItem('cn_consent')||'null');
+if(c&&c.exp>Date.now()&&c.analytics===true){gtag('consent','update',{'analytics_storage':'granted'});}
+}catch(e){}
+gtag('js',new Date());gtag('config','G-J8273H5YMH');
+</script>
+<link rel="stylesheet" href="/static/consent.css" />
+<link rel="stylesheet" href="/static/nav.css" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Trouvez Votre Instant de Champagne — Champagne.now</title>
+<meta name="description" content="Sept questions sur votre soirée, votre humeur, la compagnie à table — et une bouteille choisie comme le ferait un sommelier." />
+<link rel="canonical" href="https://champagne.now/fr/quiz/" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --noir: #0a0807;
+  --gold: #C9A84C;
+  --cream: #F5ECD7;
+  --cream-dim: rgba(245,236,215,.72);
+  --hairline: rgba(201,168,76,.28);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  background: var(--noir); color: var(--cream);
+  font-family: 'EB Garamond', 'Cormorant Garamond', serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+::selection { background: var(--gold); color: var(--noir); }
+em { font-style: italic; color: var(--gold); }
+
+/* NAV */
+.nav {
+  position: fixed; inset: 0 0 auto 0; z-index: 50;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+  padding: 18px 56px;
+  background: rgba(10,8,7,.85);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--hairline);
+}
+.nav-links { display: flex; gap: 36px; }
+/* NAVIGATION — 13px */
+.nav-links a {
+  font-family: 'EB Garamond', serif;
+  letter-spacing: .32em; text-transform: uppercase;
+  font-size: 13px; color: var(--cream-dim); transition: color .3s;
+}
+.nav-links a:hover { color: var(--gold); }
+.wordmark {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500; font-size: 17px; letter-spacing: .42em; text-transform: uppercase;
+  color: var(--cream); display: flex; align-items: center; gap: 20px; justify-self: center;
+}
+.wordmark .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 10px rgba(201,168,76,.7); display: inline-block; flex-shrink: 0; vertical-align: middle; margin: 0 6px; }
+.nav-right { justify-self: end; }
+/* NAVIGATION — 13px */
+.nav-right a { font-family: 'EB Garamond', serif; font-style: italic; font-size: 16px; color: var(--cream-dim); transition: color .3s; }
+.nav-right a:hover { color: var(--gold); }
+
+/* PROGRESS */
+.q-progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; background: rgba(201,168,76,.15); z-index: 100; }
+.q-progress-fill { height: 100%; width: 0%; background: var(--gold); transition: width .6s cubic-bezier(.4,0,.2,1); }
+
+/* SHELL */
+.quiz-shell {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  padding: 100px 40px 60px; position: relative;
+}
+.q-bg { position: fixed; inset: 0; pointer-events: none; z-index: 0; display: flex; align-items: center; justify-content: center; }
+.q-bg-ring { position: absolute; border-radius: 50%; border: 1px solid var(--gold); opacity: .06; }
+
+/* SCREENS */
+.q-screen {
+  display: flex; flex-direction: column; align-items: center;
+  width: 100%; max-width: 760px;
+  opacity: 0; transform: translateY(24px);
+  transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1);
+  pointer-events: none; position: absolute;
+}
+.q-screen.active { opacity: 1; transform: none; pointer-events: auto; position: relative; }
+.q-screen.exit { opacity: 0; transform: translateY(-20px); pointer-events: none; position: absolute; }
+
+/* INTRO */
+.intro-wrap { text-align: center; max-width: 620px; position: relative; z-index: 1; }
+
+/* META — 13px */
+.intro-label {
+  font-family: 'EB Garamond', serif;
+  letter-spacing: .42em; text-transform: uppercase;
+  font-size: 13px; color: var(--gold);
+  display: inline-flex; align-items: center; gap: 14px; margin-bottom: 32px;
+}
+.intro-label::before, .intro-label::after { content: ""; width: 28px; height: 1px; background: var(--gold); }
+
+/* DISPLAY HEADING — 40px+ */
+.intro-h {
+  font-family: 'Cormorant Garamond', serif; font-weight: 300;
+  font-size: clamp(45px, 7vw, 85px); line-height: .95; letter-spacing: -.01em;
+  color: var(--cream); margin-bottom: 28px;
+}
+
+/* BODY TEXT — 18px */
+.intro-p {
+  font-family: 'EB Garamond', serif; font-style: italic;
+  font-size: 22px; line-height: 1.72; color: var(--cream-dim);
+  max-width: 560px; margin: 0 auto 44px;
+}
+
+/* NAVIGATION — 13px */
+.btn-gold {
+  font-family: 'EB Garamond', serif;
+  font-size: 14px; letter-spacing: .36em; text-transform: uppercase;
+  padding: 18px 40px; border: 1px solid var(--gold);
+  color: var(--noir); background: var(--gold); cursor: pointer;
+  transition: all .45s cubic-bezier(.4,0,.2,1);
+  display: inline-flex; align-items: center; gap: 14px; margin-bottom: 52px;
+}
+.btn-gold:hover { background: transparent; color: var(--gold); }
+
+/* LENGTH / TIME / RESULT */
+.intro-meta { display: flex; justify-content: center; gap: 56px; flex-wrap: wrap; }
+.intro-meta span { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+/* MICRO LABEL — 12px */
+.intro-meta span b {
+  font-family: 'EB Garamond', serif; font-style: normal; font-weight: 500;
+  font-size: 22px; letter-spacing: .36em; text-transform: uppercase; color: var(--gold);
+}
+/* SECONDARY TEXT — 15px */
+.intro-meta span i {
+  font-family: 'EB Garamond', serif; font-style: italic;
+  font-size: 22px; color: var(--cream-dim);
+}
+
+/* QUESTION SCREEN */
+/* META — 13px */
+.q-step {
+  font-family: 'EB Garamond', serif; letter-spacing: .4em; text-transform: uppercase;
+  font-size: 15px; color: var(--gold); margin-bottom: 24px; text-align: center;
+}
+/* DISPLAY HEADING */
+.q-question {
+  font-family: 'Cormorant Garamond', serif; font-weight: 300;
+  font-size: clamp(32px, 5vw, 58px); line-height: 1.05; letter-spacing: -.01em;
+  color: var(--cream); text-align: center; margin-bottom: 12px;
+}
+/* BODY TEXT — 17px */
+.q-subtitle {
+  font-family: 'EB Garamond', serif; font-style: italic;
+  font-size: 22px; color: var(--cream-dim); text-align: center; margin-bottom: 40px;
+}
+
+/* OPTIONS */
+.q-options { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; width: 100%; margin-bottom: 36px; }
+.q-options.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.q-opt {
+  background: rgba(201,168,76,.04); border: 1px solid var(--hairline);
+  padding: 22px 20px 20px; cursor: pointer; text-align: left;
+  transition: border-color .35s, background .35s;
+  display: flex; flex-direction: column; gap: 5px;
+}
+.q-opt:hover { border-color: rgba(201,168,76,.5); background: rgba(201,168,76,.07); }
+.q-opt.selected { border-color: var(--gold); background: rgba(201,168,76,.10); }
+/* SUBHEADING — 19px */
+.q-opt-icon { font-size: 19px; margin-bottom: 4px; opacity: .85; }
+/* SUBHEADING — 22px */
+.q-opt-label { font-family: 'Cormorant Garamond', serif; font-size: 25px; color: var(--cream); line-height: 1.1; }
+/* SECONDARY TEXT — 15px */
+.q-opt-sub { font-family: 'EB Garamond', serif; font-style: italic; font-size: 22px; color: var(--cream-dim); line-height: 1.5; }
+
+/* CONTINUE BUTTON — 13px */
+.q-next {
+  font-family: 'EB Garamond', serif;
+  font-size: 13px; letter-spacing: .36em; text-transform: uppercase;
+  padding: 16px 36px; border: 1px solid var(--gold);
+  color: var(--cream); background: transparent; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 14px;
+  opacity: 0; pointer-events: none; transition: opacity .4s, background .35s, color .35s;
+}
+.q-next.visible { opacity: 1; pointer-events: auto; }
+.q-next:hover { background: rgba(201,168,76,.08); color: var(--gold); }
+.arrow { width: 18px; height: 1px; background: currentColor; position: relative; display: inline-block; flex-shrink: 0; transition: width .35s; }
+.arrow::after { content: ""; position: absolute; right: 0; top: -3px; width: 7px; height: 7px; border-top: 1px solid currentColor; border-right: 1px solid currentColor; transform: rotate(45deg); }
+.q-next:hover .arrow { width: 28px; }
+
+/* RESULT */
+.result-wrap { text-align: center; max-width: 680px; width: 100%; position: relative; z-index: 1; }
+/* META — 13px */
+.result-eyebrow { font-family: 'EB Garamond', serif; letter-spacing: .4em; text-transform: uppercase; font-size: 13px; color: var(--gold); margin-bottom: 18px; }
+/* DISPLAY HEADING */
+.result-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(36px, 6vw, 68px); line-height: .95; letter-spacing: -.01em; color: var(--cream); margin-bottom: 10px; }
+/* SECONDARY TEXT — 15px */
+.result-house { font-family: 'EB Garamond', serif; font-style: italic; font-size: 15px; color: var(--gold); margin-bottom: 36px; }
+.result-card { border: 1px solid var(--hairline); padding: 40px 44px; background: rgba(201,168,76,.03); margin-bottom: 28px; text-align: left; }
+/* MICRO LABEL — 12px */
+.result-style { font-family: 'EB Garamond', serif; letter-spacing: .38em; text-transform: uppercase; font-size: 13px; color: var(--gold); margin-bottom: 18px; }
+/* BODY TEXT — 17px */
+.result-note { font-family: 'EB Garamond', serif; font-size: 17px; line-height: 1.8; color: var(--cream-dim); margin-bottom: 24px; }
+/* SECONDARY TEXT — 15px */
+.result-ritual { font-family: 'EB Garamond', serif; font-style: italic; font-size: 15px; line-height: 1.7; color: var(--cream-dim); border-top: 1px solid var(--hairline); padding-top: 22px; }
+/* SECONDARY TEXT — 15px */
+.result-price { font-family: 'EB Garamond', serif; font-style: italic; font-size: 15px; color: var(--gold); margin-bottom: 24px; }
+.result-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 28px; }
+/* NAVIGATION — 13px */
+.btn-ghost { font-family: 'EB Garamond', serif; font-size: 13px; letter-spacing: .36em; text-transform: uppercase; padding: 16px 30px; border: 1px solid var(--hairline); color: var(--cream-dim); background: transparent; cursor: pointer; transition: border-color .35s, color .35s; }
+.btn-ghost:hover { border-color: var(--gold); color: var(--cream); }
+/* META — 13px */
+.result-disclaimer { font-family: 'EB Garamond', serif; font-style: italic; font-size: 13px; color: var(--cream-dim); opacity: .5; margin-top: 28px; text-align: center; }
+.result-disclaimer a { color: var(--cream-dim); border-bottom: 1px solid var(--hairline); }
+
+@media (max-width: 640px) {
+  .nav { padding: 14px 20px; grid-template-columns: auto 1fr auto; }
+  .nav-links { display: none; }
+  .quiz-shell { padding: 90px 16px 50px; }
+  .q-options { grid-template-columns: 1fr; }
+  .q-options.cols-3 { grid-template-columns: 1fr 1fr; }
+  .result-card { padding: 28px 20px; }
+  .intro-meta { gap: 28px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-links">
+    <a href="/fr/terroir/">La Région</a>
+    <a href="/fr/wine-styles/">Le Vin</a>
+    <a href="/fr/">Accueil</a>
+  </div>
+  <div class="wordmark"><a href="/fr/">Champagne&nbsp;•&nbsp;now</a></div>
+  <div class="nav-right"><a href="/fr/">← Retour</a></div>
+  <button class="nav-burger" type="button" aria-label="Menu" aria-controls="navOverlay" aria-expanded="false">&#9776;</button>
+</nav>
+
+<div class="q-progress"><div class="q-progress-fill" id="progressFill"></div></div>
+
+<main class="quiz-shell">
+  <div class="q-bg">
+    <div class="q-bg-ring" style="width:500px;height:500px"></div>
+    <div class="q-bg-ring" style="width:800px;height:800px;opacity:.04"></div>
+    <div class="q-bg-ring" style="width:1100px;height:1100px;opacity:.025"></div>
+  </div>
+
+  <!-- INTRO -->
+  <div class="q-screen active" id="screen-intro">
+    <div class="intro-wrap">
+      <div class="intro-label">Le Jeu · Le Quiz</div>
+      <h1 class="intro-h">Dites-nous l'<em>heure.</em><br/>Nous verserons le <em>vin.</em></h1>
+      <p class="intro-p">Sept questions sur votre soirée, votre humeur, la compagnie à table — et une bouteille choisie comme le ferait un sommelier, à voix basse, penché vers vous.</p>
+      <button class="btn-gold" onclick="startQuiz()">Commencer le quiz <span style="width:16px;height:1px;background:currentColor;display:inline-block;position:relative;top:1px;margin-left:4px"></span></button>
+      <div class="intro-meta">
+        <span><b>Durée</b><i>Sept questions</i></span>
+        <span><b>Temps</b><i>Deux minutes</i></span>
+        <span><b>Résultat</b><i>Une bouteille, une histoire</i></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUESTIONS -->
+  <div class="q-screen" id="screen-questions">
+    <div class="q-step" id="stepLabel">Question 1 sur 7</div>
+    <h2 class="q-question" id="qText"></h2>
+    <p class="q-subtitle" id="qSub"></p>
+    <div class="q-options" id="qOptions"></div>
+    <button class="q-next" id="nextBtn" onclick="nextQuestion()">
+      Continuer <span class="arrow"></span>
+    </button>
+  </div>
+
+  <!-- RESULT -->
+  <div class="q-screen" id="screen-result">
+    <div class="result-wrap" id="resultWrap"></div>
+  </div>
+
+</main>
+
+<script>
+const QUESTIONS = [
+  {
+    q: "Que <em>célébrez</em>-vous ?",
+    sub: "Ou peut-être qu'aucune raison n'est nécessaire.",
+    options: [
+      { icon: "💍", label: "Un grand moment", sub: "Mariage, anniversaire, promotion", value: "milestone" },
+      { icon: "🌙", label: "Une soirée tranquille", sub: "Juste vous, ou quelqu'un de proche", value: "quiet" },
+      { icon: "🥂", label: "Des retrouvailles", sub: "Vieux amis, visages familiers", value: "reunion" },
+      { icon: "✦", label: "Aucune raison", sub: "Un mardi aussi le mérite", value: "tuesday" },
+    ]
+  },
+  {
+    q: "Combien de personnes à <em>table ?</em>",
+    sub: "La taille du groupe façonne le vin.",
+    options: [
+      { icon: "①", label: "Juste moi", sub: "Un instant solitaire", value: "solo" },
+      { icon: "②", label: "Nous deux", sub: "Intime, sans hâte", value: "two" },
+      { icon: "⑤", label: "Un petit groupe", sub: "Quatre à six", value: "small" },
+      { icon: "✦", label: "Une vraie réunion", sub: "Sept ou plus", value: "large" },
+    ]
+  },
+  {
+    q: "Quelle est votre <em>humeur</em> en ce moment ?",
+    sub: "Soyez honnête. Le vin le saura.",
+    options: [
+      { icon: "◈", label: "Contemplatif", sub: "Calme, philosophique", value: "contemplative" },
+      { icon: "◉", label: "Festif", sub: "Prêt à célébrer bruyamment", value: "festive" },
+      { icon: "◇", label: "Romantique", sub: "Rien que vous deux", value: "romantic" },
+      { icon: "◎", label: "Triomphant", sub: "Quelque chose a été gagné aujourd'hui", value: "triumphant" },
+    ]
+  },
+  {
+    q: "Que mangerez-vous <em>ce soir ?</em>",
+    sub: "Le champagne n'est pas qu'un apéritif.",
+    options: [
+      { icon: "🦪", label: "Fruits de mer ou huîtres", sub: "Iodé et vif", value: "seafood" },
+      { icon: "🧀", label: "Fromage et charcuterie", sub: "Une soirée à grignoter", value: "cheese" },
+      { icon: "🍗", label: "Quelque chose de généreux", sub: "Riche et satisfaisant", value: "indulgent" },
+      { icon: "◌", label: "Rien n'est encore décidé", sub: "La bouteille vient d'abord", value: "nothing" },
+    ]
+  },
+  {
+    q: "Que pensez-vous des <em>bulles ?</em>",
+    sub: "Certains veulent de l'électricité. D'autres, de la soie.",
+    options: [
+      { icon: "◦", label: "Fines et persistantes", sub: "Une texture délicate et fine", value: "fine" },
+      { icon: "○", label: "Vives et énergiques", sub: "La montée classique du champagne", value: "lively" },
+      { icon: "●", label: "Riches et crémeuses", sub: "Une sensation en bouche luxueuse", value: "creamy" },
+    ],
+    cols: 3
+  },
+  {
+    q: "Que recherchez-vous dans une <em>saveur ?</em>",
+    sub: "Votre palais en sait plus que vous ne le pensez.",
+    options: [
+      { icon: "◈", label: "Minérale et précise", sub: "Craie, agrumes, tension", value: "mineral" },
+      { icon: "◉", label: "Fruitée et fraîche", sub: "Pomme, agrumes, brioche", value: "fruity" },
+      { icon: "◇", label: "Riche et complexe", sub: "Noisette, pain grillé", value: "rich" },
+      { icon: "◎", label: "Délicate et florale", sub: "Pétale de rose, pêche blanche", value: "floral" },
+    ]
+  },
+  {
+    q: "Combien souhaitez-vous <em>dépenser ?</em>",
+    sub: "Il n'y a pas de mauvaise réponse.",
+    options: [
+      { icon: "①", label: "Moins de 50 $", sub: "Une valeur sûre au quotidien", value: "budget" },
+      { icon: "②", label: "50 $ – 120 $", sub: "Le juste équilibre qualité-prix", value: "mid" },
+      { icon: "③", label: "120 $ – 250 $", sub: "Une bouteille à la hauteur de l'occasion", value: "premium" },
+      { icon: "✦", label: "Ce qui se fait de mieux", sub: "Pas de plafond ce soir", value: "luxury" },
+    ]
+  }
+];
+
+const RESULTS = {
+  budget_mineral: { house: "/fr/houses/pierre-peters-fr/", style: "Grower Champagne — Blanc de Blancs", title: "Pierre Péters", subtitle: "Cuvée de Réserve · Le Mesnil-sur-Oger", note: "From a sixth-generation family in Le Mesnil-sur-Oger, this blanc de blancs shows what chalk actually tastes like. Precise, saline, with a citrus tension that makes you sit up straighter. At this price, it is one of the most honest bottles in Champagne.", ritual: "<strong>Serve at 8°C.</strong> Pour slowly. Give it ten minutes to open before the first sip. It deserves the attention.", price: "$45–55" },
+  budget_fruity: { house: "/fr/houses/billecart-salmon-fr/", style: "Non-Vintage Brut", title: "Billecart-Salmon", subtitle: "Brut Réserve · Mareuil-sur-Aÿ", note: "The house style at Billecart leans toward freshness and delicacy. Their Brut Réserve opens with green apple and white pear, with a mousse so fine it barely announces itself. Elegant without effort.", ritual: "<strong>For a quiet evening:</strong> a coupe rather than a flute. Wider opening, softer bubbles, more conversation.", price: "$45–60" },
+  mid_mineral: { house: null, style: "Blanc de Blancs — Grand Cru", title: "Salon", subtitle: "Le Mesnil · Côte des Blancs", note: "Salon makes one wine, from one village, in one year — only when the year warrants it. If you find a recent release, you are tasting Chardonnay from pure chalk at its most austere and most thrilling. Not a wine for small talk.", ritual: "<strong>This wine needs food.</strong> Plateau de fruits de mer, or aged Comté. Something with salt and substance.", price: "$400–500" },
+  mid_fruity: { house: "/fr/houses/taittinger-fr/", style: "Non-Vintage Brut — Classic Blend", title: "Taittinger", subtitle: "Brut Réserve · Reims", note: "Taittinger uses more Chardonnay than most grandes maisons, which gives their Brut Réserve an elegance and freshness that suits almost every occasion. The house that remained family-owned when others sold. Something in the wine remembers this.", ritual: "<strong>For a gathering:</strong> open two bottles simultaneously. The first disappears faster than you expect.", price: "$55–70" },
+  mid_rich: { house: "/fr/houses/bollinger-fr/", style: "Non-Vintage — Pinot Noir Driven", title: "Bollinger", subtitle: "Special Cuvée · Aÿ", note: "Bollinger ferments in small oak foudres, which is unusual, and ages longer than most. The result is a champagne with weight and authority — toasted hazelnuts, ripe apple, a finish that lingers like a good argument. The wine preferred by people who find most champagne too light.", ritual: "<strong>With food, always.</strong> Aged Comté, roasted chicken, or the best fried chicken you can find. This pairing is not a joke.", price: "$65–80" },
+  mid_floral: { house: "/fr/houses/billecart-salmon-fr/", style: "Rosé — Non-Vintage", title: "Billecart-Salmon", subtitle: "Brut Rosé · Mareuil-sur-Aÿ", note: "The most celebrated rosé in Champagne for a reason. Pale salmon-pink, with wild strawberry and rose petal that never tips into sweetness. The mousse is impossibly fine. It is beautiful on the inside too.", ritual: "<strong>Romantic evenings:</strong> serve slightly colder than you think, around 6°C. The cold preserves the delicacy.", price: "$75–90" },
+  premium_mineral: { house: "/fr/houses/krug-fr/", style: "Vintage Blanc de Blancs", title: "Krug", subtitle: "Clos du Mesnil · Le Mesnil-sur-Oger", note: "From a 1.84-hectare walled vineyard in Le Mesnil-sur-Oger, this is one of the most singular wines made anywhere. Pure Chardonnay from pure chalk. The bubbles seem almost dissolved into silk. A wine that makes you quiet.", ritual: "<strong>Serve in a wide-bowled glass, not a flute.</strong> The wine needs room. Pour small amounts, return often.", price: "$800–1,000" },
+  premium_rich: { house: "/fr/houses/krug-fr/", style: "Prestige Cuvée — Multi-Vintage", title: "Krug", subtitle: "Grande Cuvée · Reims", note: "Krug blends 120 wines from 12 different years. The result is a champagne that doesn't taste like any particular vintage — it tastes like Krug. Hazelnut and toasted brioche, yes, but also something structural underneath, like the inside of a walnut shell.", ritual: "<strong>No occasion required.</strong> Open it when the moment feels right. The bottle will confirm you were correct.", price: "$180–220" },
+  luxury_any: { house: "/fr/houses/dom-perignon-fr/", style: "Prestige Cuvée — Vintage", title: "Dom Pérignon", subtitle: "Vintage · Hautvillers", note: "Dom Pérignon spent his life trying to get the bubbles out of his wine. His name now sells more bubbles than anyone in history. He would not have found this funny. What he would recognise: the weight, the minerality, the way the wine holds itself together across decades.", ritual: "<strong>Decant for 20 minutes</strong> before serving. Dom Pérignon opens slowly, like a person who has nothing to prove.", price: "$200–250" },
+  default: { house: "/fr/houses/moet-chandon-fr/", style: "Non-Vintage Brut", title: "Moët & Chandon", subtitle: "Impérial Brut · Épernay", note: "The world's most recognised champagne exists for a reason. Green apple, soft brioche, a mousse that is present but not demanding. Twenty-eight million bottles a year, and yet the consistency is remarkable. For any occasion, any table, any mood.", ritual: "<strong>The universal opening:</strong> thumb over cork, twist slowly, let the sigh — not the pop — mark the moment.", price: "$45–60" }
+};
+
+let currentQ = 0, answers = [], selected = null;
+
+function startQuiz() {
+  transition('screen-intro', 'screen-questions');
+  setTimeout(() => renderQuestion(0), 400);
+}
+function transition(from, to) {
+  const f = document.getElementById(from), t = document.getElementById(to);
+  f.classList.add('exit'); f.classList.remove('active');
+  setTimeout(() => { f.classList.remove('exit'); t.classList.add('active'); }, 350);
+}
+function renderQuestion(idx) {
+  const q = QUESTIONS[idx];
+  document.getElementById('stepLabel').textContent = `Question ${idx+1} sur ${QUESTIONS.length}`;
+  document.getElementById('qText').innerHTML = q.q;
+  document.getElementById('qSub').textContent = q.sub || '';
+  const opts = document.getElementById('qOptions');
+  opts.className = 'q-options' + (q.cols === 3 ? ' cols-3' : '');
+  opts.innerHTML = q.options.map((o, i) => `
+    <button class="q-opt" onclick="selectOpt(${i}, '${o.value}')">
+      <span class="q-opt-icon">${o.icon}</span>
+      <span class="q-opt-label">${o.label}</span>
+      <span class="q-opt-sub">${o.sub}</span>
+    </button>`).join('');
+  selected = null;
+  document.getElementById('nextBtn').classList.remove('visible');
+  updateProgress(idx);
+}
+function selectOpt(idx, value) {
+  document.querySelectorAll('.q-opt').forEach(b => b.classList.remove('selected'));
+  document.querySelectorAll('.q-opt')[idx].classList.add('selected');
+  selected = value;
+  document.getElementById('nextBtn').classList.add('visible');
+}
+function nextQuestion() {
+  if (selected === null) return;
+  answers.push(selected);
+  if (currentQ < QUESTIONS.length - 1) {
+    currentQ++;
+    const qs = document.getElementById('screen-questions');
+    qs.style.opacity = '0'; qs.style.transform = 'translateY(-20px)';
+    setTimeout(() => {
+      renderQuestion(currentQ);
+      qs.style.transition = 'none'; qs.style.transform = 'translateY(20px)'; qs.style.opacity = '0';
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        qs.style.transition = ''; qs.style.opacity = '1'; qs.style.transform = 'none';
+      }));
+    }, 300);
+  } else { updateProgress(QUESTIONS.length); showResult(); }
+}
+function updateProgress(idx) {
+  document.getElementById('progressFill').style.width = (idx / QUESTIONS.length * 100) + '%';
+}
+function getResult() {
+  const budget = answers[6], flavour = answers[5];
+  if (budget === 'luxury') return RESULTS.luxury_any;
+  if (budget === 'premium' && flavour === 'mineral') return RESULTS.premium_mineral;
+  if (budget === 'premium' && flavour === 'rich') return RESULTS.premium_rich;
+  if (budget === 'premium') return RESULTS.luxury_any;
+  if (budget === 'mid' && flavour === 'mineral') return RESULTS.mid_mineral;
+  if (budget === 'mid' && flavour === 'rich') return RESULTS.mid_rich;
+  if (budget === 'mid' && flavour === 'floral') return RESULTS.mid_floral;
+  if (budget === 'mid' && flavour === 'fruity') return RESULTS.mid_fruity;
+  if (budget === 'budget' && flavour === 'mineral') return RESULTS.budget_mineral;
+  if (budget === 'budget' && flavour === 'fruity') return RESULTS.budget_fruity;
+  return RESULTS.default;
+}
+function showResult() {
+  const r = getResult();
+  const moodMap = { contemplative: 'Une soirée contemplative', festive: 'Une occasion festive', romantic: 'Une soirée romantique', triumphant: 'Un jour triomphant' };
+  document.getElementById('resultWrap').innerHTML = `
+    <div class="result-eyebrow">${moodMap[answers[2]] || 'Votre instant'} · Votre Champagne</div>
+    <div class="result-title"><em>${r.title}</em></div>
+    <div class="result-house">${r.subtitle}</div>
+    <div class="result-card">
+      <div class="result-style">${r.style}</div>
+      <p class="result-note">${r.note}</p>
+      <div class="result-ritual">${r.ritual}</div>
+    </div>
+    <div class="result-price">Prix approximatif : ${r.price}</div>
+    <div class="result-btns">
+      ${r.house ? `<a href="${r.house}" class="btn-gold">Découvrir ${r.title} →</a>` : ''}
+      <button class="btn-ghost" onclick="restartQuiz()">Refaire le quiz</button>
+    </div>
+    <p class="result-disclaimer">Champagne.now perçoit une commission si vous achetez via nos liens — sans frais supplémentaires pour vous. <a href="/fr/legal/affiliation/">Politique d'affiliation</a></p>`;
+  transition('screen-questions', 'screen-result');
+  document.getElementById('progressFill').style.width = '100%';
+}
+function restartQuiz() {
+  currentQ = 0; answers = []; selected = null;
+  transition('screen-result', 'screen-questions');
+  setTimeout(() => renderQuestion(0), 400);
+}
+</script>
+<script defer src="/static/nav.js"></script>
+<script defer src="/static/consent.js"></script>
+<div class="nav-overlay" id="navOverlay">
+  <button class="nav-overlay-close" type="button" aria-label="Fermer">&#10005;</button>
+  <nav class="nav-overlay-links" aria-label="Menu">
+    <a href="/fr/terroir/">La Région</a>
+    <a href="/fr/wine-styles/">Le Vin</a>
+    <a href="/fr/history/">Histoire</a>
+    <a href="/fr/houses/">Maisons</a>
+    <a href="/fr/visit/">Visiter</a>
+    <a href="/fr/in-the-cellar/">Dans les Caves</a>
+    <a href="/fr/food-and-champagne/">Gastronomie & Champagne</a>
+    <a href="/fr/journal/">Journal</a>
+    <a href="/fr/quiz/">Quiz</a>
+    <div class="nav-overlay-lang"><a href="/en/quiz/">EN</a> · <b>FR</b></div>
+  </nav>
+</div>
+</body>
+</html>
