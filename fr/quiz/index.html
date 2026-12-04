@@ -70,7 +70,10 @@ em { font-style: italic; color: var(--gold); }
   color: var(--cream); display: flex; align-items: center; gap: 20px; justify-self: center;
 }
 .wordmark .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 10px rgba(201,168,76,.7); display: inline-block; flex-shrink: 0; vertical-align: middle; margin: 0 6px; }
-.nav-right { justify-self: end; }
+.nav-right { justify-self: end; display: flex; align-items: center; gap: 30px; }
+.nav-right .lang { font-family: 'EB Garamond', serif; font-size: 13px; letter-spacing: .32em; color: var(--cream-dim); }
+.nav-right .lang b { color: var(--gold); font-weight: 500; }
+.nav-right .lang a { font-style: normal; font-size: 13px; }
 /* NAVIGATION — 13px */
 .nav-right a { font-family: 'EB Garamond', serif; font-style: italic; font-size: 16px; color: var(--cream-dim); transition: color .3s; }
 .nav-right a:hover { color: var(--gold); }
@@ -228,6 +231,7 @@ em { font-style: italic; color: var(--gold); }
 @media (max-width: 640px) {
   .nav { padding: 14px 20px; grid-template-columns: auto 1fr auto; }
   .nav-links { display: none; }
+  .nav-right .lang { display: none; }
   .quiz-shell { padding: 90px 16px 50px; }
   .q-options { grid-template-columns: 1fr; }
   .q-options.cols-3 { grid-template-columns: 1fr 1fr; }
@@ -245,7 +249,7 @@ em { font-style: italic; color: var(--gold); }
     <a href="/fr/">Accueil</a>
   </div>
   <div class="wordmark"><a href="/fr/">Champagne&nbsp;•&nbsp;now</a></div>
-  <div class="nav-right"><a href="/fr/">← Retour</a></div>
+  <div class="nav-right"><div class="lang"><a href="/en/quiz/">EN</a> · <b>FR</b></div><a href="/fr/">← Retour</a></div>
   <button class="nav-burger" type="button" aria-label="Menu" aria-controls="navOverlay" aria-expanded="false">&#9776;</button>
 </nav>
 
