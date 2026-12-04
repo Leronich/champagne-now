@@ -372,6 +372,8 @@
     <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/quiz/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/</loc>
@@ -615,7 +617,7 @@
   </url>
   <url>
     <loc>https://champagne.now/fr/editorial/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/editorial/"/>
@@ -956,6 +958,14 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/legal/cookies/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/legal/cookies/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/fr/quiz/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/quiz/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/</loc>

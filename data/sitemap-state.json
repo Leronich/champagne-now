@@ -300,7 +300,7 @@
     "lastmod": "2026-08-15"
   },
   "https://champagne.now/fr/": {
-    "hash": "2eb15d269cc59450",
+    "hash": "2dc554b658b7adaa",
     "lastmod": "2026-12-04"
   },
   "https://champagne.now/fr/contact/": {
@@ -308,8 +308,8 @@
     "lastmod": "2026-08-16"
   },
   "https://champagne.now/fr/editorial/": {
-    "hash": "bcdaa7e883940b0a",
-    "lastmod": "2026-08-04"
+    "hash": "b108e87aee5530c7",
+    "lastmod": "2026-12-04"
   },
   "https://champagne.now/fr/food-and-champagne/": {
     "hash": "b632ef921f747ae6",
@@ -478,6 +478,10 @@
   "https://champagne.now/fr/legal/cookies/": {
     "hash": "d092756fabc078da",
     "lastmod": "2026-08-15"
+  },
+  "https://champagne.now/fr/quiz/": {
+    "hash": "4bd189609fd31bd5",
+    "lastmod": "2026-12-04"
   },
   "https://champagne.now/fr/terroir/": {
     "hash": "fe23902e0302d657",
