@@ -1,3 +1,4 @@
+raise SystemExit("Obsolete script: it would damage the current pages. See _obsolete/README.md")
 """
 scripts/add_mobile_menu.py
 Гамбургер и полноэкранное меню на все страницы.

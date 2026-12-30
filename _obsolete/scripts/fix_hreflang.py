@@ -1,3 +1,4 @@
+raise SystemExit("Obsolete script: it would damage the current pages. See _obsolete/README.md")
 """
 scripts/fix_hreflang.py
 Приводит hreflang и переключатель языка к тому, что реально лежит на диске.

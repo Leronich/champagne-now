@@ -1,6 +1,7 @@
 # _obsolete
 
-One-off scripts kept for history. **Do not run them on the site.**
+**None of the scripts in this folder may be run.** They are kept for history only.
+Each one now stops on its first line with an error; do not remove that line.
 
 They date from before the December 2026 rework and carry old templates. Each was
 run on a throwaway copy of the site on 30 December 2026:

@@ -1,3 +1,4 @@
+raise SystemExit("Obsolete script: it would damage the current pages. See _obsolete/README.md")
 """
 scripts/build_hubs.py
 Создаёт страницы разделов, на которые ссылается меню каждой статьи.

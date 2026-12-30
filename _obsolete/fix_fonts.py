@@ -1,3 +1,4 @@
+raise SystemExit("Obsolete script: it would damage the current pages. See _obsolete/README.md")
 import re
 import os
 import glob

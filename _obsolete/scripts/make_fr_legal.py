@@ -1,3 +1,4 @@
+raise SystemExit("Obsolete script: it would damage the current pages. See _obsolete/README.md")
 """
 scripts/make_fr_legal.py
 Французские юридические страницы: fr/legal/{cookies,confidentialite,conditions,affiliation}.

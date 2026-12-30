@@ -1,3 +1,4 @@
+raise SystemExit("Obsolete script: it would damage the current pages. See _obsolete/README.md")
 """
 scripts/fix_lang_switcher.py
 Переключатель EN/FR: ссылка ведёт на существующую пару или её нет вовсе.
