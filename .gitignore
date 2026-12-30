@@ -20,3 +20,6 @@ __pycache__/
 .venv/
 venv/
 .wrangler/
+
+# Сборка для публикации (scripts/make_dist.py)
+dist/
