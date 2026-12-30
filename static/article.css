@@ -396,7 +396,7 @@
 .ps-num {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic; font-size: 36px;
-  color: var(--gold); opacity: .4;
+  color: var(--gold); opacity: .6;
   line-height: 1;
 }
 .ps-name {
