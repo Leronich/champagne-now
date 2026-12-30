@@ -22,6 +22,7 @@ DIST = RACINE / "dist"
 DOSSIERS = ["en", "fr", "static"]
 FICHIERS = ["index.html", "404.html", "sitemap.xml", "robots.txt", "_redirects"]
 OPTIONNELS = ["_headers"]
+INTERDITS = {"_obsolete", "scripts", "data", "tests", ".git", ".wrangler"}
 
 
 def main() -> int:
@@ -36,6 +37,10 @@ def main() -> int:
         shutil.copytree(RACINE / nom, DIST / nom)
     for nom in FICHIERS + [n for n in OPTIONNELS if (RACINE / n).exists()]:
         shutil.copy2(RACINE / nom, DIST / nom)
+    fuites = [p for p in DIST.rglob("*") if INTERDITS & set(p.relative_to(DIST).parts) or p.suffix == ".py"]
+    if fuites:
+        print("лишнее в dist/:", *fuites[:5])
+        return 1
     n = sum(1 for p in DIST.rglob("*") if p.is_file())
     print(f"dist/: {n} файлов")
     return 0
