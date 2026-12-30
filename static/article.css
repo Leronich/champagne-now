@@ -927,3 +927,20 @@
   .fact-sources { margin: 36px 0 4px; }
   .fs-item { font-size: 14px; padding-left: 15px; }
 }
+
+/* ── Заголовки вместо <span>/<div> ──────────────────────────────────────────
+   Уровни нужны скринридеру и поиску; вид остаётся от классов. :where() не
+   добавляет специфичности, поэтому правила классов побеждают. */
+:where(h2.label, h3.wca-name, h3.grower-name, h3.pi-name, h3.ms-name, h3.eat-name,
+       h3.tour-name, h3.ps-name, h3.pairing-dish, h3.pc-style, h3.winalist-card-name) {
+  margin: 0; font-size: inherit; font-weight: inherit; line-height: inherit;
+}
+:where(h3.wca-name, h3.grower-name, h3.pi-name, h3.eat-name, h3.pc-style) { display: inline; }
+
+.art-updated {
+  font-family: 'EB Garamond', serif;
+  font-style: italic; font-size: 15px;
+  color: var(--cream-dim); margin: -12px 0 20px;
+}
+.art-byline a { border-bottom: 1px solid var(--hairline); transition: color .3s; }
+.art-byline a:hover { color: var(--gold); }

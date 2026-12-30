@@ -17,14 +17,24 @@ if(c&&c.exp>Date.now()&&c.analytics===true){gtag('consent','update',{'analytics_
 }catch(e){}
 gtag('js',new Date());gtag('config','G-J8273H5YMH');
 </script>
-<link rel="stylesheet" href="/static/consent.css" />
-<link rel="stylesheet" href="/static/nav.css" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>En Cave — Champagne.now</title>
 <meta name="description" content="Prise de mousse, remuage, dégorgement, dosage : ce qui se passe entre la vendange et le bouchon." />
 <link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/" />
 <link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/" />
+<link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/" />
 <link rel="canonical" href="https://champagne.now/fr/in-the-cellar/" />
+<meta property="og:title" content="En Cave — Champagne.now" />
+<meta property="og:description" content="Prise de mousse, remuage, dégorgement, dosage : ce qui se passe entre la vendange et le bouchon." />
+<meta property="og:url" content="https://champagne.now/fr/in-the-cellar/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Champagne.now" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:image" content="https://champagne.now/static/og/in-the-cellar.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,7 +45,13 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
   "publisher": {
     "@type": "Organization",
     "name": "Champagne.now",
-    "url": "https://champagne.now"
+    "url": "https://champagne.now/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://champagne.now/static/og/logo-512.png",
+      "width": 512,
+      "height": 512
+    }
   },
   "hasPart": [
     {
@@ -45,7 +61,7 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
     },
     {
       "@type": "Article",
-      "headline": "Dégorgement et Dosage : Les Derniers Gestes qui Révèlent l&#39;Âme du Champagne",
+      "headline": "Dégorgement et Dosage : Les Derniers Gestes qui Révèlent l'Âme du Champagne",
       "url": "https://champagne.now/fr/in-the-cellar/degorgement-dosage-fr/"
     },
     {
@@ -55,16 +71,16 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
     },
     {
       "@type": "Article",
-      "headline": "Le Pinot Noir en Champagne : L&#39;Épine Dorsale des Grandes Cuvées",
+      "headline": "Le Pinot Noir en Champagne : L'Épine Dorsale des Grandes Cuvées",
       "url": "https://champagne.now/fr/in-the-cellar/pinot-noir-champagne-fr/"
     }
-  ]
+  ],
+  "inLanguage": "fr"
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/static/styles.css" />
+<link rel="preload" href="/static/fonts/cormorant-garamond-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/static/fonts/eb-garamond-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/static/site.css" />
 <link rel="stylesheet" href="/static/article.css" />
 </head>
 <body>
@@ -108,7 +124,7 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
 
 <section class="related">
   <div class="related-inner">
-    <div class="label fade">Tout la rubrique</div>
+    <h2 class="label fade">Tout la rubrique</h2>
     <div class="related-grid">
       <a href="/fr/in-the-cellar/chardonnay-champagne-fr/" class="related-card fade" style="--d:0.05s">
         <div class="rc-type">En Cave</div>
@@ -136,7 +152,7 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
 
 <section class="quiz-strip">
   <div class="quiz-strip-inner fade">
-    <div class="label">Trouvez votre champagne</div>
+    <h2 class="label">Trouvez votre champagne</h2>
     <p class="quiz-strip-text">Sept questions sur votre soirée, votre humeur, la compagnie à table — et une bouteille choisie comme le ferait un sommelier.</p>
     <a href="/fr/quiz/" class="btn btn--filled">Trouvez votre moment<span class="arrow"></span></a>
   </div>
@@ -145,7 +161,7 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
 </main>
 
 <footer class="foot">
-<div>© MMXXV Champagne.now · <i>Maison Indépendante</i></div>
+<div>© MMXXVI Champagne.now · <i>Maison Indépendante</i></div>
 <div class="center">Champagne · Now</div>
 <div class="right">Boire avec lenteur · <i>Take your time</i></div>
 </footer>

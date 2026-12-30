@@ -54,7 +54,7 @@ CHANGEFREQ = "monthly"
 
 RE_CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
 RE_NOINDEX = re.compile(r'<meta[^>]+name="robots"[^>]+noindex', re.I)
-RE_HREFLANG = re.compile(r'<link rel="alternate" hreflang="([a-z]{2})" href="([^"]+)"')
+RE_HREFLANG = re.compile(r'<link rel="alternate" hreflang="([a-z]{2}|x-default)" href="([^"]+)"')
 
 
 # Обвязка страницы: одинакова на всех и меняется разом на всех. Меню, подвал,
@@ -62,8 +62,13 @@ RE_HREFLANG = re.compile(r'<link rel="alternate" hreflang="([a-z]{2})" href="([^
 # Оверлей идёт первым: внутри него лежит свой <nav>, и если сначала сработает
 # альтернатива «<nav>…</nav>», от оверлея останется обёртка с крестиком &#10005;
 # — один символ, из-за которого 115 страниц объявили бы себя изменившимися.
+# Ссылка-перемычка и строка «Updated» сюда же: первая одинакова на всех
+# страницах, вторую пишет этот самый скрипт — дата, меняющая хеш, по которому
+# она вычислена, двигала бы саму себя.
 RE_CHROME = re.compile(
     r'(?is)<div class="nav-overlay".*?</nav>\s*</div>'
+    r'|<a class="skip-link".*?</a>'
+    r'|<div class="art-updated">.*?</div>'
     r"|<nav\b.*?</nav>"
     r"|<footer\b.*?</footer>"
     r'|<div class="breadcrumb-bar".*?</div>\s*</div>')
@@ -157,6 +162,60 @@ def charger_etat() -> dict:
         return json.loads(ETAT.read_text(encoding="utf-8"))
     except json.JSONDecodeError:
         return {}
+
+
+# ── Даты на самих страницах ─────────────────────────────────────────────────
+
+RE_PUB = re.compile(r'("datePublished":\s*")\d{4}-\d{2}-\d{2}(")')
+RE_MOD = re.compile(r'("dateModified":\s*")\d{4}-\d{2}-\d{2}(")')
+RE_MAJ = re.compile(r'<div class="art-updated">.*?</div>', re.S)
+PUBLIE_DEFAUT = "2026-06-04"        # первый коммит репозитория
+MOIS = {"en": ["January", "February", "March", "April", "May", "June", "July",
+               "August", "September", "October", "November", "December"],
+        "fr": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
+               "août", "septembre", "octobre", "novembre", "décembre"]}
+
+
+def dates_de_publication() -> dict:
+    """Путь -> дата коммита, впервые добавившего файл. Один вызов git на всё."""
+    out = subprocess.run(["git", "-c", "core.quotepath=false", "log",
+                          "--diff-filter=A", "--no-renames", "--date=short",
+                          "--format=C %ad", "--name-only", "--", "*.html"],
+                         cwd=RACINE, capture_output=True, timeout=120)
+    dates, jour = {}, PUBLIE_DEFAUT
+    for ligne in out.stdout.decode("utf-8", "replace").splitlines():
+        if ligne.startswith("C "):
+            jour = ligne[2:].strip()
+        elif ligne.strip():
+            dates[ligne.strip()] = jour      # журнал идёт назад: старейший победит
+    return dates
+
+
+def ecrire_dates(etat: dict) -> int:
+    """datePublished, dateModified и видимая строка «Updated» — из одного
+    источника с lastmod. Раньше их правили руками, и 83 статьи из 117
+    показывали поисковику дату, которой не было."""
+    publie, ecrites = dates_de_publication(), 0
+    for path in pages():
+        octets = path.read_bytes()
+        html = octets.decode("utf-8")
+        info = etat.get(url_de(path, html))
+        if not info:
+            continue
+        rel = str(path.relative_to(RACINE)).replace("\\", "/")
+        pub = publie.get(rel, info["lastmod"])
+        mod = max(info["lastmod"], pub)
+        langue = "fr" if rel.startswith("fr/") else "en"
+        annee, mois = mod[:4], MOIS[langue][int(mod[5:7]) - 1]
+        texte = (f"Mis à jour en {mois} {annee}" if langue == "fr"
+                 else f"Updated {mois} {annee}")
+        neuf = RE_PUB.sub(rf"\g<1>{pub}\g<2>", html)
+        neuf = RE_MOD.sub(rf"\g<1>{mod}\g<2>", neuf)
+        neuf = RE_MAJ.sub(f'<div class="art-updated">{texte}</div>', neuf)
+        if neuf != html:
+            path.write_bytes(neuf.encode("utf-8"))
+            ecrites += 1
+    return ecrites
 
 
 def alternates(infos: dict) -> dict:
@@ -264,7 +323,9 @@ def main() -> int:
     ETAT.parent.mkdir(parents=True, exist_ok=True)
     ETAT.write_text(json.dumps(etat, ensure_ascii=False, indent=2, sort_keys=True),
                     encoding="utf-8")
-    print(f"\nзаписано: {SORTIE.name}, {ETAT.relative_to(RACINE)}")
+    ecrites = ecrire_dates(etat)
+    print(f"\nзаписано: {SORTIE.name}, {ETAT.relative_to(RACINE)}; "
+          f"даты обновлены на {ecrites} страницах")
     return 0
 
 

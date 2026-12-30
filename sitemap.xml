@@ -8,6 +8,7 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/contact/</loc>
@@ -16,6 +17,7 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/contact/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/editorial/</loc>
@@ -24,6 +26,7 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/editorial/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/editorial/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/</loc>
@@ -32,6 +35,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/champagne-breakfast/</loc>
@@ -40,6 +44,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-breakfast/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-brunch-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-breakfast/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/champagne-cheese/</loc>
@@ -48,6 +53,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-cheese/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-fromage-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-cheese/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/champagne-dessert/</loc>
@@ -56,6 +62,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-dessert/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-dessert-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-dessert/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/champagne-fried-chicken/</loc>
@@ -64,6 +71,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-fried-chicken/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-poulet-frit-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-fried-chicken/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/champagne-gift-hampers/</loc>
@@ -72,6 +80,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-gift-hampers/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-coffrets-cadeaux-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-gift-hampers/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/champagne-oysters/</loc>
@@ -80,6 +89,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-oysters/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-huitres-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-oysters/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/champagne-sushi/</loc>
@@ -88,6 +98,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-sushi/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-sushi-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-sushi/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/history/</loc>
@@ -96,6 +107,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/history/champagne-appellation/</loc>
@@ -104,6 +116,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/champagne-appellation/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/appellation-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/champagne-appellation/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/history/champagne-prohibition-america/</loc>
@@ -118,6 +131,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/champagne-wwii/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/champagne-guerre-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/champagne-wwii/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/history/dom-perignon-history/</loc>
@@ -126,6 +140,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/dom-perignon-history/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/dom-perignon-histoire-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/dom-perignon-history/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/history/growers-vs-houses/</loc>
@@ -134,6 +149,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/growers-vs-houses/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/recoltants-maisons-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/growers-vs-houses/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/history/methode-champenoise/</loc>
@@ -142,6 +158,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/methode-champenoise/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/methode-champenoise-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/methode-champenoise/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/history/veuve-clicquot-history/</loc>
@@ -150,6 +167,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/veuve-clicquot-history/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/veuve-clicquot-histoire-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/veuve-clicquot-history/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/</loc>
@@ -158,6 +176,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/alexandre-bonnet/</loc>
@@ -166,6 +185,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/alexandre-bonnet/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/alexandre-bonnet-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/alexandre-bonnet/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/billecart-salmon/</loc>
@@ -174,6 +194,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/billecart-salmon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/billecart-salmon-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/billecart-salmon/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/bollinger/</loc>
@@ -182,6 +203,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/bollinger/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/bollinger-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/bollinger/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/dom-perignon/</loc>
@@ -190,6 +212,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/dom-perignon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/dom-perignon-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/dom-perignon/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/drappier/</loc>
@@ -198,6 +221,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/drappier/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/drappier-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/drappier/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/fleury/</loc>
@@ -206,6 +230,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/fleury/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/fleury-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/fleury/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/jacquesson/</loc>
@@ -214,6 +239,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/jacquesson/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/jacquesson-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/jacquesson/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/krug/</loc>
@@ -222,6 +248,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/krug/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/krug-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/krug/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/larmandier-bernier/</loc>
@@ -230,6 +257,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/larmandier-bernier/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/larmandier-bernier-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/larmandier-bernier/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/launois/</loc>
@@ -238,6 +266,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/launois/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/launois-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/launois/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/moet-chandon/</loc>
@@ -246,6 +275,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/moet-chandon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/moet-chandon-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/moet-chandon/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/pierre-peters/</loc>
@@ -254,6 +284,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/pierre-peters/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/pierre-peters-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/pierre-peters/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/pol-roger/</loc>
@@ -262,6 +293,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/pol-roger/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/pol-roger-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/pol-roger/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/ruinart/</loc>
@@ -270,6 +302,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/ruinart/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/ruinart-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/ruinart/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/taittinger/</loc>
@@ -278,6 +311,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/taittinger/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/taittinger-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/taittinger/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/houses/veuve-clicquot/</loc>
@@ -286,6 +320,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/veuve-clicquot/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/veuve-clicquot-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/veuve-clicquot/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/in-the-cellar/</loc>
@@ -294,6 +329,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/in-the-cellar/chardonnay-champagne/</loc>
@@ -302,6 +338,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/chardonnay-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/chardonnay-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/chardonnay-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/in-the-cellar/degorgement-dosage/</loc>
@@ -310,6 +347,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/degorgement-dosage/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/degorgement-dosage-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/degorgement-dosage/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/in-the-cellar/pinot-noir-champagne/</loc>
@@ -318,6 +356,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/pinot-noir-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/pinot-noir-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/pinot-noir-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/in-the-cellar/second-fermentation/</loc>
@@ -326,6 +365,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/second-fermentation/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/deuxieme-fermentation-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/second-fermentation/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/journal/</loc>
@@ -334,6 +374,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/journal/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/journal/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/legal/affiliate/</loc>
@@ -342,6 +383,7 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/legal/affiliate/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/legal/affiliation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/legal/affiliate/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/legal/cookies/</loc>
@@ -350,6 +392,7 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/legal/cookies/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/legal/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/legal/cookies/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/legal/privacy/</loc>
@@ -358,6 +401,7 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/legal/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/legal/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/legal/privacy/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/legal/terms/</loc>
@@ -366,6 +410,7 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/legal/terms/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/legal/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/legal/terms/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/quiz/</loc>
@@ -374,6 +419,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/quiz/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/quiz/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/</loc>
@@ -382,6 +428,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/aube-les-riceys/</loc>
@@ -390,6 +437,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/aube-les-riceys/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/aube-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/aube-les-riceys/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/ay-village/</loc>
@@ -398,6 +446,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/ay-village/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/ay-village-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/ay-village/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/cote-de-sezanne/</loc>
@@ -406,6 +455,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/cote-de-sezanne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/cote-de-sezanne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/cote-de-sezanne/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/cote-des-blancs/</loc>
@@ -414,6 +464,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/cote-des-blancs/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/cote-des-blancs-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/cote-des-blancs/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/grand-cru-villages/</loc>
@@ -422,6 +473,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/grand-cru-villages/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/grands-crus-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/grand-cru-villages/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/le-mesnil-sur-oger/</loc>
@@ -430,6 +482,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/le-mesnil-sur-oger/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/mesnil-sur-oger-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/le-mesnil-sur-oger/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/montagne-de-reims/</loc>
@@ -438,6 +491,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/montagne-de-reims/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/montagne-de-reims-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/montagne-de-reims/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/terroir/vallee-de-la-marne/</loc>
@@ -446,6 +500,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/vallee-de-la-marne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/vallee-de-la-marne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/vallee-de-la-marne/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/</loc>
@@ -454,6 +509,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/champagne-cellar-tours/</loc>
@@ -462,6 +518,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/champagne-cellar-tours/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/visite-caves-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/champagne-cellar-tours/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/champagne-stay/</loc>
@@ -470,6 +527,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/champagne-stay/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/hebergement-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/champagne-stay/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/day-trip-paris/</loc>
@@ -478,6 +536,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/day-trip-paris/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/excursion-paris-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/day-trip-paris/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/epernay-guide/</loc>
@@ -486,6 +545,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/epernay-guide/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/epernay-guide-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/epernay-guide/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/harvest-season/</loc>
@@ -494,6 +554,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/harvest-season/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/vendange-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/harvest-season/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/moet-cave-tour/</loc>
@@ -502,6 +563,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/moet-cave-tour/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/visite-moet-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/moet-cave-tour/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/reims-guide/</loc>
@@ -510,6 +572,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/reims-guide/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/reims-guide-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/reims-guide/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/route-touristique/</loc>
@@ -518,6 +581,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/route-touristique/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/route-touristique-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/route-touristique/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/visit/veuve-clicquot-tour/</loc>
@@ -526,6 +590,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/veuve-clicquot-tour/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/visite-veuve-clicquot-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/veuve-clicquot-tour/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/</loc>
@@ -534,6 +599,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/blanc-de-blancs/</loc>
@@ -542,6 +608,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/blanc-de-blancs/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/blanc-de-blancs-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/blanc-de-blancs/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/blanc-de-noirs/</loc>
@@ -550,6 +617,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/blanc-de-noirs/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/blanc-de-noirs-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/blanc-de-noirs/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/brut-champagne/</loc>
@@ -558,6 +626,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/brut-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/brut-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/brut-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/demi-sec-champagne/</loc>
@@ -566,6 +635,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/demi-sec-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/demi-sec-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/demi-sec-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/extra-brut-zero-dosage/</loc>
@@ -574,6 +644,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/extra-brut-zero-dosage/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/extra-brut-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/extra-brut-zero-dosage/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/prestige-cuvee/</loc>
@@ -582,6 +653,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/prestige-cuvee/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/prestige-cuvee-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/prestige-cuvee/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/rose-champagne/</loc>
@@ -590,6 +662,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/rose-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/rose-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/rose-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/vintage-champagne/</loc>
@@ -598,6 +671,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/vintage-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/vintage-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/vintage-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/</loc>
@@ -606,6 +680,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/contact/</loc>
@@ -614,6 +689,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/contact/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/editorial/</loc>
@@ -622,6 +698,7 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/editorial/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/editorial/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/food-and-champagne/</loc>
@@ -630,6 +707,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/food-and-champagne/champagne-brunch-fr/</loc>
@@ -638,6 +716,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-breakfast/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-brunch-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-breakfast/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/food-and-champagne/champagne-coffrets-cadeaux-fr/</loc>
@@ -646,6 +725,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-gift-hampers/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-coffrets-cadeaux-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-gift-hampers/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/food-and-champagne/champagne-dessert-fr/</loc>
@@ -654,6 +734,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-dessert/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-dessert-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-dessert/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/food-and-champagne/champagne-fromage-fr/</loc>
@@ -662,6 +743,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-cheese/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-fromage-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-cheese/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/food-and-champagne/champagne-huitres-fr/</loc>
@@ -670,6 +752,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-oysters/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-huitres-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-oysters/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/food-and-champagne/champagne-poulet-frit-fr/</loc>
@@ -678,6 +761,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-fried-chicken/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-poulet-frit-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-fried-chicken/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/food-and-champagne/champagne-sushi-fr/</loc>
@@ -686,6 +770,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-sushi/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/food-and-champagne/champagne-sushi-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/food-and-champagne/champagne-sushi/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/history/</loc>
@@ -694,6 +779,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/history/appellation-champagne-fr/</loc>
@@ -702,6 +788,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/champagne-appellation/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/appellation-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/champagne-appellation/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/history/champagne-guerre-fr/</loc>
@@ -710,6 +797,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/champagne-wwii/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/champagne-guerre-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/champagne-wwii/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/history/dom-perignon-histoire-fr/</loc>
@@ -718,6 +806,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/dom-perignon-history/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/dom-perignon-histoire-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/dom-perignon-history/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/history/methode-champenoise-fr/</loc>
@@ -726,6 +815,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/methode-champenoise/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/methode-champenoise-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/methode-champenoise/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/history/recoltants-maisons-fr/</loc>
@@ -734,6 +824,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/growers-vs-houses/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/recoltants-maisons-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/growers-vs-houses/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/history/veuve-clicquot-histoire-fr/</loc>
@@ -742,6 +833,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/history/veuve-clicquot-history/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/history/veuve-clicquot-histoire-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/history/veuve-clicquot-history/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/</loc>
@@ -750,6 +842,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/alexandre-bonnet-fr/</loc>
@@ -758,6 +851,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/alexandre-bonnet/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/alexandre-bonnet-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/alexandre-bonnet/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/billecart-salmon-fr/</loc>
@@ -766,6 +860,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/billecart-salmon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/billecart-salmon-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/billecart-salmon/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/bollinger-fr/</loc>
@@ -774,6 +869,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/bollinger/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/bollinger-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/bollinger/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/dom-perignon-fr/</loc>
@@ -782,6 +878,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/dom-perignon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/dom-perignon-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/dom-perignon/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/drappier-fr/</loc>
@@ -790,6 +887,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/drappier/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/drappier-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/drappier/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/fleury-fr/</loc>
@@ -798,6 +896,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/fleury/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/fleury-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/fleury/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/jacquesson-fr/</loc>
@@ -806,6 +905,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/jacquesson/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/jacquesson-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/jacquesson/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/krug-fr/</loc>
@@ -814,6 +914,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/krug/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/krug-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/krug/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/larmandier-bernier-fr/</loc>
@@ -822,6 +923,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/larmandier-bernier/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/larmandier-bernier-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/larmandier-bernier/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/launois-fr/</loc>
@@ -830,6 +932,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/launois/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/launois-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/launois/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/moet-chandon-fr/</loc>
@@ -838,6 +941,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/moet-chandon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/moet-chandon-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/moet-chandon/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/pierre-peters-fr/</loc>
@@ -846,6 +950,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/pierre-peters/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/pierre-peters-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/pierre-peters/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/pol-roger-fr/</loc>
@@ -854,6 +959,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/pol-roger/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/pol-roger-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/pol-roger/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/ruinart-fr/</loc>
@@ -862,6 +968,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/ruinart/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/ruinart-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/ruinart/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/taittinger-fr/</loc>
@@ -870,6 +977,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/taittinger/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/taittinger-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/taittinger/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/veuve-clicquot-fr/</loc>
@@ -878,6 +986,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/veuve-clicquot/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/houses/veuve-clicquot-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/houses/veuve-clicquot/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/in-the-cellar/</loc>
@@ -886,6 +995,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/in-the-cellar/chardonnay-champagne-fr/</loc>
@@ -894,6 +1004,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/chardonnay-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/chardonnay-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/chardonnay-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/in-the-cellar/degorgement-dosage-fr/</loc>
@@ -902,6 +1013,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/degorgement-dosage/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/degorgement-dosage-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/degorgement-dosage/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/in-the-cellar/deuxieme-fermentation-fr/</loc>
@@ -910,6 +1022,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/second-fermentation/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/deuxieme-fermentation-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/second-fermentation/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/in-the-cellar/pinot-noir-champagne-fr/</loc>
@@ -918,6 +1031,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/in-the-cellar/pinot-noir-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/in-the-cellar/pinot-noir-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/in-the-cellar/pinot-noir-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/journal/</loc>
@@ -926,14 +1040,16 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/journal/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/journal/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/legal/affiliation/</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/legal/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/fr/legal/affiliation/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/legal/affiliation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/fr/legal/affiliation/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/legal/conditions/</loc>
@@ -942,6 +1058,7 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/legal/terms/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/legal/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/legal/terms/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/legal/confidentialite/</loc>
@@ -950,6 +1067,7 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/legal/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/legal/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/legal/privacy/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/legal/cookies/</loc>
@@ -958,6 +1076,7 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/legal/cookies/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/legal/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/legal/cookies/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/quiz/</loc>
@@ -966,6 +1085,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/quiz/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/quiz/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/</loc>
@@ -974,6 +1094,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/aube-champagne-fr/</loc>
@@ -982,6 +1103,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/aube-les-riceys/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/aube-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/aube-les-riceys/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/ay-village-fr/</loc>
@@ -990,6 +1112,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/ay-village/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/ay-village-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/ay-village/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/cote-de-sezanne-fr/</loc>
@@ -998,6 +1121,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/cote-de-sezanne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/cote-de-sezanne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/cote-de-sezanne/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/cote-des-blancs-fr/</loc>
@@ -1006,6 +1130,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/cote-des-blancs/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/cote-des-blancs-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/cote-des-blancs/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/grands-crus-fr/</loc>
@@ -1014,6 +1139,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/grand-cru-villages/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/grands-crus-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/grand-cru-villages/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/mesnil-sur-oger-fr/</loc>
@@ -1022,6 +1148,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/le-mesnil-sur-oger/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/mesnil-sur-oger-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/le-mesnil-sur-oger/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/montagne-de-reims-fr/</loc>
@@ -1030,6 +1157,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/montagne-de-reims/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/montagne-de-reims-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/montagne-de-reims/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/terroir/vallee-de-la-marne-fr/</loc>
@@ -1038,6 +1166,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/terroir/vallee-de-la-marne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/terroir/vallee-de-la-marne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/terroir/vallee-de-la-marne/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/</loc>
@@ -1046,6 +1175,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/epernay-guide-fr/</loc>
@@ -1054,6 +1184,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/epernay-guide/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/epernay-guide-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/epernay-guide/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/excursion-paris-fr/</loc>
@@ -1062,6 +1193,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/day-trip-paris/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/excursion-paris-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/day-trip-paris/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/hebergement-champagne-fr/</loc>
@@ -1070,6 +1202,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/champagne-stay/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/hebergement-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/champagne-stay/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/reims-guide-fr/</loc>
@@ -1078,6 +1211,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/reims-guide/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/reims-guide-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/reims-guide/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/route-touristique-fr/</loc>
@@ -1086,6 +1220,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/route-touristique/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/route-touristique-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/route-touristique/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/vendange-champagne-fr/</loc>
@@ -1094,6 +1229,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/harvest-season/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/vendange-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/harvest-season/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/visite-caves-champagne-fr/</loc>
@@ -1102,6 +1238,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/champagne-cellar-tours/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/visite-caves-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/champagne-cellar-tours/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/visite-moet-fr/</loc>
@@ -1110,6 +1247,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/moet-cave-tour/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/visite-moet-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/moet-cave-tour/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/visit/visite-veuve-clicquot-fr/</loc>
@@ -1118,6 +1256,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/veuve-clicquot-tour/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/visite-veuve-clicquot-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/veuve-clicquot-tour/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/</loc>
@@ -1126,6 +1265,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/blanc-de-blancs-fr/</loc>
@@ -1134,6 +1274,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/blanc-de-blancs/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/blanc-de-blancs-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/blanc-de-blancs/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/blanc-de-noirs-fr/</loc>
@@ -1142,6 +1283,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/blanc-de-noirs/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/blanc-de-noirs-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/blanc-de-noirs/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/brut-champagne-fr/</loc>
@@ -1150,6 +1292,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/brut-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/brut-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/brut-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/demi-sec-fr/</loc>
@@ -1158,6 +1301,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/demi-sec-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/demi-sec-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/demi-sec-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/extra-brut-fr/</loc>
@@ -1166,6 +1310,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/extra-brut-zero-dosage/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/extra-brut-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/extra-brut-zero-dosage/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/prestige-cuvee-fr/</loc>
@@ -1174,6 +1319,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/prestige-cuvee/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/prestige-cuvee-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/prestige-cuvee/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/rose-champagne-fr/</loc>
@@ -1182,6 +1328,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/rose-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/rose-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/rose-champagne/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/vintage-champagne-fr/</loc>
@@ -1190,5 +1337,6 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/vintage-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/vintage-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/vintage-champagne/"/>
   </url>
 </urlset>
