@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://champagne.now/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/"/>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/food-and-champagne/champagne-gift-hampers/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/food-and-champagne/champagne-gift-hampers/"/>
@@ -180,7 +180,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/houses/alexandre-bonnet/</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/alexandre-bonnet/"/>
@@ -225,7 +225,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/houses/fleury/</loc>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/fleury/"/>
@@ -234,7 +234,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/houses/jacquesson/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/jacquesson/"/>
@@ -675,7 +675,7 @@
   </url>
   <url>
     <loc>https://champagne.now/fr/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/"/>
@@ -846,7 +846,7 @@
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/alexandre-bonnet-fr/</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/alexandre-bonnet/"/>
@@ -891,7 +891,7 @@
   </url>
   <url>
     <loc>https://champagne.now/fr/houses/fleury-fr/</loc>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/houses/fleury/"/>
