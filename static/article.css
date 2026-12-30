@@ -744,7 +744,7 @@
   position: absolute; right: 20px; bottom: 14px; z-index: 3;
   font-family: 'EB Garamond', serif;
   font-size: 11px; letter-spacing: .32em; text-transform: uppercase;
-  color: var(--cream-dim); opacity: .65;
+  color: var(--cream-dim);
 }
 
 @media (max-width: 640px) {

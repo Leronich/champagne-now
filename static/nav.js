@@ -10,11 +10,41 @@
 
   function overlay() { return document.getElementById("navOverlay"); }
 
+  // Элемент, с которого меню открыли: туда же вернётся фокус.
+  var retour = null;
+
+  // Пока меню открыто, остальная страница не доступна ни табуляции, ни
+  // скринридеру. inert вместо ручной ловушки фокуса.
+  function isoler(o, actif) {
+    Array.prototype.forEach.call(document.body.children, function (el) {
+      if (el !== o && el.tagName !== "SCRIPT") el.inert = actif;
+    });
+  }
+
   function basculer(force) {
     var o = overlay();
     if (!o) return;
-    var ouvert = (force === undefined) ? !o.classList.contains("open") : force;
+    var etait = o.classList.contains("open");
+    var ouvert = (force === undefined) ? !etait : force;
+    // Без этой проверки каждый resize и pageshow снимал бы блокировку
+    // прокрутки, поставленную возрастной проверкой.
+    if (ouvert === etait) return;
     o.classList.toggle("open", ouvert);
+    o.setAttribute("role", "dialog");
+    o.setAttribute("aria-modal", "true");
+    o.setAttribute("aria-label", "Menu");
+    document.querySelectorAll(".nav-burger").forEach(function (b) {
+      b.setAttribute("aria-expanded", ouvert ? "true" : "false");
+    });
+    isoler(o, ouvert);
+    if (ouvert) {
+      retour = document.activeElement;
+      var x = o.querySelector(".nav-overlay-close");
+      if (x) x.focus();
+    } else if (retour && retour.focus) {
+      retour.focus();
+      retour = null;
+    }
     // Фон не должен прокручиваться под открытым меню.
     document.body.style.overflow = ouvert ? "hidden" : "";
   }

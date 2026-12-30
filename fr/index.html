@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8" />
+<script>document.documentElement.classList.add('js')</script>
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/static/favicon.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
@@ -23,7 +24,7 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
 <link rel="alternate" hreflang="en" href="https://champagne.now/">
 <link rel="alternate" hreflang="fr" href="https://champagne.now/fr/">
 <link rel="alternate" hreflang="x-default" href="https://champagne.now/">
-<meta name="description" content="Champagne.now est un guide éditorial indépendant sur la région de Champagne — terroir, maisons, vignerons et styles de vin. Faites le quiz de deux minutes pour trouver votre instant de Champagne.">
+<meta name="description" content="Champagne.now est un guide éditorial indépendant sur la région de Champagne — terroir, maisons, vignerons et styles de vin. Faites le quiz (environ deux minutes) pour trouver votre instant de Champagne.">
 <title>Champagne.now — Maintenant</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -35,6 +36,7 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
 
 </head>
 <body>
+<a class="skip-link" href="#main">Aller au contenu</a>
 
 <nav class="nav" id="nav">
   <div class="nav-links">
@@ -52,6 +54,7 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
 </nav>
 
 <!-- ─────────────── HERO ─────────────── -->
+<main id="main">
 <section class="hero" data-screen-label="01 Hero">
   <div class="deco-frame"><i></i></div>
   <div class="bubbles" id="bubbles" aria-hidden="true"></div>
@@ -200,7 +203,7 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
 
   <div class="wine-rail-wrap">
     <div class="rail-hint">Glisser <span class="ln"></span></div>
-    <div class="wine-rail" id="wineRail">
+    <div class="wine-rail" id="wineRail" tabindex="0" role="region" aria-label="Quatre styles de champagne">
 
       <article class="wine-card fade">
         <div class="roman">— I.</div>
@@ -307,18 +310,20 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
     <h2 class="fade" style="--d:.15s">Dites-nous l&apos;<em>heure.</em><br/>Nous verserons le <em>vin.</em></h2>
     <p class="quiz-sub fade" style="--d:.3s">
       Sept questions sur votre soirée, votre humeur, la compagnie à table —
-      et une bouteille choisie comme le ferait un sommelier, à voix basse, penché vers vous.
+      et une bouteille accordée à votre goût et à votre budget, à voix basse, penché vers vous.
     </p>
     <div class="quiz-cta fade" style="--d:.45s">
       <a href="/fr/quiz/" class="btn btn--filled">Trouvez votre instant de Champagne <span class="arrow"></span></a>
     </div>
     <div class="meta-row fade" style="--d:.6s">
-      <span><b>Durée</b> Sept questions · deux minutes</span>
+      <span><b>Durée</b> Sept questions · environ deux minutes</span>
       <span><b>Résultat</b> Une bouteille, un rituel, un paragraphe</span>
       <span><b>Coût</b> Rien que votre attention</span>
     </div>
   </div>
 </section>
+
+</main>
 
 <footer class="foot">
   <div>© MMXXV Champagne.now · <i>Maison Indépendante</i></div>
@@ -337,7 +342,6 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
   font-style: italic;
   font-size: 13px;
   color: var(--cream-dim);
-  opacity: .55;
   text-align: center;
   line-height: 1.6;
 }
@@ -428,26 +432,19 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
       const x = e.pageX - rail.offsetLeft;
       rail.scrollLeft = scrollLeft - (x - startX)*1.4;
     });
-    // wheel-to-horizontal when hovering
-    rail.addEventListener('wheel', e=>{
-      if(Math.abs(e.deltaY) > Math.abs(e.deltaX)){
-        rail.scrollLeft += e.deltaY;
-        if(e.cancelable) e.preventDefault();
-      }
-    }, {passive:false});
   })();
 </script>
 
 <!-- AGE GATE -->
 <div id="age-gate" style="display:none">
   <div class="ag-overlay"></div>
-  <div class="ag-box">
+  <div class="ag-box" role="dialog" aria-modal="true" aria-labelledby="agTitle" tabindex="-1">
     <div class="ag-eyebrow">
       <span class="ag-rule"></span>
       <span>Champagne.now</span>
       <span class="ag-rule"></span>
     </div>
-    <h2 class="ag-title">Bienvenue dans le<br/>monde du Champagne</h2>
+    <h2 class="ag-title" id="agTitle">Bienvenue dans le<br/>monde du Champagne</h2>
     <p class="ag-text">Pour visiter ce site, vous devez avoir l&apos;âge légal de consommer de l&apos;alcool dans votre pays de résidence. À défaut de loi en la matière, vous devez avoir plus de 18&nbsp;ans.</p>
     <p class="ag-question">Avez-vous l&apos;âge légal pour consommer de l&apos;alcool&nbsp;?</p>
     <div class="ag-btns">
@@ -511,14 +508,14 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
 .ag-btns {display:flex;gap:16px;justify-content:center;margin-bottom:32px;flex-wrap:wrap}
 .ag-disclaimer {
   font-family:'EB Garamond',serif;font-style:italic;
-  font-size: 13px;color:var(--cream-dim);opacity:.6;
+  font-size: 13px;color:var(--cream-dim);
   margin-bottom:20px;
 }
 .ag-links {
   display:flex;gap:24px;justify-content:center;
   font-family:'EB Garamond',serif;font-size: 15px;
   letter-spacing:.28em;text-transform:uppercase;
-  color:var(--cream-dim);opacity:.5;
+  color:var(--cream-dim);
 }
 .ag-links a:hover {color:var(--gold);opacity:1}
 
@@ -535,30 +532,37 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
   var ag = document.getElementById('age-gate');
   if(localStorage.getItem('cn_age') === '1'){
     ag.style.display = 'none';
-    showCookieBanner();
   } else {
     ag.style.cssText = 'display:flex!important';
     document.body.style.overflow = 'hidden';
+    agInert(true);
+    ag.querySelector('.ag-box').focus();
   }
 })();
+
+// Tout ce qui n'est pas la porte d'âge sort de l'ordre de tabulation.
+function agInert(on){
+  Array.prototype.forEach.call(document.body.children, function(el){
+    if(el.id !== 'age-gate' && el.tagName !== 'SCRIPT') el.inert = on;
+  });
+}
 
 function agAccept(){
   try { localStorage.setItem('cn_age','1'); } catch(e){}
   var ag = document.getElementById('age-gate');
   ag.style.cssText = 'display:none!important';
   document.body.style.overflow = '';
-  showCookieBanner();
+  agInert(false);
+  var m = document.getElementById('main');
+  if(m){ m.setAttribute('tabindex','-1'); m.focus({preventScroll:true}); }
+  // consent.js attend ce signal : le bandeau ne recouvre plus les boutons.
+  document.dispatchEvent(new Event('cn:age-ok'));
 }
 
 function agDecline(){
   window.location.href = 'https://www.google.com';
 }
 
-// Старый баннер cookies убран 14.08.2026: согласие собирает consent.js, и
-// элемента #cookie-banner на странице больше нет. Вызовы showCookieBanner()
-// выше оставлены пустой заглушкой, чтобы возрастной гейт не падал на
-// несуществующей функции.
-function showCookieBanner(){}
 </script>
 
 <script defer src="/static/nav.js"></script>

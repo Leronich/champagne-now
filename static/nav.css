@@ -71,3 +71,49 @@
 @media (min-width: 641px) {
   .nav-overlay, .nav-overlay.open { display: none; }
 }
+
+/* ── Accessibilité : lien d'évitement, focus, mouvement réduit ─────────────
+   Ici et non dans styles.css, que les deux pages quiz ne chargent pas. */
+.skip-link {
+  position: fixed; top: 8px; left: 8px; z-index: 10001;
+  padding: 12px 20px;
+  background: var(--gold); color: var(--noir);
+  font-family: 'EB Garamond', serif; font-size: 16px;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; outline: 2px solid var(--cream); outline-offset: 2px; }
+#main:focus, .ag-box:focus { outline: none; }
+#wineRail:focus-visible { outline: 1px solid var(--gold); outline-offset: -4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+  .fade { opacity: 1 !important; transform: none !important; }
+  .bubbles, .quiz-bubbles, .bubbles-mini { display: none !important; }
+}
+
+/* ── Liens légaux du pied de page ──────────────────────────────────────────── */
+.foot-legal {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: 6px 26px;
+  font-family: 'EB Garamond', serif; font-style: normal; font-size: 15px;
+  color: var(--cream-dim);
+}
+.foot-legal a, .foot-legal button { padding: 6px 0; }
+.foot-legal a { border-bottom: 1px solid transparent; transition: color .3s, border-color .3s; }
+.foot-legal a:hover { color: var(--gold); border-color: var(--gold); }
+.foot-alcohol {
+  text-align: center; margin: 10px 0 0;
+  font-family: 'EB Garamond', serif; font-style: italic; font-size: 15px;
+  color: var(--cream-dim);
+}
+.foot-quiz {
+  position: relative; z-index: 1;
+  border-top: 1px solid var(--hairline);
+  padding: 26px 20px 30px;
+}

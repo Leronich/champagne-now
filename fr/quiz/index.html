@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8" />
+<script>document.documentElement.classList.add('js')</script>
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/static/favicon.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
@@ -19,7 +20,7 @@ gtag('js',new Date());gtag('config','G-J8273H5YMH');
 <link rel="stylesheet" href="/static/nav.css" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Trouvez Votre Instant de Champagne — Champagne.now</title>
-<meta name="description" content="Sept questions sur votre soirée, votre humeur, la compagnie à table — et une bouteille choisie comme le ferait un sommelier." />
+<meta name="description" content="Sept questions sur votre soirée, votre humeur, la compagnie à table — et une bouteille accordée à votre goût et à votre budget." />
 <link rel="canonical" href="https://champagne.now/fr/quiz/" />
 <link rel="alternate" hreflang="en" href="https://champagne.now/en/quiz/">
 <link rel="alternate" hreflang="fr" href="https://champagne.now/fr/quiz/">
@@ -46,6 +47,7 @@ html, body {
 a { color: inherit; text-decoration: none; }
 ::selection { background: var(--gold); color: var(--noir); }
 em { font-style: italic; color: var(--gold); }
+[tabindex="-1"]:focus { outline: none; }
 
 /* NAV */
 .nav {
@@ -95,10 +97,10 @@ em { font-style: italic; color: var(--gold); }
   display: flex; flex-direction: column; align-items: center;
   width: 100%; max-width: 760px;
   opacity: 0; transform: translateY(24px);
-  transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1);
-  pointer-events: none; position: absolute;
+  transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1), visibility 0s .6s;
+  pointer-events: none; position: absolute; visibility: hidden;
 }
-.q-screen.active { opacity: 1; transform: none; pointer-events: auto; position: relative; }
+.q-screen.active { opacity: 1; transform: none; pointer-events: auto; position: relative; visibility: visible; transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1), visibility 0s; }
 .q-screen.exit { opacity: 0; transform: translateY(-20px); pointer-events: none; position: absolute; }
 
 /* INTRO */
@@ -182,7 +184,7 @@ em { font-style: italic; color: var(--gold); }
 .q-opt:hover { border-color: rgba(201,168,76,.5); background: rgba(201,168,76,.07); }
 .q-opt.selected { border-color: var(--gold); background: rgba(201,168,76,.10); }
 /* SUBHEADING — 19px */
-.q-opt-icon { font-size: 19px; margin-bottom: 4px; opacity: .85; }
+.q-opt-icon { font-size: 19px; color: var(--gold); margin-bottom: 4px; opacity: .85; }
 /* SUBHEADING — 22px */
 .q-opt-label { font-family: 'Cormorant Garamond', serif; font-size: 25px; color: var(--cream); line-height: 1.1; }
 /* SECONDARY TEXT — 15px */
@@ -195,9 +197,9 @@ em { font-style: italic; color: var(--gold); }
   padding: 16px 36px; border: 1px solid var(--gold);
   color: var(--cream); background: transparent; cursor: pointer;
   display: inline-flex; align-items: center; gap: 14px;
-  opacity: 0; pointer-events: none; transition: opacity .4s, background .35s, color .35s;
+  opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .4s, background .35s, color .35s;
 }
-.q-next.visible { opacity: 1; pointer-events: auto; }
+.q-next.visible { opacity: 1; visibility: visible; pointer-events: auto; }
 .q-next:hover { background: rgba(201,168,76,.08); color: var(--gold); }
 .arrow { width: 18px; height: 1px; background: currentColor; position: relative; display: inline-block; flex-shrink: 0; transition: width .35s; }
 .arrow::after { content: ""; position: absolute; right: 0; top: -3px; width: 7px; height: 7px; border-top: 1px solid currentColor; border-right: 1px solid currentColor; transform: rotate(45deg); }
@@ -225,7 +227,7 @@ em { font-style: italic; color: var(--gold); }
 .btn-ghost { font-family: 'EB Garamond', serif; font-size: 13px; letter-spacing: .36em; text-transform: uppercase; padding: 16px 30px; border: 1px solid var(--hairline); color: var(--cream-dim); background: transparent; cursor: pointer; transition: border-color .35s, color .35s; }
 .btn-ghost:hover { border-color: var(--gold); color: var(--cream); }
 /* META — 13px */
-.result-disclaimer { font-family: 'EB Garamond', serif; font-style: italic; font-size: 13px; color: var(--cream-dim); opacity: .5; margin-top: 28px; text-align: center; }
+.result-disclaimer { font-family: 'EB Garamond', serif; font-style: italic; font-size: 13px; color: var(--cream-dim); margin-top: 28px; text-align: center; }
 .result-disclaimer a { color: var(--cream-dim); border-bottom: 1px solid var(--hairline); }
 
 @media (max-width: 640px) {
@@ -241,6 +243,7 @@ em { font-style: italic; color: var(--gold); }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Aller au contenu</a>
 
 <nav class="nav">
   <div class="nav-links">
@@ -255,7 +258,7 @@ em { font-style: italic; color: var(--gold); }
 
 <div class="q-progress"><div class="q-progress-fill" id="progressFill"></div></div>
 
-<main class="quiz-shell">
+<main class="quiz-shell" id="main">
   <div class="q-bg">
     <div class="q-bg-ring" style="width:500px;height:500px"></div>
     <div class="q-bg-ring" style="width:800px;height:800px;opacity:.04"></div>
@@ -267,11 +270,11 @@ em { font-style: italic; color: var(--gold); }
     <div class="intro-wrap">
       <div class="intro-label">Le Jeu · Le Quiz</div>
       <h1 class="intro-h">Dites-nous l'<em>heure.</em><br/>Nous verserons le <em>vin.</em></h1>
-      <p class="intro-p">Sept questions sur votre soirée, votre humeur, la compagnie à table — et une bouteille choisie comme le ferait un sommelier, à voix basse, penché vers vous.</p>
+      <p class="intro-p">Sept questions sur votre soirée, votre humeur, la compagnie à table — et une bouteille accordée à votre goût et à votre budget, à voix basse, penché vers vous.</p>
       <button class="btn-gold" onclick="startQuiz()">Commencer le quiz <span style="width:16px;height:1px;background:currentColor;display:inline-block;position:relative;top:1px;margin-left:4px"></span></button>
       <div class="intro-meta">
         <span><b>Durée</b><i>Sept questions</i></span>
-        <span><b>Temps</b><i>Deux minutes</i></span>
+        <span><b>Temps</b><i>Environ deux minutes</i></span>
         <span><b>Résultat</b><i>Une bouteille, une histoire</i></span>
       </div>
     </div>
@@ -280,7 +283,7 @@ em { font-style: italic; color: var(--gold); }
   <!-- QUESTIONS -->
   <div class="q-screen" id="screen-questions">
     <div class="q-step" id="stepLabel">Question 1 sur 7</div>
-    <h2 class="q-question" id="qText"></h2>
+    <h2 class="q-question" id="qText" tabindex="-1"></h2>
     <p class="q-subtitle" id="qSub"></p>
     <div class="q-options" id="qOptions"></div>
     <button class="q-next" id="nextBtn" onclick="nextQuestion()">
@@ -294,6 +297,16 @@ em { font-style: italic; color: var(--gold); }
   </div>
 
 </main>
+
+<footer class="foot-quiz">
+  <nav class="foot-legal" aria-label="Mentions">
+    <a href="/fr/legal/confidentialite/">Confidentialité</a>
+    <a href="/fr/legal/cookies/">Cookies</a>
+    <a href="/fr/legal/conditions/">Conditions</a>
+    <a href="/fr/legal/affiliation/">Affiliation</a>
+    <a href="/fr/contact/">Contact</a>
+  </nav>
+</footer>
 
 <script>
 const QUESTIONS = [
@@ -309,7 +322,7 @@ const QUESTIONS = [
   },
   {
     q: "Combien de personnes à <em>table ?</em>",
-    sub: "La taille du groupe façonne le vin.",
+    sub: "Chaque table a son rythme.",
     options: [
       { icon: "①", label: "Juste moi", sub: "Un instant solitaire", value: "solo" },
       { icon: "②", label: "Nous deux", sub: "Intime, sans hâte", value: "two" },
@@ -369,18 +382,25 @@ const QUESTIONS = [
   }
 ];
 
+// Ключ — «бюджет_вкус». Цена каждой бутылки лежит внутри выбранного
+// диапазона; медианы по 3+ европейским магазинам на 30.12.2026.
 const RESULTS = {
-  budget_mineral: { house: "/fr/houses/pierre-peters-fr/", style: "Champagne de Vigneron — Blanc de Blancs", title: "Pierre Péters", subtitle: "Cuvée de Réserve · Le Mesnil-sur-Oger", note: "Issu d'une famille vigneronne de sixième génération au Mesnil-sur-Oger, ce blanc de blancs révèle le vrai goût de la craie. Précis, salin, avec une tension citronnée qui vous redresse sur votre chaise. À ce prix, c'est l'une des bouteilles les plus honnêtes de Champagne.", ritual: "<strong>Servir à 8°C.</strong> Verser lentement. Laissez-lui dix minutes pour s'ouvrir avant la première gorgée. Il mérite cette attention.", price: "€56" },
-  budget_fruity: { house: "/fr/houses/billecart-salmon-fr/", style: "Brut Sans Année", title: "Billecart-Salmon", subtitle: "Brut Réserve · Mareuil-sur-Aÿ", note: "Le style de la maison Billecart penche vers la fraîcheur et la délicatesse. Leur Brut Réserve s'ouvre sur la pomme verte et la poire blanche, avec une mousse si fine qu'elle s'annonce à peine. Élégant sans effort.", ritual: "<strong>Pour une soirée tranquille :</strong> une coupe plutôt qu'une flûte. Ouverture plus large, bulles plus douces, plus de conversation.", price: "€55" },
-  mid_mineral: { house: "/fr/houses/ruinart-fr/", style: "Blanc de Blancs — Chardonnay Pur", title: "Ruinart", subtitle: "Maison Ruinart · Reims", note: "L'une des plus anciennes maisons de Champagne, fondée en 1729, Ruinart consacre son Blanc de Blancs au seul chardonnay. Craie et fleurs blanches au nez, une tension précise en bouche, une minéralité discrète qui s'affirme en fin de gorgée. L'élégance tranquille d'une maison qui n'a jamais eu besoin de crier.", ritual: "<strong>Servir frais, autour de 8°C.</strong> Un verre simple suffit — ce vin n'a besoin d'aucun artifice pour se faire remarquer.", price: "€92" },
-  mid_fruity: { house: "/fr/houses/taittinger-fr/", style: "Brut Sans Année — Assemblage Classique", title: "Taittinger", subtitle: "Brut Réserve · Reims", note: "Taittinger utilise plus de chardonnay que la plupart des grandes maisons, ce qui donne à leur Brut Réserve une élégance et une fraîcheur qui conviennent à presque toutes les occasions. La maison restée familiale quand d'autres ont vendu. Quelque chose dans le vin s'en souvient.", ritual: "<strong>Pour une réunion :</strong> ouvrez deux bouteilles en même temps. La première disparaît plus vite que prévu.", price: "€50" },
-  mid_rich: { house: "/fr/houses/bollinger-fr/", style: "Sans Année — À Dominante Pinot Noir", title: "Bollinger", subtitle: "Special Cuvée · Aÿ", note: "Bollinger fermente en petits foudres de chêne, ce qui est inhabituel, et élève ses vins plus longtemps que la plupart. Le résultat est un champagne doté de poids et d'autorité — noisettes grillées, pomme mûre, une finale qui persiste comme un bon argument. Le vin que préfèrent ceux qui trouvent la plupart des champagnes trop légers.", ritual: "<strong>Toujours avec de la nourriture.</strong> Comté affiné, poulet rôti, ou le meilleur poulet frit que vous puissiez trouver. Cet accord n'est pas une blague.", price: "€60" },
-  mid_floral: { house: "/fr/houses/billecart-salmon-fr/", style: "Rosé — Sans Année", title: "Billecart-Salmon", subtitle: "Brut Rosé · Mareuil-sur-Aÿ", note: "Le rosé le plus célébré de Champagne, et pour une bonne raison. Rose saumoné pâle, avec fraise des bois et pétale de rose qui ne basculent jamais dans le sucré. La mousse est d'une finesse impossible. Il est beau de l'intérieur aussi.", ritual: "<strong>Soirées romantiques :</strong> servir plus frais qu'on ne le pense, autour de 6°C. Le froid préserve la délicatesse.", price: "€80" },
-  premium_mineral: { house: "/fr/houses/ruinart-fr/", style: "Cuvée de Prestige — Blanc de Blancs Millésimé", title: "Dom Ruinart", subtitle: "Blanc de Blancs · Reims", note: "La cuvée de prestige de Ruinart reste fidèle au seul chardonnay, issu surtout des grands crus de la Côte des Blancs et complété par quelques parcelles du nord de la Montagne de Reims. Près d'une décennie sur lies lui apporte une ampleur et des notes de noisette grillée que le Blanc de Blancs de la maison n'atteint pas — sans jamais effacer la craie, fraîche et précise en arrière-plan.", ritual: "<strong>Un verre large et un peu de patience.</strong> Servir autour de 10°C, attendre une dizaine de minutes : la noisette s'exprime d'abord, la craie vient ensuite.", price: "€238" },
-  luxury_mineral: { house: "/fr/houses/krug-fr/", style: "Blanc de Blancs Millésimé", title: "Krug", subtitle: "Clos du Mesnil · Le Mesnil-sur-Oger", note: "Issu d'une parcelle close de 1,84 hectare au Mesnil-sur-Oger, c'est l'un des vins les plus singuliers produits au monde. Chardonnay pur, craie pure. Les bulles semblent presque dissoutes dans la soie. Un vin qui vous fait taire.", ritual: "<strong>Servir dans un verre à large vasque, pas une flûte.</strong> Le vin a besoin d'espace. Versez de petites quantités, revenez souvent.", price: "€1,400–1,800" },
-  premium_rich: { house: "/fr/houses/krug-fr/", style: "Cuvée de Prestige — Multi-Millésime", title: "Krug", subtitle: "Grande Cuvée · Reims", note: "Krug assemble 120 vins issus de 12 années différentes. Le résultat est un champagne qui ne goûte aucun millésime en particulier — il a le goût de Krug. Noisette et brioche toastée, oui, mais aussi quelque chose de structurel en dessous, comme l'intérieur d'une coquille de noix.", ritual: "<strong>Aucune occasion requise.</strong> Ouvrez-le quand le moment vous semble juste. La bouteille confirmera que vous aviez raison.", price: "€255" },
-  luxury_any: { house: "/fr/houses/dom-perignon-fr/", style: "Cuvée de Prestige — Millésime", title: "Dom Pérignon", subtitle: "Millésime · Hautvillers", note: "Dom Pérignon a passé sa vie à essayer de faire sortir les bulles de son vin. Son nom vend aujourd'hui plus de bulles que quiconque dans l'histoire. Il n'aurait pas trouvé cela drôle. Ce qu'il aurait reconnu : le poids, la minéralité, la façon dont le vin se tient, cohérent, à travers les décennies.", ritual: "<strong>Carafer vingt minutes</strong> avant de servir. Dom Pérignon s'ouvre lentement, comme quelqu'un qui n'a rien à prouver.", price: "€225" },
-  default: { house: "/fr/houses/moet-chandon-fr/", style: "Brut Sans Année", title: "Moët & Chandon", subtitle: "Impérial Brut · Épernay", note: "Le champagne le plus reconnu au monde existe pour une raison. Pomme verte, brioche douce, une mousse présente mais jamais envahissante. Vingt-huit millions de bouteilles par an, et pourtant la régularité est remarquable. Pour toute occasion, toute table, toute humeur.", ritual: "<strong>L'ouverture universelle :</strong> pouce sur le bouchon, tournez lentement, laissez le soupir — pas le pop — marquer l'instant.", price: "€45" }
+  budget_mineral: { house: "/fr/houses/drappier-fr/", style: "Brut Nature — Pinot Noir, Sans Dosage", title: "Drappier", subtitle: "Brut Nature · Urville", note: "Aucun sucre ajouté à la fin, et rien derrière quoi se cacher. Drappier le tire du pinot noir de l'Aube : un vin sec, crayeux, direct, aux notes d'agrumes, avec une finale nette et saline. Une bouteille honnête, et rare à ce prix.", ritual: "<strong>Servir à 8°C.</strong> Verser lentement et lui laisser dix minutes pour s'ouvrir avant la première gorgée. Des huîtres ne seraient pas une erreur.", price: "40 €" },
+  budget_fruity: { house: "/fr/houses/billecart-salmon-fr/", style: "Brut Sans Année", title: "Billecart-Salmon", subtitle: "Brut Réserve · Mareuil-sur-Aÿ", note: "Le style de la maison Billecart penche vers la fraîcheur et la délicatesse. Leur Brut Réserve s'ouvre sur la pomme verte et la poire blanche, avec une mousse si fine qu'elle s'annonce à peine. Élégant sans effort.", ritual: "<strong>Pour une soirée tranquille :</strong> une coupe plutôt qu'une flûte. Ouverture plus large, bulles plus douces, plus de conversation.", price: "54 €" },
+  budget_rich: { house: "/fr/houses/bollinger-fr/", style: "Sans Année — À Dominante Pinot Noir", title: "Bollinger", subtitle: "Special Cuvée · Aÿ", note: "Bollinger fermente en petits foudres de chêne, ce qui est inhabituel, et élève ses vins plus longtemps que la plupart. Le résultat est un champagne doté de poids et d'autorité — noisettes grillées, pomme mûre, une finale qui persiste comme un bon argument. Le vin que préfèrent ceux qui trouvent la plupart des champagnes trop légers.", ritual: "<strong>Toujours avec de la nourriture.</strong> Comté affiné, poulet rôti, ou le meilleur poulet frit que vous puissiez trouver. Cet accord n'est pas une blague.", price: "56 €" },
+  budget_floral: { house: "/fr/houses/taittinger-fr/", style: "Brut Sans Année — Assemblage Classique", title: "Taittinger", subtitle: "Brut Réserve · Reims", note: "Taittinger utilise plus de chardonnay que la plupart des grandes maisons, ce qui donne à leur Brut Réserve une élégance et une fraîcheur qui conviennent à presque toutes les occasions. La maison restée familiale quand d'autres ont vendu. Quelque chose dans le vin s'en souvient.", ritual: "<strong>Pour une réunion :</strong> ouvrez deux bouteilles en même temps. La première disparaît plus vite que prévu.", price: "48 €" },
+  mid_mineral: { house: "/fr/houses/ruinart-fr/", style: "Blanc de Blancs — Chardonnay Pur", title: "Ruinart", subtitle: "Maison Ruinart · Reims", note: "L'une des plus anciennes maisons de Champagne, fondée en 1729, Ruinart consacre son Blanc de Blancs au seul chardonnay. Craie et fleurs blanches au nez, une tension précise en bouche, une minéralité discrète qui s'affirme en fin de gorgée. L'élégance tranquille d'une maison qui n'a jamais eu besoin de crier.", ritual: "<strong>Servir frais, autour de 8°C.</strong> Un verre simple suffit — ce vin n'a besoin d'aucun artifice pour se faire remarquer.", price: "92 €" },
+  mid_fruity: { house: "/fr/houses/jacquesson-fr/", style: "Extra-Brut — Une Vendange, des Vins de Réserve", title: "Jacquesson", subtitle: "Cuvée n° 749 · Dizy", note: "Jacquesson numérote ses cuvées au lieu de répéter une recette maison : chacune suit une vendange, et celle-ci suit 2021. Les agrumes d'abord, puis le fruit mûr et les fleurs blanches, avec très peu de sucre en travers du chemin. Frais, précis, discrètement généreux.", ritual: "<strong>Pour une réunion :</strong> ouvrez deux bouteilles en même temps. La première disparaît plus vite que prévu.", price: "72 €" },
+  mid_rich: { house: "/fr/houses/billecart-salmon-fr/", style: "Brut — Vinifié en Fûts de Chêne", title: "Billecart-Salmon", subtitle: "Le Sous Bois · Mareuil-sur-Aÿ", note: "La même maison, dans un registre plus profond. Le Sous Bois est issu de vins fermentés en fûts de chêne, et cela se sent : pâtisserie, notes toastées, beurre fondu, le tout tenu droit par la fraîcheur que l'on connaît à Billecart. Riche sans être lourd.", ritual: "<strong>Toujours avec de la nourriture.</strong> Comté affiné, poulet rôti, ou le meilleur poulet frit que vous puissiez trouver. Cet accord n'est pas une blague.", price: "74 €" },
+  mid_floral: { house: "/fr/houses/billecart-salmon-fr/", style: "Rosé — Sans Année", title: "Billecart-Salmon", subtitle: "Brut Rosé · Mareuil-sur-Aÿ", note: "Le rosé le plus célébré de Champagne, et pour une bonne raison. Rose saumoné pâle, avec fraise des bois et pétale de rose qui ne basculent jamais dans le sucré. La mousse est d'une finesse impossible. Il est beau de l'intérieur aussi.", ritual: "<strong>Soirées romantiques :</strong> servir plus frais qu'on ne le pense, autour de 6°C. Le froid préserve la délicatesse.", price: "74 €" },
+  premium_mineral: { house: "/fr/houses/ruinart-fr/", style: "Cuvée de Prestige — Blanc de Blancs Millésimé", title: "Dom Ruinart", subtitle: "Blanc de Blancs · Reims", note: "La cuvée de prestige de Ruinart reste fidèle au seul chardonnay, issu surtout des grands crus de la Côte des Blancs et complété par quelques parcelles du nord de la Montagne de Reims. Près d'une décennie sur lies lui apporte une ampleur et des notes de noisette grillée que le Blanc de Blancs de la maison n'atteint pas — sans jamais effacer la craie, fraîche et précise en arrière-plan.", ritual: "<strong>Un verre large et un peu de patience.</strong> Servir autour de 10°C, attendre une dizaine de minutes : la noisette s'exprime d'abord, la craie vient ensuite.", price: "226 €" },
+  premium_fruity: { house: "/fr/houses/veuve-clicquot-fr/", style: "Cuvée de Prestige — Millésime", title: "Veuve Clicquot", subtitle: "La Grande Dame 2018 · Reims", note: "La cuvée qui porte le surnom de la veuve elle-même, bâtie presque entièrement sur le pinot noir. Citron, fruits blancs et fleurs de printemps plutôt que du poids : un cépage puissant à qui l'on a appris à parler bas. Généreuse dès maintenant, et nullement pressée.", ritual: "<strong>Un grand verre, pas une flûte.</strong> Servir autour de 10°C et laisser le fruit arriver avant d'en dire quoi que ce soit.", price: "169 €" },
+  premium_rich: { house: "/fr/houses/bollinger-fr/", style: "Millésime — Pinot Noir, Vinifié en Fûts", title: "Bollinger", subtitle: "La Grande Année 2018 · Aÿ", note: "Élaborée seulement les années que Bollinger en juge dignes, fermentée entièrement en fûts de chêne, élevée bien plus longtemps que la règle ne l'exige. Pomme et abricot, amande, miel, et l'ampleur pour laquelle on aime la maison. Un vin de table, au sens noble, pour ceux qui y restent.", ritual: "<strong>Aucune occasion requise.</strong> Ouvrez-la quand le moment vous semble juste. La bouteille confirmera que vous aviez raison.", price: "172 €" },
+  premium_floral: { house: "/fr/houses/billecart-salmon-fr/", style: "Cuvée de Prestige — Rosé Millésimé", title: "Billecart-Salmon", subtitle: "Cuvée Elisabeth Salmon Rosé 2013 · Mareuil-sur-Aÿ", note: "Elle porte le nom de celle qui fonda la maison avec son mari. Rose, pivoine et violette sur des fruits rouges, avec une texture plus proche de la soie que de la mousse. Pinot noir et chardonnay presque à parts égales, et plus de dix ans de patience.", ritual: "<strong>Soirées romantiques :</strong> un verre large, autour de 10°C, et aucun autre parfum dans la pièce que celui du vin.", price: "190 €" },
+  luxury_mineral: { house: "/fr/houses/krug-fr/", style: "Blanc de Blancs Millésimé", title: "Krug", subtitle: "Clos du Mesnil · Le Mesnil-sur-Oger", note: "Issu d'une parcelle close de 1,84 hectare au Mesnil-sur-Oger, c'est l'un des vins les plus singuliers produits au monde. Chardonnay pur, craie pure. Les bulles semblent presque dissoutes dans la soie. Un vin qui vous fait taire.", ritual: "<strong>Servir dans un verre à large vasque, pas une flûte.</strong> Le vin a besoin d'espace. Versez de petites quantités, revenez souvent.", price: "1 400–1 800 €" },
+  luxury_fruity: { house: "/fr/houses/dom-perignon-fr/", style: "Cuvée de Prestige — Millésime", title: "Dom Pérignon", subtitle: "Millésime · Hautvillers", note: "Dom Pérignon aurait cherché à empêcher les bulles dans son vin. Son nom vend aujourd'hui plus de bulles que quiconque dans l'histoire. Il n'aurait pas trouvé cela drôle. Ce qu'il aurait reconnu : le poids, la minéralité, la façon dont le vin se tient, cohérent, à travers les décennies.", ritual: "<strong>Carafer vingt minutes</strong> avant de servir. Dom Pérignon s'ouvre lentement, comme quelqu'un qui n'a rien à prouver.", price: "229 €" },
+  luxury_rich: { house: "/fr/houses/krug-fr/", style: "Cuvée de Prestige — Multi-Millésime", title: "Krug", subtitle: "Grande Cuvée · Reims", note: "Krug assemble plus de 120 vins issus de plus de dix années différentes. Le résultat est un champagne qui ne goûte aucun millésime en particulier — il a le goût de Krug. Noisette et brioche toastée, oui, mais aussi quelque chose de structurel en dessous, comme l'intérieur d'une coquille de noix.", ritual: "<strong>Aucune occasion requise.</strong> Ouvrez-le quand le moment vous semble juste. La bouteille confirmera que vous aviez raison.", price: "275 €" },
+  luxury_floral: { house: "/fr/houses/ruinart-fr/", style: "Cuvée de Prestige — Rosé Millésimé", title: "Dom Ruinart", subtitle: "Rosé 2009 · Reims", note: "Surtout du chardonnay de grands crus, coloré par un peu de pinot noir d'Aÿ et gardé plus de dix ans sur ses lies. Violette et pivoine, puis orange sanguine, groseille et épices. Un rosé qui a l'ossature d'un blanc de blancs.", ritual: "<strong>Un grand verre et un peu de patience.</strong> Servir autour de 10°C et attendre une dizaine de minutes : les fleurs viennent d'abord, la profondeur ensuite.", price: "296 €" }
 };
 
 let currentQ = 0, answers = [], selected = null;
@@ -402,18 +422,27 @@ function renderQuestion(idx) {
   const opts = document.getElementById('qOptions');
   opts.className = 'q-options' + (q.cols === 3 ? ' cols-3' : '');
   opts.innerHTML = q.options.map((o, i) => `
-    <button class="q-opt" onclick="selectOpt(${i}, '${o.value}')">
-      <span class="q-opt-icon">${o.icon}</span>
+    <button type="button" class="q-opt" aria-pressed="false" onclick="selectOpt(${i}, '${o.value}')">
+      <span class="q-opt-icon" aria-hidden="true">${o.icon}</span>
       <span class="q-opt-label">${o.label}</span>
       <span class="q-opt-sub">${o.sub}</span>
     </button>`).join('');
   selected = null;
   document.getElementById('nextBtn').classList.remove('visible');
   updateProgress(idx);
+  focusTop('qText');
+}
+// Nouvel écran : on remonte en haut et le titre reçoit le focus.
+function focusTop(id) {
+  window.scrollTo(0, 0);
+  const h = document.getElementById(id);
+  if (h) h.focus({ preventScroll: true });
 }
 function selectOpt(idx, value) {
-  document.querySelectorAll('.q-opt').forEach(b => b.classList.remove('selected'));
-  document.querySelectorAll('.q-opt')[idx].classList.add('selected');
+  document.querySelectorAll('.q-opt').forEach((b, i) => {
+    b.classList.toggle('selected', i === idx);
+    b.setAttribute('aria-pressed', i === idx ? 'true' : 'false');
+  });
   selected = value;
   document.getElementById('nextBtn').classList.add('visible');
 }
@@ -437,26 +466,14 @@ function updateProgress(idx) {
   document.getElementById('progressFill').style.width = (idx / QUESTIONS.length * 100) + '%';
 }
 function getResult() {
-  const budget = answers[6], flavour = answers[5];
-  if (budget === 'luxury' && flavour === 'mineral') return RESULTS.luxury_mineral;
-  if (budget === 'luxury') return RESULTS.luxury_any;
-  if (budget === 'premium' && flavour === 'mineral') return RESULTS.premium_mineral;
-  if (budget === 'premium' && flavour === 'rich') return RESULTS.premium_rich;
-  if (budget === 'premium') return RESULTS.luxury_any;
-  if (budget === 'mid' && flavour === 'mineral') return RESULTS.mid_mineral;
-  if (budget === 'mid' && flavour === 'rich') return RESULTS.mid_rich;
-  if (budget === 'mid' && flavour === 'floral') return RESULTS.mid_floral;
-  if (budget === 'mid' && flavour === 'fruity') return RESULTS.mid_fruity;
-  if (budget === 'budget' && flavour === 'mineral') return RESULTS.budget_mineral;
-  if (budget === 'budget' && flavour === 'fruity') return RESULTS.budget_fruity;
-  return RESULTS.default;
+  return RESULTS[`${answers[6]}_${answers[5]}`];
 }
 function showResult() {
   const r = getResult();
   const moodMap = { contemplative: 'Une soirée contemplative', festive: 'Une occasion festive', romantic: 'Une soirée romantique', triumphant: 'Un jour triomphant' };
   document.getElementById('resultWrap').innerHTML = `
     <div class="result-eyebrow">${moodMap[answers[2]] || 'Votre instant'} · Votre Champagne</div>
-    <div class="result-title"><em>${r.title}</em></div>
+    <h2 class="result-title" id="resultTitle" tabindex="-1"><em>${r.title}</em></h2>
     <div class="result-house">${r.subtitle}</div>
     <div class="result-card">
       <div class="result-style">${r.style}</div>
@@ -469,7 +486,11 @@ function showResult() {
       <button class="btn-ghost" onclick="restartQuiz()">Refaire le quiz</button>
     </div>
     <p class="result-disclaimer">Champagne.now perçoit une commission si vous achetez via nos liens — sans frais supplémentaires pour vous. <a href="/fr/legal/affiliation/">Politique d'affiliation</a></p>`;
+  // nextQuestion() laisse une opacité en ligne qui l'emporterait sur .q-screen.
+  const qs = document.getElementById('screen-questions');
+  qs.style.opacity = ''; qs.style.transform = ''; qs.style.transition = '';
   transition('screen-questions', 'screen-result');
+  setTimeout(() => focusTop('resultTitle'), 400);
   document.getElementById('progressFill').style.width = '100%';
 }
 function restartQuiz() {

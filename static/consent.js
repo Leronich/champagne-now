@@ -160,11 +160,18 @@
       ecrire(accepte);
       appliquer(accepte);
       bar.hidden = true;
+      document.body.style.paddingBottom = "";
       // Отзыв согласия: скрипт, уже загруженный на этой странице, выгрузить
       // нельзя — Consent Mode лишь запретит ему хранилище, но соединения с
       // Google продолжатся до конца сессии страницы. Перезагрузка — простой и
       // честный способ сделать «Отказаться» немедленным, а не отложенным.
-      if (!accepte && avant && avant.analytics === true) location.reload();
+      if (!accepte && avant && avant.analytics === true) {
+        purger();
+        // Скрипты этой страницы ещё живы и могут записать идентификатор снова
+        // до выгрузки; второй раз стираем при следующей загрузке.
+        try { sessionStorage.setItem("cn_purge", "1"); } catch (e) {}
+        location.reload();
+      }
     });
 
     document.body.appendChild(bar);
@@ -175,28 +182,62 @@
   function afficher() {
     if (!barre) barre = construire();
     barre.hidden = false;
+    // Место под баннер: иначе на телефоне он закрывает кнопку квиза, и
+    // прокрутить страницу дальше некуда.
+    document.body.style.paddingBottom = barre.offsetHeight + "px";
+  }
+
+  // Отзыв согласия: убрать то, что трекеры успели записать. Cookies ставятся
+  // и на домен с точкой, и на сам хост, поэтому стираем оба варианта.
+  function purger() {
+    var hote = location.hostname;
+    var portees = ["", "; domain=" + hote, "; domain=." + hote.replace(/^www\./, "")];
+    document.cookie.split(";").forEach(function (c) {
+      var nom = c.split("=")[0].trim();
+      if (!/^(_ga|_ga_.+|am_user_session)$/.test(nom)) return;
+      portees.forEach(function (d) {
+        document.cookie = nom + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
+      });
+    });
+    ["sid22", "visitor_id_id22", "conMeth", "hip22"].forEach(function (k) {
+      try { localStorage.removeItem(k); } catch (e) {}
+    });
   }
 
   // Возврат к выбору: ссылка в подвале. Отзыв должен быть не сложнее согласия.
   function poserLienPied() {
-    var pied = document.querySelector("footer.foot");
+    var pied = document.querySelector("footer.foot, footer.foot-quiz");
     if (!pied || pied.querySelector(".cn-revoke")) return;
-    var hote = pied.querySelector(".right") || pied.lastElementChild || pied;
+    var legal = pied.querySelector(".foot-legal");
+    var hote = legal || pied.querySelector(".right") || pied.lastElementChild || pied;
     var b = document.createElement("button");
     b.type = "button";
     b.className = "cn-revoke";
     b.textContent = T.gerer;
     b.addEventListener("click", afficher);
-    hote.appendChild(document.createTextNode(" · "));
+    if (!legal) hote.appendChild(document.createTextNode(" · "));
     hote.appendChild(b);
   }
 
   function demarrer() {
+    try {
+      if (sessionStorage.getItem("cn_purge")) {
+        purger();
+        sessionStorage.removeItem("cn_purge");
+      }
+    } catch (e) {}
     var choix = lire();
     if (choix) {
       appliquer(choix.analytics === true);
     } else {
-      afficher();                 // до выбора не грузится ничего стороннего
+      // До выбора не грузится ничего стороннего. На главных баннер ждёт ответа
+      // возрастной проверки: на низком экране он закрывал её кнопки.
+      var porte = document.getElementById("age-gate");
+      if (porte && getComputedStyle(porte).display !== "none") {
+        document.addEventListener("cn:age-ok", afficher, { once: true });
+      } else {
+        afficher();
+      }
     }
     poserLienPied();
   }
