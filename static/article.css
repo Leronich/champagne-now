@@ -944,3 +944,12 @@
 }
 .art-byline a { border-bottom: 1px solid var(--hairline); transition: color .3s; }
 .art-byline a:hover { color: var(--gold); }
+
+/* Ссылки внутри текста, строка «Read next» */
+.read-on {
+  font-family: 'EB Garamond', serif;
+  font-style: italic; font-size: 17px; line-height: 1.7;
+  color: var(--cream-dim); margin-top: 26px;
+}
+.read-on a, .art-section h3 a, .art-deck a, .aff-label a { border-bottom: 1px solid var(--hairline); transition: color .3s; }
+.read-on a:hover, .art-section h3 a:hover, .art-deck a:hover, .aff-label a:hover { color: var(--gold); }
