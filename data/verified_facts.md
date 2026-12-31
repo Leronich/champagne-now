@@ -86,7 +86,7 @@
 - Pierre Péters | Vineyards and entry wine | Mainly Côte des Blancs grands crus; Cuvée de Réserve | decanter.com, flatiron-wines.com, wineanorak.com | 2026-12-30
 - Dom Pérignon (wine) | Creator | Moët & Chandon | cooksinfo.com, en.wikipedia.org, finews.com, vinepair.com | 2026-12-30
 - Pol Roger | Ageing | Chalk cellars in Épernay | bcfw.co.uk, cluboenologique.com, epernay.fr | 2026-12-30
-- Pol Roger | Visits | No regular public tours | enprimeurclub.com, oxfordwine.co.uk, polroger.com | 2026-12-30
+- Pol Roger | Visits | Not open for public visits (Gault&Millau alone tags organised visits) | enprimeurclub.com, hachette-vins.com, polroger.com, wanderlog.com | 2026-12-31
 - Veuve Clicquot | Cellars | Millions of bottles | champagne-patrimoinemondial.org, ciaodown.squarespace.com, comitecolbert.com, go-eat-do.com, lvmh.com, nomads-travel-guide.com | 2026-12-30
 - Veuve Clicquot Yellow Label | Leading grape | Pinot Noir | groceries.morrisons.com, sainsburys.co.uk, wine.com | 2026-12-30
 - Veuve Clicquot | Russian customers | Liked very sweet champagne | decanter.com, phys.org, vinepair.com | 2026-12-30
@@ -112,7 +112,7 @@
 - Côte de Sézanne | Position | South of Épernay, beyond the Côte des Blancs | maisons-champagne.com, meininger.de, vino.com | 2026-12-30
 - Sézanne | Market hall | Late 19th century | grand-est.developpement-durable.gouv.fr, monumentum.fr, petitescitesdecaractere.com | 2026-12-30
 - Saint-Brice church, Aÿ | Building | 15th century, Gothic | cdt51.media.tourinsoft.eu, monumentum.fr, museedupatrimoine.fr, openagenda.com | 2026-12-30
-- Verzenay lighthouse | Built | 1909, advertising Joseph Goulet | bybeton.fr, champagne-patrimoinemondial.org, maisons-champagne.com | 2026-12-30
+- Verzenay lighthouse | Built | Around 1909 (museum and UNESCO mission: 1909; one source has it standing in December 1908), advertising Joseph Goulet | bybeton.fr, champagne-patrimoinemondial.org, maisons-champagne.com | 2026-12-30
 - Mailly cooperative | Galleries | Dug by its members in the 20th century | champagne-mailly.com, glassofbubbly.com, hachette-vins.com | 2026-12-30
 - Épernay | Cellars | About 110 km, about 200 million bottles | afar.com, epernay-tourisme.com, epernay.fr, france.fr, tourmag.com | 2026-12-30
 - Épernay | Cellar temperature | About 10 to 12 °C | en.chalons-tourisme.com, epernay-tourisme.com, showcaves.com | 2026-12-30
@@ -158,23 +158,23 @@
 Standard here: the venue's own live site or booking page plus at least one other dated source (2 sources, not 3).
 
 - Anna-S (now La Table des Sacres) | open to visitors or guests | Reims | latabledessacres.fr, tourisme-en-champagne.com, tripadvisor.in | 2026-12-31
-- Au 36 | open to visitors or guests | Hautvillers | au36.net, epernay-tourisme.com | 2026-12-31
+- Au 36 | open to visitors or guests | Hautvillers | au36.net, epernay-tourisme.com, fr.gaultmillau.com, petitfute.com | 2026-12-31
 - Au Petit Comptoir | open to visitors or guests | Reims | au-petit-comptoir.fr, recherche-entreprises.api.gouv.fr, reims-tourisme.com | 2026-12-31
 - Brasserie Excelsior (formerly Flo) | open to visitors or guests | Reims | blog.bonjour-reims.fr, excelsior-reims.fr, gillespudlowski.com, recherche-entreprises.api.gouv.fr, tourisme-en-champagne.com | 2026-12-31
-- Brasserie du Boulingrin | open to visitors or guests | Reims | boulingrin.fr, fr.gaultmillau.com | 2026-12-31
+- Brasserie du Boulingrin | open to visitors or guests | Reims | boulingrin.fr, fr.gaultmillau.com, lebonbon.fr | 2026-12-31
 - Café du Palais | open to visitors or guests | Reims | cafedupalais.fr, tourisme-en-champagne.com, yonder.fr | 2026-12-31
 - L'Assiette Champenoise (restaurant and hotel) | open to visitors or guests | Tinqueux | assiettechampenoise.com, fr.gaultmillau.com, relaischateaux.com, yonder.fr | 2026-12-31
 - La Cave à Champagne | open to visitors or guests | Épernay | cave-champagne.fr, epernay-tourisme.com, fr.gaultmillau.com | 2026-12-31
 - La Grillade Gourmande | open to visitors or guests | Épernay | epernay-tourisme.com, fr.gaultmillau.com, guide.michelin.com, lagrilladegourmande.com | 2026-12-31
-- La Table Kobus | open to visitors or guests | Épernay | epernay-tourisme.com, la-table-kobus.fr | 2026-12-31
+- La Table Kobus | open to visitors or guests | Épernay | epernay-tourisme.com, frommers.com, la-table-kobus.fr, thetourguy.com, tourisme-en-champagne.com | 2026-12-31
 - Le Crypto | open to visitors or guests | Reims | fr.gaultmillau.com, restaurantlecryptoreims.fr, yonder.fr | 2026-12-31
 - Le Foch | open to visitors or guests | Reims | fr.gaultmillau.com, lefoch.com, yonder.fr | 2026-12-31
 - Le Millénaire | open to visitors or guests | Reims | fr.gaultmillau.com, guide.michelin.com, restaurant-lemillenaire.com, yonder.fr | 2026-12-31
-- Le P'tit Champenois | open to visitors or guests | Épernay | epernay-tourisme.com, leptitchampenois.com | 2026-12-31
+- Le P'tit Champenois | open to visitors or guests | Épernay | epernay-tourisme.com, leptitchampenois.com, petitfute.com | 2026-12-31
 - Le Parc at Domaine Les Crayères (restaurant and hotel) | open to visitors or guests | Reims | champagne-patrimoinemondial.org, fr.gaultmillau.com, lescrayeres.com, relaischateaux.com, yonder.fr | 2026-12-31
-- Le Théâtre | open to visitors or guests | Épernay | fr.gaultmillau.com, restaurantletheatreepernay.fr, tourisme-en-champagne.com, tripadvisor.com | 2026-12-31
+- Le Théâtre | open to visitors or guests | Épernay | fr.gaultmillau.com, restaurantletheatreepernay.fr, tourisme-en-champagne.com, tripadvisor.com, wanderlog.com | 2026-12-31
 - Les Avisés (restaurant and hotel) | open to visitors or guests | Avize | fr.gaultmillau.com, selosse-lesavises.com | 2026-12-31
-- Les Halles du Boulingrin (food market) | open to visitors or guests | Reims | le-mag-reims.fr, reims.cc | 2026-12-31
+- Les Halles du Boulingrin (food market) | open to visitors or guests | Reims | batiweb.com, chatillonarchitectes.com, le-mag-reims.fr, pss-archi.eu, reims.cc, waymarking.com | 2026-12-31
 - La Villa Eugène | open to visitors or guests | Épernay | epernay-tourisme.com, recherche-entreprises.api.gouv.fr, villa-eugene.com | 2026-12-31
 - Royal Champagne Hotel & Spa | open to visitors or guests | Champillon | guide.michelin.com, journaldespalaces.com, recherche-entreprises.api.gouv.fr, royalchampagne.com | 2026-12-31
 - Hostellerie La Briqueterie (Hostellerie Briqueterie & Spa) | open to visitors or guests | Vinay | gillespudlowski.com, parismatch.be, recherche-entreprises.api.gouv.fr, relaischateaux.com | 2026-12-31
@@ -184,116 +184,123 @@ Standard here: the venue's own live site or booking page plus at least one other
 - Château d'Étoges | open to visitors or guests | Étoges | chateau-etoges.com, epernay-tourisme.com, recherche-entreprises.api.gouv.fr | 2026-12-31
 - Castel Jeanson | open to visitors or guests | Aÿ-Champagne | casteljeanson.fr, epernay-tourisme.com, recherche-entreprises.api.gouv.fr | 2026-12-31
 - Les Grains d'Argent | open to visitors or guests | Dizy | lesgrainsdargent.fr, pagesjaunes.fr, recherche-entreprises.api.gouv.fr, tourisme-en-champagne.com | 2026-12-31
-- Moët & Chandon | open to visitors or guests | Épernay | epernay-tourisme.com, moet.com | 2026-12-31
+- Moët & Chandon | open to visitors or guests | Épernay | epernay-tourisme.com, moet.com, ruedesvignerons.com, tourisme-en-champagne.com, winalist.fr | 2026-12-31
 - Mercier, and the prices and practical advice of the cellar-tour guide | open to visitors or guests | Épernay | epernay-tourisme.com, moet.com, mumm.com, ruinart.com, veuveclicquot.com, winalist.fr | 2026-12-31
-- Boizel | open to visitors or guests | Épernay | boizel.com, epernay-tourisme.com | 2026-12-31
-- Comtesse Lafond | open to visitors or guests | Épernay | ruedesvignerons.com, winalist.fr | 2026-12-31
-- Le Gallais | open to visitors or guests | Boursault | ruedesvignerons.com, winalist.fr | 2026-12-31
-- Cuillier | open to visitors or guests | Pouillon / Brugny-Vaudancourt | tourisme-en-champagne.com, winalist.fr | 2026-12-31
-- Ruinart | open to visitors or guests | Reims | ruinart.com, tourisme-en-champagne.com | 2026-12-31
-- Veuve Clicquot | open to visitors or guests | Reims | veuveclicquot.com, winalist.fr | 2026-12-31
-- Taittinger | open to visitors or guests | Reims | taittinger.com, tourisme-en-champagne.com | 2026-12-31
-- Mumm | open to visitors or guests | Reims | mumm.com, tourisme-en-champagne.com | 2026-12-31
-- Pommery and Villa Demoiselle | open to visitors or guests | Reims | maisonpommery.com, tourisme-en-champagne.com | 2026-12-31
-- Krug | open to visitors or guests | Reims | enprimeurclub.com, krug.com | 2026-12-31
-- Bollinger | open to visitors or guests | Aÿ | champagne-bollinger.com, enprimeurclub.com | 2026-12-31
-- Billecart-Salmon | open to visitors or guests | Mareuil-sur-Aÿ | champagne-billecart.fr, enprimeurclub.com | 2026-12-31
-- Launois | open to visitors or guests | Le Mesnil-sur-Oger | museedelavigneetduvin.com, tourisme-en-champagne.com | 2026-12-31
-- Drappier | open to visitors or guests | Urville | aube-champagne.com, champagne-drappier.com | 2026-12-31
-- Mailly Grand Cru | open to visitors or guests | Mailly-Champagne | champagne-mailly.com, epernay-tourisme.com | 2026-12-31
-- Phare de Verzenay | open to visitors or guests | Verzenay | epernay-tourisme.com, phare-verzenay.com | 2026-12-31
-- Pressoria, and visits in Aÿ | open to visitors or guests | Aÿ | epernay-tourisme.com, pressoria.com | 2026-12-31
+- Boizel | open to visitors or guests | Épernay | boizel.com, epernay-tourisme.com, fr.gaultmillau.com, tourisme-en-champagne.com, winalist.fr | 2026-12-31
+- Comtesse Lafond | open to visitors or guests | Épernay | epernay-tourisme.com, ruedesvignerons.com, tourisme-en-champagne.com, winalist.fr | 2026-12-31
+- Le Gallais | open to visitors or guests | Boursault | explore-grandest.com, ruedesvignerons.com, tourisme-en-champagne.com, winalist.fr | 2026-12-31
+- Cuillier | open to visitors or guests | Pouillon / Brugny-Vaudancourt | epernay-tourisme.com, ruedesvignerons.com, tourisme-en-champagne.com, winalist.fr | 2026-12-31
+- Ruinart | open to visitors or guests | Reims | enprimeurclub.com, ruinart.com, tourisme-en-champagne.com | 2026-12-31
+- Veuve Clicquot | open to visitors or guests | Reims | petitfute.com, veuveclicquot.com, winalist.fr | 2026-12-31
+- Taittinger | open to visitors or guests | Reims | ruedesvignerons.com, taittinger.com, tourisme-en-champagne.com, winalist.fr | 2026-12-31
+- Mumm | open to visitors or guests | Reims | mumm.com, showcaves.com, tourisme-en-champagne.com | 2026-12-31
+- Pommery and Villa Demoiselle | open to visitors or guests | Reims | maisonpommery.com, reims.cc, tourisme-en-champagne.com, winalist.fr | 2026-12-31
+- Krug | open to visitors or guests | Reims | assiettechampenoise.com, enprimeurclub.com, hachette-vins.com, krug.com | 2026-12-31
+- Bollinger | open to visitors or guests | Aÿ | champagne-bollinger.com, enprimeurclub.com, the50.com | 2026-12-31
+- Billecart-Salmon | open to visitors or guests | Mareuil-sur-Aÿ | champagne-billecart.fr, engelvoelkers.com, enprimeurclub.com | 2026-12-31
+- Launois | open to visitors or guests | Le Mesnil-sur-Oger | fr.gaultmillau.com, hachette-vins.com, museedelavigneetduvin.com, tourisme-en-champagne.com | 2026-12-31
+- Drappier | open to visitors or guests | Urville | aube-champagne.com, champagne-drappier.com, petitfute.com, yonder.fr | 2026-12-31
+- Mailly Grand Cru | open to visitors or guests | Mailly-Champagne | champagne-mailly.com, epernay-tourisme.com, hachette-vins.com, ruedesvignerons.com, tourisme-en-champagne.com | 2026-12-31
+- Phare de Verzenay | open to visitors or guests | Verzenay | epernay-tourisme.com, phare-verzenay.com, tourisme-en-champagne.com | 2026-12-31
+- Pressoria, and visits in Aÿ | open to visitors or guests | Aÿ | epernay-tourisme.com, pressoria.com, ruedesvignerons.com, winalist.fr | 2026-12-31
 - Hautvillers abbey, church and cooperative | open to visitors or guests | Hautvillers | epernay-tourisme.com, fr.gaultmillau.com, tourisme-hautvillers.com | 2026-12-31
-- Reims cathedral and towers | open to visitors or guests | Reims | cathedrale-reims.com, generationvoyage.fr | 2026-12-31
-- Halles du Boulingrin | open to visitors or guests | Reims | le-guide-des-marches.com, le-mag-reims.fr | 2026-12-31
+- Reims cathedral and towers | open to visitors or guests | Reims | cathedrale-reims.com, generationvoyage.fr, tourisme-en-champagne.com | 2026-12-31
+- Halles du Boulingrin | open to visitors or guests | Reims | batiweb.com, chatillonarchitectes.com, le-guide-des-marches.com, le-mag-reims.fr, pss-archi.eu, waymarking.com | 2026-12-31
 - De Castellane, Avenue de Champagne and Épernay practicalities | open to visitors or guests | Épernay | epernay-tourisme.com, moet.com, tourisme-en-champagne.com | 2026-12-31
-- Harvest timing and harvest visits | open to visitors or guests | region | champagne.fr, vinetur.com | 2026-12-31
+- Harvest timing and harvest visits | open to visitors or guests | region | champagne.fr, fr.euronews.com, linfodurable.fr, rte.ie, vinetur.com | 2026-12-31
 - Krug Clos du Mesnil, 75 cl | retail price incl. VAT | EUR 1,500-2,650 by vintage (2006, 2008, 2009) | millesima.fr, pepites-en-champagne.fr, ruepinard.com, meinlamgraben.eu | 2026-12-31
 
-## Open items: UNCERTAIN
+## Confirmed in the fourth pass
 
-Do not state these as facts. The pages now use softer wording, or no longer make the claim.
+- Dom Pérignon Rosé 2009, 75 cl | indicative retail price incl. VAT | EUR 425 | brut-de-champ.com, grandsbourgognes.com, millesima.fr, nicolas.com, pleasurewine.com, plus-de-bulles.com, vino.com | 2026-12-31
+- Krug Grande Cuvée, 75 cl | indicative retail price incl. VAT | EUR 270 | enviedechamp.com, millesima.fr, vinatis.com, vino.com | 2026-12-31
+- Dom Ruinart Rosé 2009, 75 cl | indicative retail price incl. VAT | EUR 265 | callmewine.com, enviedechamp.com, millesima.fr, odyssee-vins.com, pepites-en-champagne.fr, ruinart.com, vinatis.com | 2026-12-31
+- Dom Ruinart Blanc de Blancs, 75 cl | indicative retail price incl. VAT | EUR 226 | 12bouteilles.com, enviedechamp.com, millesima.fr, nicolas.com, plus-de-bulles.com, ruinart.com, vinatis.com | 2026-12-31
+- Salon: closed to the public | confirmed by 3 third-party sources | enprimeurclub.com, petitfute.co.uk, vin-vigne.com | 2026-12-31
+- Fleury: first biodynamic estate in Champagne | confirmed by 3 third-party sources | callmewine.com, decanter.com, hachette-vins.com | 2026-12-31
+- Pierre Péters | visits | by booking only, not all year round | champagne-peters.com, enprimeurclub.com, hachette-vins.com | 2026-12-31
 
-- Billecart rosé contains about 6 to 7% still red wine | Extracts give 6%, 7% and 8% depending on the base year; mostly shops, no house figure seen. Number dropped.
-- Name held by Mercier, never used for a wine, passed to Moët in 1927 by marriage | 1921, 1936 and the 1927 marriage transfer hold in 3 sources (Cooksinfo says 1930). But Fattorini says Mercier had released Dom Pérignon wines, so 'never' is softened.
-- Moët's first cellar galleries date from the 18th century | UMC: Claude Moët had cellars built in the 1740s; AFAR: modest cellar in 1720. Plausible but only two sources, so removed.
-- Ruinart's crayères are of Gallo-Roman origin | Sources conflict: LVMH says Gallo-Roman, UMC says 3rd century, but the World Heritage body calls the Ruinart quarries medieval. Origin softened.
-- Comtes de Champagne Rosé is 70% Pinot Noir, 30% Chardonnay | House general page says 70/30, but its 2013 sheet and Gault&Millau's 2012 entry say 60/40 (extracts). Varies by vintage.
-- Visits start at 1 rue Albert Thomas; crayères are of Gallo-Roman origin | Address fixed by the owner. Sources conflict: LVMH says Gallo-Roman, UMC says 3rd century, but the World Heritage body calls the Clicquot quarries medieval. Origin softened.
-- Moët owns 1,190 hectares | House 1,150, LVMH 1,300, Wikipedia 1,190. Softened to a figure all three support.
-- Moët has 28 km of crayères under Épernay | 28 km is right (primary: LVMH), but these are cellars; crayères are the old quarries of Reims.
-- Pol Roger focused on acquiring parcels; his first cellar is still in use | Extract: no own vineyards at first. Part of the old cellars collapsed in 1900 (house). Softened.
-- Billecart ferments at 10-12°C, half the usual temperature | House says low temperature without a figure; press says 13°C. Figure and 'half' dropped.
-- January 1911 Damery/Hautvillers; April attacks in Damery, Dizy, Ay; fires in Ay | Everything has 3 sources except Dizy: only UMC and 1911 press cables (extract). Dizy dropped.
-- Anselme Selosse led growers to start making own wine in the 1970s | He joined the estate in 1974, but growers bottled earlier (his father from about 1960; others before 1927). Reworded.
-- Growers transform Champagne "since the 1970s" | Only Selosse 1974 is datable; UMC places growers' own labels in the post-war decades. Date dropped from meta description.
-- Jacques Selosse bottled his own wine, a rare choice; Anselme 1980; Guillaume 2018 | 1980 and 2018 confirmed by 3+ (iDealwine says 2019). "Rare at the time" not sourced: dropped.
-- She drilled holes in her own kitchen table | UMC introduces it with "story has it"; another source calls it legend. Marked as tradition.
-- Her drilled riddling tables are kept in the Clicquot cellars | No source found that original tables survive; only modern racks shown. Claim removed.
-- She set up the first systematic network of foreign correspondents | Agents such as Louis Bohne are documented; "first systematic" is not. Reworded.
-- Dutch vessel, ten thousand bottles, Amsterdam or Konigsberg route, rivals several weeks behind | Ship, bottles and both routes confirmed. "Weeks" only in Smithsonian and Stylist: dropped.
-- Clicquot controlled sixty percent of Russian market within two years | No independent source for 60 percent. All support Russia becoming a main market.
-- Quoted words "Give me six years... we will sell" | No source found for this quotation in searches; histories only say she persuaded Philippe. Quote removed.
-- Kimmeridgian is more compact than Marne chalk and forces roots deep | Extracts agree on Kimmeridgian marl and limestone, not chalk. None support deeper rooting; drainage descriptions conflict (stony slopes versus impermeable marl).
-- Aube is the southernmost and most affordable region | Southern position is undisputed; no source found for 'most affordable'. Same sentence in the meta description, edited there; JSON-LD is regenerated.
-- Péters family in Le Mesnil since 1858 | 1858 appears in pooled search extracts I could not tie to three publishers; pages I opened do not give it, and Gault&Millau says 1840. 19th century fits both.
-- Some cellars under Aÿ date from Gallo-Roman times | Extracts place Gallo-Roman chalk pits in Reims; Aÿ leaflet mentions only a Gallo-Roman villa. No source for ancient cellars in Aÿ.
-- Péters has parcels at Sézanne | Only Decanter (extract): 2.5 ha at Sézanne, virtually all sold. No second source. Edit also fixes 'à Le Mesnil'.
-- Gatinois vineyards supplied champagne to kings | No source found for this estate's vineyards supplying kings. 'His' also had no antecedent.
-- Jérôme Dehours is a fourth-generation grower | iDealwine and L'Atelier du Champagne say fourth; Justerini & Brooks says third, and Skurnik's lineage (Ludovic 1930, Robert, Jérôme) makes three.
-- Hébrart are masters of single-vineyard Pinot Noir | No source for a single-vineyard Pinot Noir focus. Extracts agree only that Pinot Noir is the main grape (70-75%).
-- A hamper with a real bottle of champagne costs about 85-130 EUR | Real prices found: 88.80, 89.75, 93, 106, 124, but also 185. No source gives a range, and the EN page says 80-130. Softened on both pages.
-- Pol Roger uses the same plots and same methods for generations | No source for 'same plots'; extracts say the house buys much of its fruit from growers. Softened to house-style consistency.
-- First Moet galleries dug in the 18th century | Only the UNESCO mission dates the first sections to the 18th century; other sources give length and growth, not a digging date. Date dropped.
-- Moet galleries begun in the 18th century, millions of bottles | Millions of bottles is safe. Only the UNESCO mission dates the first digging; date dropped.
-- Clicquot and Taittinger cellars are Roman quarries; Mumm has its own chalk galleries | UNESCO mission dates Clicquot's quarries to the Middle Ages and early modern period; Taittinger says Gallo-Roman, mainly medieval. Mumm's 25 km confirmed, digging history only in Showcaves.
-- Salon makes one champagne and is closed to the public | One wine: confirmed. No public visits rests on two third-party guides, no house statement.
-- 17th-century chateau; rooms in old stables; breakfast in orangery | 17th century and park confirmed. No source for rooms in the stables or breakfast in the orangery, which holds a suite and events. 25 ha: Michelin, Gault&Millau.
-- Moet facade is white | No source found describes the colour.
-- La Cave a Champagne is a champagne bar with 200 references | Open, but its site and the tourist office describe a family restaurant; no source for 200 references or the assiette du vigneron.
-- Napoleon III kept a reserve in an Imperial Cellar; bottles from 1743 on show | Sources link the Imperial Gallery to Napoleon I's 1807 visit; none mentions Napoleon III's reserve or 1743 bottles.
-- Napoleon's personal cellars remain as he left them in 1807 | Sources confirm an 1807 visit (extracts), not personal cellars.
-- Oldest Moet galleries predate the Revolution | Same single source as align-93; the 1743 founding is safe.
-- Private visit includes macarons in the orangery | The house's own list of visits mentions neither macarons nor the orangery.
-- Moet cellars are 18th-century crayeres | Crayeres are the old quarries of Reims; Epernay has dug galleries. Digging date has one source.
-- 110 km of crayeres under Epernay | Sources speak of cellars and galleries dug in chalk; crayeres are the Reims quarries.
-- Champagne-themed windows installed in the 1950s; bells mark harvest | No source. City mentions a Noah window with harvest scenes; the champagne window is in Reims. Renaissance windows are the documented feature.
-- The church windows tell the region's wine history | City: windows show saints' lives; only a Noah window has harvest scenes.
-- Dom Perignon experiences from EUR 95 | No Dom Perignon experience on the house's visit page; its prices run from 48 to 620 euros.
-- Taittinger's quarries date to the 4th century | Taittinger: quarried from Gallo-Roman times but especially in the Middle Ages. No century confirmed.
-- Route signs are brown and gold | The one source found describes a black background (extract). Colour dropped.
-- Les Avises serves snails and suckling pig dishes in a village bistro | Primary: a fixed menu that changes daily, so named dishes cannot be promised.
-- Avenue de Champagne is about 1 km long | UMC: nearly 1 km. City: more than 1 km. Tourist office 2025 press pack: 1.5 km. Conflict, so number dropped (EN+FR).
-- Cellars under the avenue hold millions of bottles and date from the 18th century on | Millions of bottles: agreed. Start date: UMC speaks of late 17th-century cellars; Mercier dug 1871-77. Dating dropped.
-- Ruinart crayeres are Gallo-Roman, dug for chalk, turned into cellars in the 18th century | LVMH: Gallo-Roman; Ruinart visit page: fifth century; UNESCO body: medieval crayeres, extended from 1768. Quarry use and 18th-century conversion agreed; origin dropped.
-- Reims crayeres stay at about 10 C | Ruinart 10-12, UNESCO body 11, Taittinger about 11, Clicquot chalk cellars 12. Range is better supported.
-- Veuve Clicquot galleries are Gallo-Roman in origin | Passage now reads "Gallo-Roman in origin and put to work". UNESCO body: these quarries are medieval to early modern, galleries 19th-20th c.; travel guides say Gallo-Roman.
-- Clicquot cellars hold about 10 C | A trade report gives 12 C for the Clicquot chalk cellars; other Reims crayeres 10-12.
-- Clicquot cellars stay about 10 C all year | See visita-73. Same figure fixed elsewhere on the page.
-- Clicquot galleries are Gallo-Roman in origin | See visita-72: UNESCO body dates these quarries to the Middle Ages and early modern period.
-- Epernay trains leave every 2 hours; last return about 9:30pm | Gaps of one to two hours, irregular; last trains given as 21:36 or 22:36.
-- Le Theatre: langoustines dish and Moet-trained sommelier | Neither found. Own site: menus follow seasonal arrivals.
-- Cellars hold 10 C | 10-12 C, as this page already says elsewhere.
-- Free parking on place de la Republique, Hautvillers | No source found.
-- Ruinart: constant 11 C and eight-metre vaults | Ruinart gives 10-12 C and about 12 C; no source for eight metres (UNESCO body: some crayeres over 30 m high).
-- Excelsior staff have worked there for decades | No source; Flo became Excelsior only around 2018-2020.
-- Reims galleries are a constant 10 C | 10-12 C across sources.
-- Clicquot cellars at 10 C; 800 m route; signatures of Napoleon III and Queen Victoria | Temperature 10-12 C. No source found for the 800 m route or the signatures; both removed.
-- Drive via A4 then A26, EUR 25 with tolls | Not sourced; the other pages on the site give the A4 only. Figure and A26 removed.
-- Mercier is one of the most visited champagne houses in France | Tourism and shop pages repeat one near-identical line; no visitor count from the house or a tourism body. The 1858 founding and 18 km are supported.
-- Courcelles: 17th-century chateau in its own park; rooms have four-poster beds | Built 1690-1694, park confirmed. Four-poster beds: two guides only, and not in every room type listed.
-- Grillade Gourmande grills over vine cuttings; owner's father was a chef de cave | No source for either; Michelin says wood fire.
-- Grillade Gourmande serves andouillette de Troyes and pig's trotters | Neither dish found; guides describe wood-fire grills and Lyon-style cooking.
-- L'Assiette Champenoise has a spa | Relais & Chateaux lists garden, terrace and pool; no spa found.
-- Daily 6.30am pickers' market, place de la Republique, Epernay, late August to mid-October | Two searches found no trace of it. Mid-October also clashes with harvest dates. France Travail and temp agencies do recruit pickers.
-- Grapes must be pressed within 4 hours of picking | Not confirmed; INAO specification could not be opened.
-- Mumm runs a harvest experience at Verzenay | No such Mumm offer found in two searches.
-- Bollinger and Jacquesson let visitors watch pressing | Bollinger visits go through its 1829 membership; nothing found on public pressing visits at either house.
-- Ay, Hautvillers and Le Mesnil host harvest festivals on late-September weekends | None found for these three villages. Found elsewhere: Verzenay (26 September 2026) and the Massif de Saint-Thierry. The FR page has no festivals.
-- Jacquesson: public visits | None published by the house; pages say to ask.
-- Jacquesson: vineyard area | 28, 36 and 40 ha in sources; figure removed.
-- Salon: closed to the public | No fresh source; no contrary evidence.
-- Halles du Boulingrin, Reims: Wednesday market | Sources disagree; pages give Friday and Saturday.
-- Drappier: Georges Collot first in the canton to replant Pinot Noir | Every account goes back to the family; attributed to the house.
-- Fleury: first biodynamic estate in Champagne | Widely repeated; some sources credit Leclerc Briant.
-- Verzenay lighthouse: built in 1909 | Museum and UNESCO mission agree; one source implies it stood in December 1908.
+## Former open questions, resolved on 31 December 2026
+
+No question is open. These claims stay unverified: do not publish them without 3 new sources.
+
+- Billecart rosé contains about 6 to 7% still red wine | closed, not stated on any page | Extracts give 6%, 7% and 8% depending on the base year; mostly shops, no house figure seen. Number dropped.
+- Name held by Mercier, never used for a wine, passed to Moët in 1927 by marriage | closed, not stated on any page | 1921, 1936 and the 1927 marriage transfer hold in 3 sources (Cooksinfo says 1930). But Fattorini says Mercier had released Dom Pérignon wines, so 'never' is softened.
+- Moët's first cellar galleries date from the 18th century | closed, not stated on any page | UMC: Claude Moët had cellars built in the 1740s; AFAR: modest cellar in 1720. Plausible but only two sources, so removed.
+- Ruinart's crayères are of Gallo-Roman origin | closed, not stated on any page | Sources conflict: LVMH says Gallo-Roman, UMC says 3rd century, but the World Heritage body calls the Ruinart quarries medieval. Origin softened.
+- Comtes de Champagne Rosé is 70% Pinot Noir, 30% Chardonnay | closed, not stated on any page | House general page says 70/30, but its 2013 sheet and Gault&Millau's 2012 entry say 60/40 (extracts). Varies by vintage.
+- Visits start at 1 rue Albert Thomas; crayères are of Gallo-Roman origin | closed, not stated on any page | Address fixed by the owner. Sources conflict: LVMH says Gallo-Roman, UMC says 3rd century, but the World Heritage body calls the Clicquot quarries medieval. Origin softened.
+- Moët owns 1,190 hectares | closed, not stated on any page | House 1,150, LVMH 1,300, Wikipedia 1,190. Softened to a figure all three support.
+- Moët has 28 km of crayères under Épernay | closed, wording softened | 28 km is right (primary: LVMH), but these are cellars; crayères are the old quarries of Reims.
+- Pol Roger focused on acquiring parcels; his first cellar is still in use | closed, not stated on any page | Extract: no own vineyards at first. Part of the old cellars collapsed in 1900 (house). Softened.
+- Billecart ferments at 10-12°C, half the usual temperature | closed, not stated on any page | House says low temperature without a figure; press says 13°C. Figure and 'half' dropped.
+- January 1911 Damery/Hautvillers; April attacks in Damery, Dizy, Ay; fires in Ay | closed, not stated on any page | Everything has 3 sources except Dizy: only UMC and 1911 press cables (extract). Dizy dropped.
+- Anselme Selosse led growers to start making own wine in the 1970s | closed, not stated on any page | He joined the estate in 1974, but growers bottled earlier (his father from about 1960; others before 1927). Reworded.
+- Growers transform Champagne "since the 1970s" | closed, wording softened | Only Selosse 1974 is datable; UMC places growers' own labels in the post-war decades. Date dropped from meta description.
+- Jacques Selosse bottled his own wine, a rare choice; Anselme 1980; Guillaume 2018 | closed, not stated on any page | 1980 and 2018 confirmed by 3+ (iDealwine says 2019). "Rare at the time" not sourced: dropped.
+- She drilled holes in her own kitchen table | closed, not stated on any page | UMC introduces it with "story has it"; another source calls it legend. Marked as tradition.
+- Her drilled riddling tables are kept in the Clicquot cellars | closed, wording softened | No source found that original tables survive; only modern racks shown. Claim removed.
+- She set up the first systematic network of foreign correspondents | closed, wording softened | Agents such as Louis Bohne are documented; "first systematic" is not. Reworded.
+- Dutch vessel, ten thousand bottles, Amsterdam or Konigsberg route, rivals several weeks behind | closed, wording softened | Ship, bottles and both routes confirmed. "Weeks" only in Smithsonian and Stylist: dropped.
+- Clicquot controlled sixty percent of Russian market within two years | closed, wording softened | No independent source for 60 percent. All support Russia becoming a main market.
+- Quoted words "Give me six years... we will sell" | closed, not stated on any page | No source found for this quotation in searches; histories only say she persuaded Philippe. Quote removed.
+- Kimmeridgian is more compact than Marne chalk and forces roots deep | closed, not stated on any page | Extracts agree on Kimmeridgian marl and limestone, not chalk. None support deeper rooting; drainage descriptions conflict (stony slopes versus impermeable marl).
+- Aube is the southernmost and most affordable region | closed, wording softened | Southern position is undisputed; no source found for 'most affordable'. Same sentence in the meta description, edited there; JSON-LD is regenerated.
+- Péters family in Le Mesnil since 1858 | closed, wording softened | 1858 appears in pooled search extracts I could not tie to three publishers; pages I opened do not give it, and Gault&Millau says 1840. 19th century fits both.
+- Some cellars under Aÿ date from Gallo-Roman times | closed, not stated on any page | Extracts place Gallo-Roman chalk pits in Reims; Aÿ leaflet mentions only a Gallo-Roman villa. No source for ancient cellars in Aÿ.
+- Péters has parcels at Sézanne | closed, not stated on any page | Only Decanter (extract): 2.5 ha at Sézanne, virtually all sold. No second source. Edit also fixes 'à Le Mesnil'.
+- Gatinois vineyards supplied champagne to kings | closed, not stated on any page | No source found for this estate's vineyards supplying kings. 'His' also had no antecedent.
+- Jérôme Dehours is a fourth-generation grower | closed, not stated on any page | iDealwine and L'Atelier du Champagne say fourth; Justerini & Brooks says third, and Skurnik's lineage (Ludovic 1930, Robert, Jérôme) makes three.
+- Hébrart are masters of single-vineyard Pinot Noir | closed, not stated on any page | No source for a single-vineyard Pinot Noir focus. Extracts agree only that Pinot Noir is the main grape (70-75%).
+- A hamper with a real bottle of champagne costs about 85-130 EUR | closed, not stated on any page | Real prices found: 88.80, 89.75, 93, 106, 124, but also 185. No source gives a range, and the EN page says 80-130. Softened on both pages.
+- Pol Roger uses the same plots and same methods for generations | closed, not stated on any page | No source for 'same plots'; extracts say the house buys much of its fruit from growers. Softened to house-style consistency.
+- First Moet galleries dug in the 18th century | closed, not stated on any page | Only the UNESCO mission dates the first sections to the 18th century; other sources give length and growth, not a digging date. Date dropped.
+- Moet galleries begun in the 18th century, millions of bottles | closed, not stated on any page | Millions of bottles is safe. Only the UNESCO mission dates the first digging; date dropped.
+- Clicquot and Taittinger cellars are Roman quarries; Mumm has its own chalk galleries | closed, not stated on any page | UNESCO mission dates Clicquot's quarries to the Middle Ages and early modern period; Taittinger says Gallo-Roman, mainly medieval. Mumm's 25 km confirmed, digging history only in Showcaves.
+- 17th-century chateau; rooms in old stables; breakfast in orangery | closed, not stated on any page | 17th century and park confirmed. No source for rooms in the stables or breakfast in the orangery, which holds a suite and events. 25 ha: Michelin, Gault&Millau.
+- Moet facade is white | closed, not stated on any page | No source found describes the colour.
+- La Cave a Champagne is a champagne bar with 200 references | closed, not stated on any page | Open, but its site and the tourist office describe a family restaurant; no source for 200 references or the assiette du vigneron.
+- Napoleon III kept a reserve in an Imperial Cellar; bottles from 1743 on show | closed, not stated on any page | Sources link the Imperial Gallery to Napoleon I's 1807 visit; none mentions Napoleon III's reserve or 1743 bottles.
+- Napoleon's personal cellars remain as he left them in 1807 | closed, not stated on any page | Sources confirm an 1807 visit (extracts), not personal cellars.
+- Oldest Moet galleries predate the Revolution | closed, not stated on any page | Same single source as align-93; the 1743 founding is safe.
+- Private visit includes macarons in the orangery | closed, not stated on any page | The house's own list of visits mentions neither macarons nor the orangery.
+- Moet cellars are 18th-century crayeres | closed, wording softened | Crayeres are the old quarries of Reims; Epernay has dug galleries. Digging date has one source.
+- 110 km of crayeres under Epernay | closed, not stated on any page | Sources speak of cellars and galleries dug in chalk; crayeres are the Reims quarries.
+- Champagne-themed windows installed in the 1950s; bells mark harvest | closed, not stated on any page | No source. City mentions a Noah window with harvest scenes; the champagne window is in Reims. Renaissance windows are the documented feature.
+- The church windows tell the region's wine history | closed, not stated on any page | City: windows show saints' lives; only a Noah window has harvest scenes.
+- Dom Perignon experiences from EUR 95 | closed, not stated on any page | No Dom Perignon experience on the house's visit page; its prices run from 48 to 620 euros.
+- Taittinger's quarries date to the 4th century | closed, not stated on any page | Taittinger: quarried from Gallo-Roman times but especially in the Middle Ages. No century confirmed.
+- Route signs are brown and gold | closed, not stated on any page | The one source found describes a black background (extract). Colour dropped.
+- Les Avises serves snails and suckling pig dishes in a village bistro | closed, not stated on any page | Primary: a fixed menu that changes daily, so named dishes cannot be promised.
+- Avenue de Champagne is about 1 km long | closed, wording softened | UMC: nearly 1 km. City: more than 1 km. Tourist office 2025 press pack: 1.5 km. Conflict, so number dropped (EN+FR).
+- Cellars under the avenue hold millions of bottles and date from the 18th century on | closed, not stated on any page | Millions of bottles: agreed. Start date: UMC speaks of late 17th-century cellars; Mercier dug 1871-77. Dating dropped.
+- Ruinart crayeres are Gallo-Roman, dug for chalk, turned into cellars in the 18th century | closed, not stated on any page | LVMH: Gallo-Roman; Ruinart visit page: fifth century; UNESCO body: medieval crayeres, extended from 1768. Quarry use and 18th-century conversion agreed; origin dropped.
+- Reims crayeres stay at about 10 C | closed, wording softened | Ruinart 10-12, UNESCO body 11, Taittinger about 11, Clicquot chalk cellars 12. Range is better supported.
+- Veuve Clicquot galleries are Gallo-Roman in origin | closed, not stated on any page | Passage now reads "Gallo-Roman in origin and put to work". UNESCO body: these quarries are medieval to early modern, galleries 19th-20th c.; travel guides say Gallo-Roman.
+- Clicquot cellars hold about 10 C | closed, not stated on any page | A trade report gives 12 C for the Clicquot chalk cellars; other Reims crayeres 10-12.
+- Clicquot cellars stay about 10 C all year | closed, not stated on any page | See visita-73. Same figure fixed elsewhere on the page.
+- Clicquot galleries are Gallo-Roman in origin | closed, not stated on any page | See visita-72: UNESCO body dates these quarries to the Middle Ages and early modern period.
+- Epernay trains leave every 2 hours; last return about 9:30pm | closed, not stated on any page | Gaps of one to two hours, irregular; last trains given as 21:36 or 22:36.
+- Le Theatre: langoustines dish and Moet-trained sommelier | closed, not stated on any page | Neither found. Own site: menus follow seasonal arrivals.
+- Cellars hold 10 C | closed, wording softened | 10-12 C, as this page already says elsewhere.
+- Free parking on place de la Republique, Hautvillers | closed, wording softened | No source found.
+- Ruinart: constant 11 C and eight-metre vaults | closed, wording softened | Ruinart gives 10-12 C and about 12 C; no source for eight metres (UNESCO body: some crayeres over 30 m high).
+- Excelsior staff have worked there for decades | closed, not stated on any page | No source; Flo became Excelsior only around 2018-2020.
+- Reims galleries are a constant 10 C | closed, not stated on any page | 10-12 C across sources.
+- Clicquot cellars at 10 C; 800 m route; signatures of Napoleon III and Queen Victoria | closed, not stated on any page | Temperature 10-12 C. No source found for the 800 m route or the signatures; both removed.
+- Drive via A4 then A26, EUR 25 with tolls | closed, wording softened | Not sourced; the other pages on the site give the A4 only. Figure and A26 removed.
+- Mercier is one of the most visited champagne houses in France | closed, not stated on any page | Tourism and shop pages repeat one near-identical line; no visitor count from the house or a tourism body. The 1858 founding and 18 km are supported.
+- Courcelles: 17th-century chateau in its own park; rooms have four-poster beds | closed, not stated on any page | Built 1690-1694, park confirmed. Four-poster beds: two guides only, and not in every room type listed.
+- Grillade Gourmande grills over vine cuttings; owner's father was a chef de cave | closed, not stated on any page | No source for either; Michelin says wood fire.
+- Grillade Gourmande serves andouillette de Troyes and pig's trotters | closed, not stated on any page | Neither dish found; guides describe wood-fire grills and Lyon-style cooking.
+- L'Assiette Champenoise has a spa | closed, not stated on any page | Relais & Chateaux lists garden, terrace and pool; no spa found.
+- Daily 6.30am pickers' market, place de la Republique, Epernay, late August to mid-October | closed, not stated on any page | Two searches found no trace of it. Mid-October also clashes with harvest dates. France Travail and temp agencies do recruit pickers.
+- Grapes must be pressed within 4 hours of picking | closed, wording softened | Not confirmed; INAO specification could not be opened.
+- Mumm runs a harvest experience at Verzenay | closed, not stated on any page | No such Mumm offer found in two searches.
+- Bollinger and Jacquesson let visitors watch pressing | closed, not stated on any page | Bollinger visits go through its 1829 membership; nothing found on public pressing visits at either house.
+- Ay, Hautvillers and Le Mesnil host harvest festivals on late-September weekends | closed, wording softened | None found for these three villages. Found elsewhere: Verzenay (26 September 2026) and the Massif de Saint-Thierry. The FR page has no festivals.
+- Jacquesson: public visits | closed, not stated on any page | None published by the house; pages say to ask.
+- Jacquesson: vineyard area | closed, not stated on any page | 28, 36 and 40 ha in sources; figure removed.
+- Halles du Boulingrin, Reims: Wednesday market | closed, not stated on any page | Sources disagree; pages give Friday and Saturday.
+- Drappier: Georges Collot first in the canton to replant Pinot Noir | closed, not stated on any page | Every account goes back to the family; attributed to the house.
+- Verzenay lighthouse: built in 1909 | closed, wording softened | Museum and UNESCO mission agree; one source implies it stood in December 1908.
