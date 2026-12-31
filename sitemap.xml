@@ -369,7 +369,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/journal/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/journal/"/>
@@ -504,7 +504,7 @@
   </url>
   <url>
     <loc>https://champagne.now/en/visit/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/"/>
@@ -575,6 +575,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/reims-guide/"/>
   </url>
   <url>
+    <loc>https://champagne.now/en/visit/reims-or-epernay/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/reims-or-epernay/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/reims-ou-epernay-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/reims-or-epernay/"/>
+  </url>
+  <url>
     <loc>https://champagne.now/en/visit/route-touristique/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -594,12 +603,21 @@
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/en/wine-styles/best-champagne-by-budget/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/best-champagne-by-budget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/champagne-par-budget-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/best-champagne-by-budget/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/blanc-de-blancs/</loc>
@@ -627,6 +645,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/brut-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/brut-champagne-fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/brut-champagne/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/en/wine-styles/champagne-sweetness-scale/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/champagne-sweetness-scale/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/echelle-sucre-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/champagne-sweetness-scale/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/en/wine-styles/champagne-vs-prosecco/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/champagne-vs-prosecco/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/champagne-ou-prosecco-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/champagne-vs-prosecco/"/>
   </url>
   <url>
     <loc>https://champagne.now/en/wine-styles/demi-sec-champagne/</loc>
@@ -1035,7 +1071,7 @@
   </url>
   <url>
     <loc>https://champagne.now/fr/journal/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/journal/"/>
@@ -1214,6 +1250,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/reims-guide/"/>
   </url>
   <url>
+    <loc>https://champagne.now/fr/visit/reims-ou-epernay-fr/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/visit/reims-or-epernay/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/visit/reims-ou-epernay-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/visit/reims-or-epernay/"/>
+  </url>
+  <url>
     <loc>https://champagne.now/fr/visit/route-touristique-fr/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -1295,6 +1340,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/brut-champagne/"/>
   </url>
   <url>
+    <loc>https://champagne.now/fr/wine-styles/champagne-ou-prosecco-fr/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/champagne-vs-prosecco/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/champagne-ou-prosecco-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/champagne-vs-prosecco/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/fr/wine-styles/champagne-par-budget-fr/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/best-champagne-by-budget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/champagne-par-budget-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/best-champagne-by-budget/"/>
+  </url>
+  <url>
     <loc>https://champagne.now/fr/wine-styles/demi-sec-fr/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -1302,6 +1365,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/demi-sec-champagne/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/demi-sec-fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/demi-sec-champagne/"/>
+  </url>
+  <url>
+    <loc>https://champagne.now/fr/wine-styles/echelle-sucre-champagne-fr/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://champagne.now/en/wine-styles/champagne-sweetness-scale/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://champagne.now/fr/wine-styles/echelle-sucre-champagne-fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://champagne.now/en/wine-styles/champagne-sweetness-scale/"/>
   </url>
   <url>
     <loc>https://champagne.now/fr/wine-styles/extra-brut-fr/</loc>

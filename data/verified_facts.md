@@ -220,6 +220,159 @@ Standard here: the venue's own live site or booking page plus at least one other
 - Fleury: first biodynamic estate in Champagne | confirmed by 3 third-party sources | callmewine.com, decanter.com, hachette-vins.com | 2026-12-31
 - Pierre Péters | visits | by booking only, not all year round | champagne-peters.com, enprimeurclub.com, hachette-vins.com | 2026-12-31
 
+## Content stage 1 (four new articles)
+
+Checked by research agents, then re-checked by four independent agents that had not seen these sources.
+
+- Sweetness and dosage | Brut nature may be used only for a wine with less than 3 g/L of sugar to which no sugar has been added after the second fermentation. | under 3 g/L, and no sugar added after the second fermentation | champagne.fr, decanter.com, economie.gouv.fr, eur-lex.europa.eu | 2026-12-31
+- Sweetness and dosage | A champagne labelled extra brut contains 0 to 6 g/L of sugar. | 0 to 6 g/L | champagne.fr, decanter.com, economie.gouv.fr, eur-lex.europa.eu | 2026-12-31
+- Sweetness and dosage | A champagne labelled brut contains under 12 g/L of sugar. | under 12 g/L | champagne.fr, decanter.com, economie.gouv.fr, eur-lex.europa.eu | 2026-12-31
+- Sweetness and dosage | A champagne labelled extra dry (extra sec) contains 12 to 17 g/L of sugar. | 12 to 17 g/L | champagne.fr, decanter.com, economie.gouv.fr, eur-lex.europa.eu | 2026-12-31
+- Sweetness and dosage | A champagne labelled sec (dry) contains 17 to 32 g/L of sugar. | 17 to 32 g/L | champagne.fr, decanter.com, economie.gouv.fr, eur-lex.europa.eu | 2026-12-31
+- Sweetness and dosage | A champagne labelled demi-sec contains 32 to 50 g/L of sugar. | 32 to 50 g/L | champagne.fr, decanter.com, economie.gouv.fr, eur-lex.europa.eu | 2026-12-31
+- Sweetness and dosage | A champagne labelled doux contains more than 50 g/L of sugar. | more than 50 g/L | champagne.fr, decanter.com, economie.gouv.fr, eur-lex.europa.eu | 2026-12-31
+- Sweetness and dosage | Dosage zéro is an equivalent label term for brut nature. | dosage zéro = brut nature | champagne.fr, decanter.com, eur-lex.europa.eu, jancisrobinson.com | 2026-12-31
+- Sweetness and dosage | The sugar content may not differ by more than 3 g/L from what appears on the label. | +/- 3 g/L | eur-lex.europa.eu, jancisrobinson.com, thedrinksbusiness.com | 2026-12-31
+- Sweetness and dosage | Dosage takes place after disgorgement and before the final cork. | after disgorgement, before corking | champagne.education, decanter.com, economie.gouv.fr | 2026-12-31
+- Sweetness and dosage | Liqueur d'expédition, or liqueur de dosage, is a mixture of wine and sugar. | wine + sugar | champagne.fr, decanter.com, economie.gouv.fr | 2026-12-31
+- Sweetness and dosage | Liqueur de tirage is a mixture of wine, sugar and yeast added at bottling to start the second fermentation. | wine + sugar + yeast, at bottling | champagneclub.com, decanter.com, economie.gouv.fr | 2026-12-31
+- Sweetness and dosage | Pommery Nature, made from the 1874 vintage, is widely described as the first commercially successful brut champagne. | 1874 | champagnepommery.com, decanter.com, en.wikipedia.org, justerinis.com, winecompanion.com.au | 2026-12-31
+- Sweetness and dosage | British demand drove the move to dry champagne in the second half of the 19th century. | Britain | decanter.com, en.wikipedia.org, perrier-jouet.com, thedrinksbusiness.com | 2026-12-31
+- Sweetness and dosage | Laurent-Perrier launched a champagne without added sugar, Grand Vin Sans Sucre, in 1889. | 1889 | maisons-champagne.com, spearswms.com, thewinedoctor.com, vinepair.com | 2026-12-31
+- Sweetness and dosage | Laurent-Perrier launched Ultra Brut, made with no dosage, in 1981. | 1981 | laurent-perrier.com, maisons-champagne.com, thewinedoctor.com, vinepair.com | 2026-12-31
+- Sweetness and dosage | In the 19th century champagne for Russia was dosed at up to about 300 g/L. | up to about 300 g/L | decanter.com, en.wikipedia.org, pmc.ncbi.nlm.nih.gov | 2026-12-31
+- Sweetness and dosage | The higher a wine's acidity, the less sweet a given amount of sugar tastes. | acidity offsets sweetness | champagneclub.com, decanter.com, jancisrobinson.com | 2026-12-31
+- Sweetness and dosage | Champagne has a pH of about 3. | about 3 (sparkling 2.8-3.2) | champagneclub.com, pmc.ncbi.nlm.nih.gov, sixatmospheres.substack.com | 2026-12-31
+- Sweetness and dosage | Many non-vintage bruts are dosed at roughly 7 to 9 g/L. | 7-9 g/L (no official average) | jancisrobinson.com, thedrinksbusiness.com, wineanorak.com | 2026-12-31
+- Sweetness and dosage | Dosage in brut champagne has fallen over recent decades, helped by riper grapes. | falling | jancisrobinson.com, maisons-champagne.com, thedrinksbusiness.com | 2026-12-31
+- Sweetness and dosage | A 75 cl bottle fills six glasses of 125 ml. | 125 ml, six per bottle | champagne.fr, laithwaites.co.uk, millesima-usa.com | 2026-12-31
+- Sweetness and dosage | Demi-sec is the usual recommendation with dessert. | demi-sec + dessert | champagne.education, decanter.com, maisons-champagne.com, saveur.com | 2026-12-31
+- Sweetness and dosage | Extra brut suits oysters and other seafood. | extra brut + oysters/seafood | champagne.education, champagneclub.com, vinsetmillesimes.com | 2026-12-31
+- Sweetness and dosage | Bruno Paillard has printed the disgorgement date on its bottles since 1983. | 1983 | champagnebrunopaillard.com, decanter.com, jancisrobinson.com, tysonstelzer.com, vinepair.com | 2026-12-31
+- Sweetness and dosage | Every Krug bottle carries a code that leads to the season and year of the final cork. | Krug iD, since 2011 | decanter.com, jancisrobinson.com, krug.com | 2026-12-31
+- Sweetness and dosage | Lanson prints disgorgement dates on its back labels. | date | decanter.com, jancisrobinson.com, vinepair.com | 2026-12-31
+- Sweetness and dosage | Doux champagne is very rare today. | rare | champagner.com, pmc.ncbi.nlm.nih.gov, vinovest.co | 2026-12-31
+- Sweetness and dosage | Doyard makes a doux champagne, La Libertine, at about 65 g/L. | about 65 g/L | champagner.com, finewinemagazine.com, guide-veron-champagne.blogspot.com, latelierduchampagne.nl, masterofmalt.com | 2026-12-31
+- Reims and Épernay | The fastest direct TGVs link Paris Gare de l'Est with Reims station, in the city centre, in about 45 minutes. | about 45 min, direct | , decanter.com, enrichingpursuits.com, frommers.com | 2026-12-31
+- Reims and Épernay | Direct regional trains link Paris Gare de l'Est with Épernay in about 1 h 15 to 1 h 30. | 1 h 15 to 1 h 30, direct | , decanter.com, enrichingpursuits.com, omio.fr | 2026-12-31
+- Reims and Épernay | Direct TER trains link Reims and Épernay in a little over half an hour. | 34 min fastest; about 35-40 typical | avygeo.com, frommers.com, sncf-connect.com, ter.sncf.com | 2026-12-31
+- Reims and Épernay | Trains between Reims and Épernay run through the day, roughly hourly and more often at peak times. | roughly hourly, more at peak | decanter.com, frommers.com, ter.sncf.com, theboutiqueadventurer.com | 2026-12-31
+- Reims and Épernay | Champagne-Ardenne TGV station lies at Bezannes, about 8 km from the centre of Reims, and is linked to it by tram line B and by TER. | Bezannes; about 8 km; tram B and TER | decanter.com, en.wikipedia.org, evous.fr, sncf-connect.com | 2026-12-31
+- Reims and Épernay | A few direct TGVs a day run from Paris-Charles de Gaulle airport to Champagne-Ardenne TGV in about 30 to 35 minutes. | about 30-35 min, direct | omio.co.uk, thetrainline.com, uk.trip.com | 2026-12-31
+- Reims and Épernay | Reims cathedral is about 15 minutes on foot from the central station. | about 15 min | frommers.com, l-itineraire.com, preparetravelplans.com | 2026-12-31
+- Reims and Épernay | The Saint-Nicaise hill, where Taittinger, Pommery, Veuve Clicquot and Ruinart have their cellars, is about 25 to 35 minutes on foot from the centre of Reims. | 25-35 min on foot; about 2-3 km | decanter.com, router.project-osrm.org, theboutiqueadventurer.com, winalist.fr | 2026-12-31
+- Reims and Épernay | Ruinart, Veuve Clicquot, Pommery and Taittinger all sit on the Saint-Nicaise hill, on the south-east side of Reims. | south-east Reims | champagne-patrimoinemondial.org, decanter.com, enrichingpursuits.com | 2026-12-31
+- Reims and Épernay | Mumm is at 34 rue du Champ de Mars, Reims. | 34 rue du Champ de Mars | mumm.com, petitfute.com, showcaves.com | 2026-12-31
+- Reims and Épernay | Boizel is at 46 avenue de Champagne, Épernay. | 46 avenue de Champagne | boizel.com, champagneclub.com, epernay-tourisme.com | 2026-12-31
+- Reims and Épernay | Mercier is at 68-70 avenue de Champagne, Épernay. | 68-70 avenue de Champagne | champagneclub.com, epernay-tourisme.com, lvmh.com | 2026-12-31
+- Reims and Épernay | Comtesse Lafond is at 79 avenue de Champagne, Épernay. | 79 avenue de Champagne | bnbepernay.com, champagneclub.com, epernay-tourisme.com | 2026-12-31
+- Reims and Épernay | De Castellane is at 57 rue de Verdun, beside the Avenue de Champagne. | tower open in season; cellars closed to the public when checked | champagneclub.com, epernay-tourisme.com, showcaves.com | 2026-12-31
+- Reims and Épernay | Moët & Chandon stands on the Avenue de Champagne, near the town-centre end. | no. 18 or 20 | champagneclub.com, epernay-tourisme.com, moet.com | 2026-12-31
+- Reims and Épernay | Reims and Épernay are a little under 30 km apart by road, about half an hour by car. | 27-29 km; about 30 min | avygeo.com, l-itineraire.com, router.project-osrm.org, uber.com | 2026-12-31
+- Reims and Épernay | The Montagne de Reims, a wooded and vine-clad plateau, lies between Reims and Épernay. | between the two | avygeo.com, decanter.com, tourisme-en-champagne.com | 2026-12-31
+- Reims and Épernay | Hautvillers is about 6 km from Épernay, some 10 minutes by car. | 6 km; about 10 min | avygeo.com, daytrip.com, router.project-osrm.org, tourisme-hautvillers.com | 2026-12-31
+- Reims and Épernay | Aÿ is the next stop from Épernay on the Reims line, a few minutes by train. | about 4-6 min by train; 3-5 km | decanter.com, raileurope.com, sncf-connect.com | 2026-12-31
+- Reims and Épernay | The Côte des Blancs begins just south of Épernay. | immediately south | avygeo.com, decanter.com, en.wikipedia.org, thefinestbubble.com | 2026-12-31
+- Reims and Épernay | The Champagne Hillsides, Houses and Cellars, listed by UNESCO in 2015, comprise the historic vineyards of Hautvillers, Aÿ and Mareuil-sur-Aÿ, the Saint-Nicaise hill in Reims, and the Avenue de Champagne with Fort Chabrol in Épernay. | 2015; three ensembles | champagne-patrimoinemondial.org, champagne.education, whc.unesco.org | 2026-12-31
+- Reims and Épernay | Reims cathedral, the former abbey of Saint-Remi and the Palais du Tau have been a UNESCO World Heritage Site since 1991. | 1991 | champagne-patrimoinemondial.org, whc.unesco.org, worldheritagesite.org | 2026-12-31
+- Reims and Épernay | The kings of France were crowned in Reims cathedral for some eight centuries. | about eight centuries | , theboutiqueadventurer.com, tourisme-hautvillers.com | 2026-12-31
+- Reims and Épernay | Much of Reims was destroyed in the First World War and rebuilt in the 1920s, often in Art Deco style. | heavy destruction; 1920s | atlasobscura.com, travelagentcentral.com, us.media.france.fr | 2026-12-31
+- Reims and Épernay | Reims has a tramway, and its two lines stop at the central station. | lines A and B, since 2011 | annuaire-mairie.fr, en.wikipedia.org, frommers.com, sncf-connect.com | 2026-12-31
+- Reims and Épernay | Reims is a university city. | university city | audrr.fr, insee.fr, theworldwasherefirst.com | 2026-12-31
+- Reims and Épernay | Reims offers more restaurants and evening life than Épernay, which is quieter. | Reims livelier | avygeo.com, decanter.com, enrichingpursuits.com, thefinestbubble.com, theworldwasherefirst.com | 2026-12-31
+- Reims and Épernay | About 110 km of cellars run beneath Épernay. | about 110 km | , tourisme-hautvillers.com, winalist.fr | 2026-12-31
+- Reims and Épernay | The museum of Champagne wine and regional archaeology is in the Château Perrier, on the Avenue de Champagne. | Château Perrier, 13 avenue de Champagne | archeochampagne.epernay.fr, champagne-patrimoinemondial.org, epernay-tourisme.com, pop.culture.gouv.fr | 2026-12-31
+- Reims and Épernay | The V52 cycle route follows the Marne and its lateral canal past Épernay, from Dormans to Vitry-le-François. | V52, about 92 km | af3v.org, chalons-tourisme.com, tourisme-en-champagne.com | 2026-12-31
+- Reims and Épernay | E-bikes can be hired in Épernay. | several hirers | decanter.com, epernay-tourisme.com, presseagence.fr | 2026-12-31
+- Champagne and prosecco | Champagne gets its bubbles from a second fermentation in the bottle in which it is aged; sparkling prosecco usually gets them in a pressurised tank, the Martinotti or Charmat method. | bottle vs tank | aisitalia.it, info.agriculture.gouv.fr, vinepair.com, winecompanion.com.au | 2026-12-31
+- Champagne and prosecco | Sparkling (spumante) Prosecco DOC must be made in a tank, while semi-sparkling (frizzante) Prosecco DOC may be fermented in tank or in bottle. | spumante: tank only; frizzante: tank or bottle | aisitalia.it, eur-lex.europa.eu, italianwinecentral.com, prosecco.wine | 2026-12-31
+- Champagne and prosecco | Since 2019 the Conegliano Valdobbiadene DOCG has recognised a "sui lieviti" sparkling wine: refermented in bottle, sold on its yeast deposit without disgorgement, always brut nature, with at least 90 days on the lees. | 2019; 90 days; brut nature | aivv.it, italianwinecentral.com, winenews.it | 2026-12-31
+- Champagne and prosecco | "Col fondo" is the traditional name for cloudy prosecco refermented in bottle and left on its lees; it is not disgorged. | undisgorged, cloudy | aisitalia.it, decanter.com, saveur.com, winefolly.com, winenews.it | 2026-12-31
+- Champagne and prosecco | Champagne is made almost entirely from Pinot Noir, Meunier and Chardonnay, which cover about 99% of the vineyard. | ~99% | draaf.hauts-de-france.agriculture.gouv.fr, economie.gouv.fr, maisons-champagne.com, wsetglobal.com | 2026-12-31
+- Champagne and prosecco | Pinot Noir covers about 38% of the Champagne vineyard, with Meunier and Chardonnay at a little under a third each. | PN ~38%, M 30-31%, Ch 31-32% | draaf.hauts-de-france.agriculture.gouv.fr, pernod-ricard.com, winewithseth.com, wsetglobal.com | 2026-12-31
+- Champagne and prosecco | The Champagne rules now name nine grapes: Pinot Noir, Meunier, Chardonnay, Arbane, Petit Meslier, Pinot Blanc, Pinot Gris, Chardonnay Rose and, on trial terms, the hybrid Voltis, capped at 10% of a blend. | 8 principal + Voltis | bkwine.com, champagne.education, info.agriculture.gouv.fr, wsetglobal.com | 2026-12-31
+- Champagne and prosecco | Prosecco must contain at least 85% Glera. | min 85% | aisitalia.it, assets.publishing.service.gov.uk, decanter.com, italianwinecentral.com | 2026-12-31
+- Champagne and prosecco | Up to 15% of white Prosecco DOC may come from Verdiso, Bianchetta Trevigiana, Perera, Glera Lunga, Chardonnay, Pinot Bianco, Pinot Grigio or Pinot Nero vinified as white. | 8 other grapes | aisitalia.it, italianwinecentral.com, vinepair.com | 2026-12-31
+- Champagne and prosecco | Prosecco DOC Rosé is Glera with 10-15% Pinot Nero vinified as red wine. | 10-15% Pinot Nero | aisitalia.it, italianwinecentral.com, prosecco.wine | 2026-12-31
+- Champagne and prosecco | Prosecco DOC Rosé was approved in 2020. | 2020 | decanter.com, meininger.de, prosecco.wine, vinepair.com | 2026-12-31
+- Champagne and prosecco | The Champagne appellation covers about 34,000 hectares. | ~34,000 ha | cdnc.heyzine.com, draaf.hauts-de-france.agriculture.gouv.fr, economie.gouv.fr, maisons-champagne.com | 2026-12-31
+- Champagne and prosecco | Prosecco DOC, created in 2009, spans nine provinces in two regions: Veneto and Friuli Venezia Giulia. | 17 July 2009; 9 provinces | eur-lex.europa.eu, italianwinecentral.com, prosecco.wine, tb.camcom.gov.it | 2026-12-31
+- Champagne and prosecco | Prosecco DOC has about 28,000 hectares of vines. | ~28,100 ha | daily.sevenfifty.com, prosecco.wine, tb.camcom.gov.it | 2026-12-31
+- Champagne and prosecco | Two hillside areas, Conegliano Valdobbiadene and Asolo, have held the higher DOCG status since 2009. | 2009 | assets.publishing.service.gov.uk, cdn.nwe.io, italianwinecentral.com, tb.camcom.gov.it | 2026-12-31
+- Champagne and prosecco | Conegliano Valdobbiadene has about 8,700 hectares in 15 municipalities. | ~8,650-8,700 ha | cdn.nwe.io, decanter.com, tb.camcom.gov.it | 2026-12-31
+- Champagne and prosecco | "Rive" on a Conegliano Valdobbiadene label names wine from one of 43 steep-slope communes or hamlets. | 43 | italianwinecentral.com, prosecco.it, winenews.it | 2026-12-31
+- Champagne and prosecco | Cartizze is a hill of about 107 hectares in Valdobbiadene with its own rules. | ~107 ha | guildsomm.com, prosecco.it, tb.camcom.gov.it, valdobbiadene.guides.winefolly.com | 2026-12-31
+- Champagne and prosecco | The Prosecco Hills of Conegliano and Valdobbiadene joined the UNESCO World Heritage List in 2019. | 7 July 2019 | decanter.com, esteri.it, whc.unesco.org | 2026-12-31
+- Champagne and prosecco | The Champagne Hillsides, Houses and Cellars joined the UNESCO World Heritage List in 2015. | 4 July 2015 | champagne-patrimoinemondial.org, ie.ambafrance.org, whc.unesco.org | 2026-12-31
+- Champagne and prosecco | The grape once called Prosecco was officially renamed Glera in 2009, so that Prosecco could be protected as a place name. | 2009 | decanter.com, jancisrobinson.com, legislation.gov.uk | 2026-12-31
+- Champagne and prosecco | Non-vintage champagne must age at least 15 months after bottling before it is sold. | 15 months | champagne.education, economie.gouv.fr, info.agriculture.gouv.fr | 2026-12-31
+- Champagne and prosecco | Vintage champagne must age at least three years after bottling. | 36 months | champagne.education, economie.gouv.fr, info.agriculture.gouv.fr, winefolly.com | 2026-12-31
+- Champagne and prosecco | Prosecco DOC Rosé must spend at least 60 days in tank. | 60 days | aisitalia.it, italianwinecentral.com, prosecco.wine, vinepair.com | 2026-12-31
+- Champagne and prosecco | A bottle of champagne holds roughly 5 to 6 bar of pressure. | 5-6 bar | maisons-champagne.com, physicsworld.com, vinepair.com | 2026-12-31
+- Champagne and prosecco | EU law sets at least 3 bar at 20 C for sparkling wine, 3.5 bar for quality sparkling wine and 1 to 2.5 bar for semi-sparkling wine. | 3 / 3.5 / 1-2.5 bar | legislation.gov.uk, oiv.int, vinepair.com, winefolly.com | 2026-12-31
+- Champagne and prosecco | Prosecco comes in three forms: spumante (over 3 bar), frizzante (1 to 2.5 bar) and still tranquillo. | >3 / 1-2.5 / still | daily.sevenfifty.com, prosecco.wine, vinepair.com | 2026-12-31
+- Champagne and prosecco | Champagne aged on its lees tends to show bread, brioche and toast beside citrus and white fruit. | yeast-derived notes | maisons-champagne.com, vinepair.com, winecompanion.com.au | 2026-12-31
+- Champagne and prosecco | Prosecco tends towards apple, pear and white flowers. | fruit and flowers | decanter.com, prosecco.wine, winefolly.com | 2026-12-31
+- Champagne and prosecco | Champagne shipped about 266 million bottles in 2025. | 266 million (2025) | cdnc.heyzine.com, thedrinksbusiness.com, vinetur.com, winebusiness.com | 2026-12-31
+- Champagne and prosecco | Prosecco DOC produced about 667 million bottles in 2025, about 60 million of them rosé. | 667 million (2025) | en.ilsole24ore.com, meininger.de, prosecco.wine | 2026-12-31
+- Champagne and prosecco | Conegliano Valdobbiadene DOCG sold about 98 million bottles in 2025. | ~98 million (2025) | falstaff.com, meininger.de, winenews.it | 2026-12-31
+- Champagne and prosecco | Asolo Prosecco DOCG produces about 30 million bottles a year. | ~30 million | asolomontello.it, en.ilsole24ore.com, tb.camcom.gov.it | 2026-12-31
+- Champagne and prosecco | A 75 cl bottle of Prosecco DOC typically costs about EUR 5-15 in European online shops, frizzante included. | EUR 5-15 | bottleofitaly.com, callmewine.com, vinello.de, weinfreunde.de | 2026-12-31
+- Champagne and prosecco | A 75 cl bottle of Conegliano Valdobbiadene DOCG typically costs about EUR 9-17 in European online shops. | EUR 9-17 | callmewine.com, vinello.de, vino.com | 2026-12-31
+- Champagne and prosecco | A 75 cl bottle of Cartizze typically costs about EUR 20-35 in European online shops. | EUR 20-35 | bottleofitaly.com, callmewine.com, uritalianwines.com, vinello.de | 2026-12-31
+- Champagne and prosecco | Entry-level non-vintage brut champagne typically costs about EUR 20-45 a bottle in European online shops, with well-known houses at the upper end. | EUR 20-45 | bernabei.it, callmewine.com, vinatis.com, vinello.de, weinfreunde.de | 2026-12-31
+- Champagne and prosecco | Champagne and prosecco use the same EU sweetness scale: brut is under 12 g/L of sugar, extra dry 12-17, dry 17-32 and demi-sec 32-50. | <12 / 12-17 / 17-32 / 32-50 | decanter.com, legislation.gov.uk, prosecco.wine, vinepair.com | 2026-12-31
+- Champagne and prosecco | Despite its name, extra dry is sweeter than brut. | extra dry > brut | decanter.com, prosecco.wine, vinepair.com | 2026-12-31
+- Champagne and prosecco | The trade bodies agree on the glass: tulip-shaped, wider in the middle than at the rim; the prosecco consortia advise against the flute. | tulip | champagne.education, prosecco.it, prosecco.wine | 2026-12-31
+- Champagne and prosecco | Prosecco is best in the year after the harvest, according to both consortia. | drink young | prosecco.it, prosecco.wine, vinepair.com | 2026-12-31
+- Champagne and prosecco | The official IBA Spritz uses prosecco: 90 ml, with 60 ml of Aperol and a splash of soda water. | 90/60/splash | Www.Wikipedia.org, diffordsguide.com, iba-world.com | 2026-12-31
+- Champagne and prosecco | The Bellini is made with prosecco and white peach purée and comes from Harry's Bar in Venice. | 100 ml / 50 ml | eataly.com, en.wikipedia.org, iba-world.com | 2026-12-31
+- Champagne and prosecco | The Mimosa is equal parts orange juice and sparkling wine: the IBA recipe names prosecco, while the older tradition uses champagne. | 75 ml / 75 ml | en.wikipedia.org, gpb.org, iba-world.com | 2026-12-31
+- Champagne and prosecco | Sparkling Prosecco DOC must reach at least 11% alcohol, and frizzante and still versions 10.5%. | 11% / 10.5% (total) | aisitalia.it, eur-lex.europa.eu, italianwinecentral.com | 2026-12-31
+- Champagne and prosecco | Champagne grapes must have at least 9% natural potential alcohol, and enriched wines may not normally exceed 13% in total after the second fermentation. | 9% min; 13% max | eur-lex.europa.eu, info.agriculture.gouv.fr, vinetur.com | 2026-12-31
+- Drappier Brut Nature | Drappier Brut Nature is made from 100% Pinot Noir. | as stated | champagne-drappier.com, fr.gaultmillau.com, grape-to-glass.com | 2026-12-31
+- Drappier Brut Nature | It receives no dosage: no sugar is added after disgorgement. | as stated | champagne-drappier.com, fr.gaultmillau.com, grape-to-glass.com | 2026-12-31
+- Billecart-Salmon Brut Réserve | Meunier is the largest part of the current blend. | as stated | champagne-billecart.fr, fr.gaultmillau.com, thedrinksbusiness.com | 2026-12-31
+- Billecart-Salmon Brut Réserve | The wine is now called Le Réserve and is dosed as an Extra Brut. | as stated | champagne-billecart.fr, fr.gaultmillau.com, thedrinksbusiness.com, tysonstelzer.com | 2026-12-31
+- Billecart-Salmon Brut Réserve | It ages for about 50 months on its lees. | as stated | champagne-billecart.fr, tysonstelzer.com, vinatis.com | 2026-12-31
+- Bollinger Special Cuvée | The blend is 60% Pinot Noir, 25% Chardonnay and 15% Meunier. | as stated | champagne-bollinger.com, fr.gaultmillau.com, hachette-vins.com | 2026-12-31
+- Bollinger Special Cuvée | Only part of Special Cuvée is fermented in oak; the rest is made in stainless steel. | as stated | decanter.com, gismondionwine.com, vintus.com | 2026-12-31
+- Bollinger Special Cuvée | Bollinger's oak vessels are small, old barrels (mainly 205 or 228 litres), not foudres, which are large casks. | as stated | decanter.com, thedrinksbusiness.com, vintus.com | 2026-12-31
+- Bollinger Special Cuvée | It spends about three years on its lees, well beyond the legal minimum. | as stated | gismondionwine.com, thedrinksbusiness.com, vintus.com | 2026-12-31
+- Taittinger Brut Réserve | The blend is 40% Chardonnay, 35% Pinot Noir and 25% Meunier, a high Chardonnay share for a large house's non-vintage brut. | as stated | fr.gaultmillau.com, millesima-usa.com, taittinger.com | 2026-12-31
+- Taittinger Brut Réserve | It ages for three years or more in the cellar before release. | as stated | medias.taittinger.com, millesima-usa.com, vino.com | 2026-12-31
+- Taittinger Brut Réserve | The house was sold to Starwood in 2005, bought by Crédit Agricole in 2006, and the family then bought back a large stake. | as stated | decanter.com, thedrinksbusiness.com, unquote.com | 2026-12-31
+- Ruinart Blanc de Blancs | Ruinart Blanc de Blancs is 100% Chardonnay. | as stated | enotria.com, fr.gaultmillau.com, ruinart.com | 2026-12-31
+- Ruinart Blanc de Blancs | Ruinart was founded in 1729 and is generally described as the oldest established Champagne house. | as stated | champagne-patrimoinemondial.org, ruinart.com, vinepair.com | 2026-12-31
+- Jacquesson Cuvée n° 749 | Cuvée n° 749 is built on the 2021 harvest. | as stated | champagnejacquesson.com, en.lespassionnesduvin.com, gute-weine.de | 2026-12-31
+- Jacquesson Cuvée n° 749 | It is an Extra Brut with very low dosage, about 2 g/L. | as stated | champagnejacquesson.com, fr.gaultmillau.com, gute-weine.de | 2026-12-31
+- Billecart-Salmon Le Sous Bois | Le Sous Bois is fermented entirely in oak. | as stated | champagne-billecart.fr, decanter.com, vinepair.com, wineanorak.com | 2026-12-31
+- Billecart-Salmon Le Sous Bois | It blends Chardonnay, Pinot Noir and Meunier in fairly even shares, varying by release. | as stated | champagne-billecart.fr, decanter.com, fr.gaultmillau.com | 2026-12-31
+- Billecart-Salmon Le Sous Bois | It ages for at least five years on its lees. | as stated | champagne-billecart.fr, vinepair.com, wineanorak.com | 2026-12-31
+- Billecart-Salmon Brut Rosé | Chardonnay is the largest part of the blend, about 40-45%. | as stated | champagne-billecart.fr, closdesmillesimes.com, fr.gaultmillau.com | 2026-12-31
+- Billecart-Salmon Brut Rosé | The current wine is dosed at Extra Brut level (0-6 g/L). | as stated | champagne-billecart.fr, closdesmillesimes.com, fr.gaultmillau.com | 2026-12-31
+- Dom Ruinart Blanc de Blancs | Dom Ruinart Blanc de Blancs 2013 is 100% Chardonnay, mainly from the Côte des Blancs. | as stated | bestofwines.com, ruinart.com, worldoffinewine.com | 2026-12-31
+- Dom Ruinart Blanc de Blancs | The 2013 spent about nine years on its lees. | as stated | bestofwines.com, ruinart.com, worldoffinewine.com | 2026-12-31
+- Dom Ruinart Blanc de Blancs | The 2013 has a dosage of 5.5 g/L, which makes it an Extra Brut. | as stated | bestofwines.com, ruinart.com, worldoffinewine.com | 2026-12-31
+- Veuve Clicquot La Grande Dame 2018 | La Grande Dame 2018 is 90% Pinot Noir and 10% Chardonnay. | as stated | decanter.com, fr.gaultmillau.com, lvmh.com, worldoffinewine.com | 2026-12-31
+- Bollinger La Grande Année 2018 | La Grande Année 2018 is 66% Pinot Noir and 34% Chardonnay from 19 crus. | as stated | champagne-bollinger.com, farrvintners.com, thedrinksbusiness.com | 2026-12-31
+- Bollinger La Grande Année 2018 | It is fermented entirely in oak barrels. | as stated | champagne-bollinger.com, decanter.com, luxus-plus.com, thedrinksbusiness.com | 2026-12-31
+- Billecart-Salmon Cuvée Elisabeth Salmon Rosé 2013 | The 2013 is 53% Pinot Noir and 47% Chardonnay. | as stated | champagne-billecart.fr, fr.gaultmillau.com, jjbuckley.com | 2026-12-31
+- Krug Clos du Mesnil | The Clos du Mesnil is a walled vineyard of 1.84 hectares in Le Mesnil-sur-Oger. | as stated | krug.com, letemps.ch, worldoffinewine.com | 2026-12-31
+- Krug Clos du Mesnil | Krug Clos du Mesnil is made only from Chardonnay. | as stated | cigaraficionado.com, krug.com, worldoffinewine.com | 2026-12-31
+- Krug Clos du Mesnil | Krug bought the vineyard in 1971 and the first vintage was 1979. | as stated | cigaraficionado.com, decanter.com, krug.com | 2026-12-31
+- Dom Pérignon Rosé 2009 | Dom Pérignon Rosé 2009 contains still red wine, about 13-15% of the blend. | as stated | decanter.com, farrvintners.com, worldoffinewine.com | 2026-12-31
+- Dom Pérignon Rosé 2009 | Its dosage is about 5 g/L. | as stated | farrvintners.com, grandcruwijnen.nl, worldoffinewine.com | 2026-12-31
+- Dom Pérignon Rosé 2009 | It was released after about 12 years of ageing. | as stated | decanter.com, wallpaper.com, worldoffinewine.com | 2026-12-31
+- Krug Grande Cuvée | The 174th edition is built on the 2018 harvest: 54% Pinot Noir, 29% Chardonnay, 17% Meunier. | as stated | fr.gaultmillau.com, krug.com, millesima-usa.com, worldoffinewine.com | 2026-12-31
+- Krug Grande Cuvée | Reserve wines make up 36% of the 174th edition, the oldest from 2001. | as stated | krug.com, millesima-usa.com, worldoffinewine.com | 2026-12-31
+- Krug Grande Cuvée | Krug ferments its base wines in small, old oak barrels. | as stated | decanter.com, millesima-usa.com, worldoffinewine.com | 2026-12-31
+- Krug Grande Cuvée | Grande Cuvée spends about seven years in the cellar before release. | as stated | blackwellswines.com, decanter.com, millesima-usa.com | 2026-12-31
+- Dom Ruinart Rosé 2009 | Dom Ruinart Rosé 2009 is 85% Chardonnay and 15% Pinot Noir. | as stated | farrvintners.com, fr.gaultmillau.com, ruinart.com | 2026-12-31
+- Dom Ruinart Rosé 2009 | The 15% Pinot Noir is added as still red wine. | as stated | jjbuckley.com, shop.hdhwine.com | 2026-12-31
+- Dom Ruinart Rosé 2009 | Its dosage is 4 g/L, an Extra Brut level. | as stated | fr.gaultmillau.com, jjbuckley.com, ruinart.com, shop.hdhwine.com | 2026-12-31
+- Pol Roger Cuvée Sir Winston Churchill | Indicative price, 75 cl | EUR 240-290 (seven European shops, 240 to 288) | comptoirdesmillesimes.com, enviedechamp.com, lavinia.com, meinlamgraben.eu, millesima.fr, vinissimus.com, vino.com | 2026-12-31
+
 ## Former open questions, resolved on 31 December 2026
 
 No question is open. These claims stay unverified: do not publish them without 3 new sources.
